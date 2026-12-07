@@ -1,0 +1,2 @@
+// Greyed-out menu entries: Legacy.exe DEACTIVE, its windows' top/left edge
+RaycastOelDisable { #555555 #555555 }

@@ -1,0 +1,940 @@
+// OEL: map tile and object codes -> walls, doors and actors
+
+OEL
+{
+	0
+	{
+		Walls
+		{
+			Default
+			{
+				Tiles = 0x01-0x59;
+				Flags = Wall;
+			}
+			0x01
+			{
+				Pattern = "OEL/Wall0000", "OEL/Wall0001";
+			}
+			0x02
+			{
+				Pattern = "OEL/Wall0002", "OEL/Wall0003";
+			}
+			0x03
+			{
+				Pattern = "OEL/Wall0004", "OEL/Wall0005";
+			}
+			0x04
+			{
+				Pattern = "OEL/Wall0006", "OEL/Wall0007";
+			}
+			0x05
+			{
+				Pattern = "OEL/Wall0008", "OEL/Wall0009";
+			}
+			0x06
+			{
+				Pattern = "OEL/Wall0010", "OEL/Wall0011";
+			}
+			0x07
+			{
+				Pattern = "OEL/Wall0012", "OEL/Wall0013";
+			}
+			0x08
+			{
+				Pattern = "OEL/Wall0014", "OEL/Wall0015";
+			}
+			0x09
+			{
+				Pattern = "OEL/Wall0016", "OEL/Wall0017";
+			}
+			0x0A
+			{
+				Pattern = "OEL/Wall0018", "OEL/Wall0019";
+			}
+			0x0B
+			{
+				Pattern = "OEL/Wall0020", "OEL/Wall0021";
+			}
+			0x0C
+			{
+				Pattern = "OEL/Wall0022", "OEL/Wall0023";
+			}
+			0x0D
+			{
+				Pattern = "OEL/Wall0024", "OEL/Wall0025";
+			}
+			0x0E
+			{
+				Pattern = "OEL/Wall0026", "OEL/Wall0027";
+			}
+			0x0F
+			{
+				Pattern = "OEL/Wall0028", "OEL/Wall0029";
+			}
+			0x10
+			{
+				Pattern = "OEL/Wall0030", "OEL/Wall0031";
+			}
+			0x11
+			{
+				Pattern = "OEL/Wall0032", "OEL/Wall0033";
+			}
+			0x12
+			{
+				Pattern = "OEL/Wall0034", "OEL/Wall0035";
+			}
+			0x13
+			{
+				Pattern = "OEL/Wall0036", "OEL/Wall0037";
+			}
+			0x14
+			{
+				Pattern = "OEL/Wall0038", "OEL/Wall0039";
+			}
+			0x15
+			{
+				Pattern = "OEL/Wall0040", "OEL/Wall0041";
+			}
+			0x16
+			{
+				Pattern = "OEL/Wall0042", "OEL/Wall0043";
+			}
+			0x17
+			{
+				Pattern = "OEL/Wall0044", "OEL/Wall0045";
+			}
+			0x18
+			{
+				Pattern = "OEL/Wall0046", "OEL/Wall0047";
+			}
+			0x19
+			{
+				Pattern = "OEL/Wall0048", "OEL/Wall0049";
+			}
+			0x1A
+			{
+				Pattern = "OEL/Wall0050", "OEL/Wall0051";
+			}
+			0x1B
+			{
+				Pattern = "OEL/Wall0052", "OEL/Wall0053";
+			}
+			0x1C
+			{
+				Pattern = "OEL/Wall0054", "OEL/Wall0055";
+			}
+			0x1D
+			{
+				Pattern = "OEL/Wall0056", "OEL/Wall0057";
+			}
+			0x1E
+			{
+				Pattern = "OEL/Wall0058", "OEL/Wall0059";
+			}
+			0x1F
+			{
+				Pattern = "OEL/Wall0060", "OEL/Wall0061";
+			}
+			0x20
+			{
+				Pattern = "OEL/Wall0062", "OEL/Wall0063";
+			}
+			0x21
+			{
+				Pattern = "OEL/Wall0064", "OEL/Wall0065";
+			}
+			0x22
+			{
+				Pattern = "OEL/Wall0066", "OEL/Wall0067";
+			}
+			0x23
+			{
+				Pattern = "OEL/Wall0068", "OEL/Wall0069";
+			}
+			0x24
+			{
+				Pattern = "OEL/Wall0070", "OEL/Wall0071";
+			}
+			0x25
+			{
+				Pattern = "OEL/Wall0072", "OEL/Wall0073";
+			}
+			0x26
+			{
+				Pattern = "OEL/Wall0074", "OEL/Wall0075";
+			}
+			0x27
+			{
+				Pattern = "OEL/Wall0076", "OEL/Wall0077";
+			}
+			0x28
+			{
+				Pattern = "OEL/Wall0078", "OEL/Wall0079";
+			}
+			0x29
+			{
+				Pattern = "OEL/Wall0080", "OEL/Wall0081";
+			}
+			0x2A
+			{
+				Pattern = "OEL/Wall0082", "OEL/Wall0083";
+			}
+			0x2B
+			{
+				Pattern = "OEL/Wall0084", "OEL/Wall0085";
+			}
+			0x2C
+			{
+				Pattern = "OEL/Wall0086", "OEL/Wall0087";
+			}
+			0x2D
+			{
+				Pattern = "OEL/Wall0088", "OEL/Wall0089";
+			}
+			0x2E
+			{
+				Pattern = "OEL/Wall0090", "OEL/Wall0091";
+			}
+			0x2F
+			{
+				Pattern = "OEL/Wall0092", "OEL/Wall0093";
+			}
+			0x30
+			{
+				Pattern = "OEL/Wall0094", "OEL/Wall0095";
+			}
+			0x31
+			{
+				Pattern = "OEL/Wall0096", "OEL/Wall0097";
+			}
+			0x32
+			{
+				Pattern = "OEL/Wall0098", "OEL/Wall0099";
+			}
+			0x33
+			{
+				Pattern = "OEL/Wall0100", "OEL/Wall0101";
+			}
+			0x34
+			{
+				Pattern = "OEL/Wall0102", "OEL/Wall0103";
+			}
+			0x35
+			{
+				Pattern = "OEL/Wall0104", "OEL/Wall0105";
+			}
+			0x36
+			{
+				Pattern = "OEL/Wall0106", "OEL/Wall0107";
+			}
+			0x37
+			{
+				Pattern = "OEL/Wall0108", "OEL/Wall0109";
+			}
+			0x38
+			{
+				Pattern = "OEL/Wall0110", "OEL/Wall0111";
+			}
+			0x39
+			{
+				Pattern = "OEL/Wall0112", "OEL/Wall0113";
+			}
+			0x3A
+			{
+				Pattern = "OEL/Wall0114", "OEL/Wall0115";
+			}
+			0x3B
+			{
+				Pattern = "OEL/Wall0116", "OEL/Wall0117";
+			}
+			0x3C
+			{
+				Pattern = "OEL/Wall0118", "OEL/Wall0119";
+			}
+			0x3D
+			{
+				Pattern = "OEL/Wall0120", "OEL/Wall0121";
+			}
+			0x3E
+			{
+				Pattern = "OEL/Wall0122", "OEL/Wall0123";
+			}
+			0x3F
+			{
+				Pattern = "OEL/Wall0124", "OEL/Wall0125";
+			}
+			0x40
+			{
+				Pattern = "OEL/Wall0126", "OEL/Wall0127";
+			}
+			0x41
+			{
+				Pattern = "OEL/Wall0128", "OEL/Wall0129";
+			}
+			0x42
+			{
+				Pattern = "OEL/Wall0130", "OEL/Wall0131";
+			}
+			0x43
+			{
+				Pattern = "OEL/Wall0132", "OEL/Wall0133";
+			}
+			0x44
+			{
+				Pattern = "OEL/Wall0134", "OEL/Wall0135";
+			}
+			0x45
+			{
+				Pattern = "OEL/Wall0136", "OEL/Wall0137";
+			}
+			0x46
+			{
+				Pattern = "OEL/Wall0138", "OEL/Wall0139";
+			}
+			0x47
+			{
+				Pattern = "OEL/Wall0140", "OEL/Wall0141";
+			}
+			0x48
+			{
+				Pattern = "OEL/Wall0142", "OEL/Wall0143";
+			}
+			0x49
+			{
+				Pattern = "OEL/Wall0144", "OEL/Wall0145";
+			}
+			0x4A
+			{
+				Pattern = "OEL/Wall0146", "OEL/Wall0147";
+			}
+			0x4B
+			{
+				Pattern = "OEL/Wall0148", "OEL/Wall0149";
+			}
+			0x4C
+			{
+				Pattern = "OEL/Wall0150", "OEL/Wall0151";
+			}
+			0x4D
+			{
+				Pattern = "OEL/Wall0152", "OEL/Wall0153";
+			}
+			0x4E
+			{
+				Pattern = "OEL/Wall0154", "OEL/Wall0155";
+			}
+			0x4F
+			{
+				Pattern = "OEL/Wall0156", "OEL/Wall0157";
+			}
+			0x50
+			{
+				Pattern = "OEL/Wall0158", "OEL/Wall0159";
+			}
+			0x51
+			{
+				Pattern = "OEL/Wall0160", "OEL/Wall0161";
+			}
+			0x52
+			{
+				Pattern = "OEL/Wall0162", "OEL/Wall0163";
+			}
+			0x53
+			{
+				Pattern = "OEL/Wall0164", "OEL/Wall0165";
+			}
+			0x54
+			{
+				Pattern = "OEL/Wall0166", "OEL/Wall0167";
+			}
+			0x55
+			{
+				Pattern = "OEL/Wall0168", "OEL/Wall0169";
+			}
+			0x56
+			{
+				Pattern = "OEL/Wall0170", "OEL/Wall0171";
+			}
+			0x57
+			{
+				Pattern = "OEL/Wall0172", "OEL/Wall0173";
+			}
+			0x58
+			{
+				Pattern = "OEL/Wall0174", "OEL/Wall0175";
+			}
+			0x59
+			{
+				Pattern = "OEL/Wall0176", "OEL/Wall0177";
+			}
+		}
+
+		// Legacy.exe (symbols): SetupGameLevel calls SpawnDoor(x, y, !(tile & 1), (tile - 90) / 2)
+		// for tiles 90-105. HitHorizDoor/HitVertDoor draw base + 4 * lock (+1 vertical); HitHorizWall/
+		// HitVertWall beside a door base + 4 * lock + 2 (+3). base is the map's own tile 63,63
+		// (429, 461 or 493; 185 if 0): RaycastTcDoorSets swaps the set per map. CheckLock: locks
+		// 1-4 need the gold, silver, bronze and turquoise keys; 5-7 open freely.
+		Doors
+		{
+			Default
+			{
+				Tiles = 0x5A, 0x5B;
+				Pattern = "OEL/Wall0429", "OEL/Wall0430";
+				Frame = "OEL/Wall0431", "OEL/Wall0432";
+				Flags = Door;
+			}
+
+			Locked
+			{
+				0x5C
+				{
+					Pattern = "OEL/Wall0433", "OEL/Wall0434";
+					Frame = "OEL/Wall0435", "OEL/Wall0436";
+					Key = 1;
+					Flags = Door;
+				}
+				0x5D
+				{
+					Pattern = "OEL/Wall0433", "OEL/Wall0434";
+					Frame = "OEL/Wall0435", "OEL/Wall0436";
+					Key = 1;
+					Flags = Door;
+				}
+				0x5E
+				{
+					Pattern = "OEL/Wall0437", "OEL/Wall0438";
+					Frame = "OEL/Wall0439", "OEL/Wall0440";
+					Key = 2;
+					Flags = Door;
+				}
+				0x5F
+				{
+					Pattern = "OEL/Wall0437", "OEL/Wall0438";
+					Frame = "OEL/Wall0439", "OEL/Wall0440";
+					Key = 2;
+					Flags = Door;
+				}
+				0x60
+				{
+					Pattern = "OEL/Wall0441", "OEL/Wall0442";
+					Frame = "OEL/Wall0443", "OEL/Wall0444";
+					Key = 3;
+					Flags = Door;
+				}
+				0x61
+				{
+					Pattern = "OEL/Wall0441", "OEL/Wall0442";
+					Frame = "OEL/Wall0443", "OEL/Wall0444";
+					Key = 3;
+					Flags = Door;
+				}
+				0x62
+				{
+					Pattern = "OEL/Wall0445", "OEL/Wall0446";
+					Frame = "OEL/Wall0447", "OEL/Wall0448";
+					Key = 4;
+					Flags = Door;
+				}
+				0x63
+				{
+					Pattern = "OEL/Wall0445", "OEL/Wall0446";
+					Frame = "OEL/Wall0447", "OEL/Wall0448";
+					Key = 4;
+					Flags = Door;
+				}
+			}
+
+			Type5
+			{
+				Default
+				{
+					Tiles = 0x64, 0x65;
+					Pattern = "OEL/Wall0449", "OEL/Wall0450";
+					Frame = "OEL/Wall0451", "OEL/Wall0452";
+					Flags = Door;
+				}
+			}
+
+			Type6
+			{
+				Default
+				{
+					Tiles = 0x66, 0x67;
+					Pattern = "OEL/Wall0453", "OEL/Wall0454";
+					Frame = "OEL/Wall0455", "OEL/Wall0456";
+					Flags = Door;
+				}
+			}
+
+			Type7
+			{
+				Default
+				{
+					Tiles = 0x68, 0x69;
+					Pattern = "OEL/Wall0457", "OEL/Wall0458";
+					Frame = "OEL/Wall0459", "OEL/Wall0460";
+					Flags = Door;
+				}
+			}
+		}
+	}
+
+	1
+	{
+		0 = "OelStat0";
+		23 = "OelStat23";
+		24 = "OelStat24";
+		25 = "OelStat25";
+		26 = "OelStat26";
+		27 = "OelStat27";
+		28 = "OelStat28";
+		29 = "OelStat29";
+		30 = "OelStat30";
+		31 = "OelStat31";
+		32 = "OelStat32";
+		33 = "OelStat33";
+		34 = "OelStat34";
+		35 = "OelStat35";
+		36 = "OelStat36";
+		37 = "OelStat37";
+		38 = "OelStat38";
+		39 = "OelStat39";
+		40 = "OelStat40";
+		41 = "OelStat41";
+		42 = "OelStat42";
+		43 = "OelStat43";
+		44 = "OelStat44";
+		45 = "OelStat45";
+		46 = "OelStat46";
+		47 = "OelStat47";
+		48 = "OelStat48";
+		49 = "OelStat49";
+		50 = "OelStat50";
+		51 = "OelStat51";
+		52 = "OelStat52";
+		53 = "OelStat53";
+		54 = "OelStat54";
+		55 = "OelStat55";
+		56 = "OelStat56";
+		57 = "OelStat57";
+		58 = "OelStat58";
+		59 = "OelStat59";
+		60 = "OelStat60";
+		61 = "OelStat61";
+		62 = "OelStat62";
+		63 = "OelStat63";
+		64 = "OelStat64";
+		65 = "OelStat65";
+		66 = "OelStat66";
+		67 = "OelStat67";
+		68 = "OelStat68";
+		69 = "OelStat69";
+		70 = "OelStat70";
+		71 = "OelStat71";
+		72 = "OelStat72";
+		73 = "OelStat73";
+		74 = "OelStat74";
+		75 = "OelStat75";
+		76 = "OelStat76";
+		77 = "OelStat77";
+		78 = "OelStat78";
+		79 = "OelStat79";
+		80 = "OelStat80";
+		81 = "OelStat81";
+		82 = "OelStat82";
+		83 = "OelStat83";
+		84 = "OelStat84";
+		85 = "OelStat85";
+		86 = "OelStat86";
+		87 = "OelStat87";
+		88 = "OelStat88";
+		89 = "OelStat89";
+		99 = "RcExitTile";
+		100 = "RcEndLevelTile";
+		102 = "RcAlertTile";
+		107 = "OelStat107";
+		108 = "OelEGuard", 1, 0, 0;
+		109 = "OelEGuard", 1, 90, 0;
+		110 = "OelEGuard", 1, 180, 0;
+		111 = "OelEGuard", 1, 270, 0;
+		112 = "OelEGuard", 1, 0, 1;
+		113 = "OelEGuard", 1, 90, 1;
+		114 = "OelEGuard", 1, 180, 1;
+		115 = "OelEGuard", 1, 270, 1;
+		116 = "OelEOfficer", 1, 0, 0;
+		117 = "OelEOfficer", 1, 90, 0;
+		118 = "OelEOfficer", 1, 180, 0;
+		119 = "OelEOfficer", 1, 270, 0;
+		120 = "OelEOfficer", 1, 0, 1;
+		121 = "OelEOfficer", 1, 90, 1;
+		122 = "OelEOfficer", 1, 180, 1;
+		123 = "OelEOfficer", 1, 270, 1;
+		124 = "OelStatDeadGuard";
+		125 = "OelStat125";
+		126 = "OelESs", 1, 0, 0;
+		127 = "OelESs", 1, 90, 0;
+		128 = "OelESs", 1, 180, 0;
+		129 = "OelESs", 1, 270, 0;
+		130 = "OelESs", 1, 0, 1;
+		131 = "OelESs", 1, 90, 1;
+		132 = "OelESs", 1, 180, 1;
+		133 = "OelESs", 1, 270, 1;
+		134 = "OelStat134";
+		135 = "OelStat135";
+		136 = "OelStat136";
+		137 = "OelStat137";
+		138 = "OelEDog", 1, 0, 1;
+		139 = "OelEDog", 1, 90, 1;
+		140 = "OelEDog", 1, 180, 1;
+		141 = "OelEDog", 1, 270, 1;
+		142 = "OelStat142";
+		143 = "OelStat143";
+		144 = "OelStat144";
+		145 = "OelStat145";
+		146 = "OelStat146";
+		147 = "OelStat147";
+		148 = "OelStat148";
+		149 = "OelStat149";
+		150 = "OelStat150";
+		151 = "OelStat151";
+		152 = "OelStat152";
+		153 = "OelStat153";
+		154 = "OelStat154";
+		155 = "OelStat155";
+		156 = "OelStat156";
+		157 = "OelStat157";
+		158 = "OelStat158";
+		159 = "OelStat159";
+		160 = "OelStat160";
+		161 = "OelStat161";
+		162 = "OelEMutantss", 1, 0, 0;
+		163 = "OelEMutantss", 1, 90, 0;
+		164 = "OelEMutantss", 1, 180, 0;
+		165 = "OelEMutantss", 1, 270, 0;
+		166 = "OelEMutantss", 1, 0, 1;
+		167 = "OelEMutantss", 1, 90, 1;
+		168 = "OelEMutantss", 1, 180, 1;
+		169 = "OelEMutantss", 1, 270, 1;
+		170 = "OelStat170";
+		171 = "OelStat171";
+		172 = "OelStat172";
+		173 = "OelStat173";
+		174 = "OelStat174";
+		175 = "OelStat175";
+		176 = "OelStat176";
+		177 = "OelStat177";
+		178 = "OelStat178";
+		179 = "OelStat179";
+		180 = "OelEBrownhorse", 1, 0, 0;
+		181 = "OelEBlackhorse", 1, 0, 0;
+		182 = "OelEBullstand", 1, 0, 0;
+		183 = "OelEBullfeed", 1, 0, 0;
+		184 = "OelEPigfeed", 1, 0, 0;
+		185 = "OelEPigstand", 1, 0, 0;
+		186 = "OelEMonkey", 1, 0, 0;
+		187 = "OelStat187";
+		188 = "OelStat188";
+		189 = "OelStat189";
+		190 = "OelStat190";
+		191 = "OelStat191";
+		192 = "OelStat192";
+		193 = "OelStat193";
+		194 = "OelStat194";
+		195 = "OelStat195";
+		196 = "OelStat196";
+		197 = "OelStat197";
+		198 = "OelEZss", 1, 0, 0;
+		199 = "OelEZss", 1, 90, 0;
+		200 = "OelEZss", 1, 180, 0;
+		201 = "OelEZss", 1, 270, 0;
+		202 = "OelEZss", 1, 0, 1;
+		203 = "OelEZss", 1, 90, 1;
+		204 = "OelEZss", 1, 180, 1;
+		205 = "OelEZss", 1, 270, 1;
+		206 = "OelStat206";
+		207 = "OelStat207";
+		208 = "OelStat208";
+		209 = "OelStat209";
+		210 = "OelStat210";
+		211 = "OelStat211";
+		212 = "OelStat212";
+		213 = "OelStat213";
+		214 = "OelStat214";
+		215 = "OelStat215";
+		216 = "OelEMutant", 1, 0, 0;
+		217 = "OelEMutant", 1, 90, 0;
+		218 = "OelEMutant", 1, 180, 0;
+		219 = "OelEMutant", 1, 270, 0;
+		220 = "OelEMutant", 1, 0, 1;
+		221 = "OelEMutant", 1, 90, 1;
+		222 = "OelEMutant", 1, 180, 1;
+		223 = "OelEMutant", 1, 270, 1;
+		224 = "OelESkeleton", 1, 0, 0;
+		225 = "OelECagemutCagemutwait", 1, 0, 0;
+		226 = "OelERopemutRopemutwait", 1, 0, 0;
+		227 = "OelETablemutTablemutwait", 1, 0, 0;
+		228 = "OelEClothmutTablemutwait", 1, 0, 0;
+		229 = "OelELaddermutLaddermutwait", 1, 0, 0;
+		230 = "OelEKnightmutKnightmutwait", 1, 0, 0;
+		231 = "OelEKnightskelKnightskelwait", 1, 0, 0;
+		232 = "OelEWellmutWellmutwait", 1, 0, 0;
+		233 = "OelEBoss", 1, 0, 0;
+		234 = "OelEUberskel", 1, 0, 0;
+		235 = "OelEMuthitler", 1, 0, 0;
+		236 = "OelEUberundead", 1, 0, 0;
+		237 = "OelEUndeadbadass", 1, 0, 0;
+		238 = "OelEHangedmutHangedmutwait", 1, 0, 0;
+		239 = "OelEHangedmut2Hangedmut2Wait", 1, 0, 0;
+		240 = "OelEKnightssKnightsswait", 1, 0, 0;
+		241 = "OelEDomemutDomemutwait", 1, 0, 0;
+		242 = "OelEEvilsci", 1, 0, 0;
+		243 = "OelStat243";
+		244 = "OelStat244";
+		245 = "OelStat245";
+		246 = "OelStat246";
+		247 = "OelStat247";
+		248 = "OelStat248";
+		249 = "OelStat249";
+		250 = "OelStat250";
+		251 = "OelStat251";
+		252 = "OelStat252";
+		253 = "OelStat253";
+		254 = "OelStat254";
+		255 = "OelStat255";
+		256 = "OelStat256";
+		257 = "OelStat257";
+		258 = "OelStat258";
+		259 = "OelStat259";
+		260 = "OelStat260";
+		261 = "OelStat261";
+		262 = "OelStat262";
+		263 = "OelStat263";
+		264 = "OelStat264";
+		265 = "OelStat265";
+		266 = "OelStat266";
+		267 = "OelStat267";
+		268 = "OelStat268";
+		269 = "OelStat269";
+		270 = "OelStat270";
+		271 = "OelStat271";
+		272 = "OelStat272";
+		273 = "OelECat", 1, 0, 0;
+		274 = "OelEBarrel", 1, 0, 0;
+		275 = "OelEPurptoxbarrel", 1, 0, 0;
+		276 = "OelEGreentoxbarrel", 1, 0, 0;
+		277 = "OelEBluetoxbarrel", 1, 0, 0;
+		278 = "OelECrate", 1, 0, 0;
+		279 = "OelStat279";
+		280 = "OelEMonkpray", 1, 0, 0;
+		281 = "OelEMonkpray", 1, 90, 0;
+		282 = "OelEMonkpray", 1, 180, 0;
+		283 = "OelEMonkpray", 1, 270, 0;
+		284 = "OelStat284";
+		285 = "OelEDamagemut", 1, 0, 0;
+		286 = "OelEScientist", 1, 0, 0;
+		287 = "OelEScientist", 1, 90, 0;
+		288 = "OelEScientist", 1, 180, 0;
+		289 = "OelEScientist", 1, 270, 0;
+		290 = "OelEScientist", 1, 0, 1;
+		291 = "OelEScientist", 1, 90, 1;
+		292 = "OelEScientist", 1, 180, 1;
+		293 = "OelEScientist", 1, 270, 1;
+		294 = "OelEChicken", 1, 0, 0;
+		295 = "OelEBluezss", 1, 0, 0;
+		296 = "OelEVillager", 1, 0, 0;
+		297 = "OelESsofc", 1, 0, 0;
+		298 = "OelESsofc", 1, 90, 0;
+		299 = "OelESsofc", 1, 180, 0;
+		300 = "OelESsofc", 1, 270, 0;
+		301 = "OelESsofc", 1, 0, 1;
+		302 = "OelESsofc", 1, 90, 1;
+		303 = "OelESsofc", 1, 180, 1;
+		304 = "OelESsofc", 1, 270, 1;
+		305 = "OelEDeathmonk", 1, 0, 0;
+		306 = "OelEMonk", 1, 0, 0;
+		307 = "OelEBrownmonk", 1, 0, 0;
+		308 = "OelEPurplemonk", 1, 0, 0;
+		309 = "OelEUndeadmonk", 1, 0, 0;
+		310 = "OelStat310";
+		311 = "OelStat311";
+		312 = "OelStat312";
+		313 = "OelStat313";
+		314 = "OelStat314";
+		315 = "OelStat315";
+		316 = "OelStat316";
+		317 = "OelStat317";
+		318 = "OelStat318";
+		319 = "OelStat319";
+		320 = "OelStat320";
+		321 = "OelStat321";
+		322 = "OelStat322";
+		323 = "OelStat323";
+		324 = "OelStat324";
+		325 = "OelStat325";
+		326 = "OelStat326";
+		327 = "OelStat327";
+		328 = "OelStat328";
+		329 = "OelStat329";
+		330 = "OelStat330";
+		331 = "OelStat331";
+		332 = "OelStat332";
+		333 = "OelStat333";
+		334 = "OelStat334";
+		335 = "OelECastlemaster", 1, 0, 0;
+		336 = "OelESewerboss", 1, 0, 0;
+		337 = "OelEMechmut1", 1, 0, 0;
+		338 = "OelEMechmut2", 1, 0, 0;
+		339 = "OelEMechmut3", 1, 0, 0;
+		340 = "OelStat340";
+		341 = "OelESlimepool", 1, 0, 0;
+		342 = "OelEMechmut4", 1, 0, 0;
+		343 = "OelEMechmut4", 1, 90, 0;
+		344 = "OelEMechmut4", 1, 180, 0;
+		345 = "OelEMechmut4", 1, 270, 0;
+		346 = "OelEMechasuit", 1, 0, 0;
+		347 = "OelEMechasuit", 1, 90, 0;
+		348 = "OelEMechasuit", 1, 180, 0;
+		349 = "OelEMechasuit", 1, 270, 0;
+		350 = "OelStat350";
+		351 = "OelESkeletonSkelburied", 1, 0, 0;
+		352 = "OelEZssZssburied", 1, 0, 0;
+		353 = "OelStat353";
+		354 = "OelStat354";
+		355 = "OelStat355";
+		356 = "OelStat356";
+		357 = "OelStat357";
+		358 = "OelStat358";
+		359 = "OelStat359";
+		360 = "OelStat360";
+		361 = "OelStat361";
+		362 = "OelStat362";
+		363 = "OelEGreyscientist", 1, 0, 0;
+		364 = "OelEGreyscientist", 1, 90, 0;
+		365 = "OelEGreyscientist", 1, 180, 0;
+		366 = "OelEGreyscientist", 1, 270, 0;
+		367 = "OelEGreyscientist", 1, 0, 1;
+		368 = "OelEGreyscientist", 1, 90, 1;
+		369 = "OelEGreyscientist", 1, 180, 1;
+		370 = "OelEGreyscientist", 1, 270, 1;
+		371 = "OelEUbermutrockets", 1, 0, 0;
+		372 = "OelEUbermutgrenades", 1, 0, 0;
+		373 = "OelEUbermutneedles", 1, 0, 0;
+		374 = "OelEUbermutknives", 1, 0, 0;
+		375 = "OelEBat", 1, 0, 1;
+		376 = "OelEBat", 1, 90, 1;
+		377 = "OelEBat", 1, 180, 1;
+		378 = "OelEBat", 1, 270, 1;
+		379 = "OelEBlackcat", 1, 0, 0;
+		380 = "OelStat380";
+		381 = "OelStat381";
+		382 = "OelStat382";
+		383 = "OelStat383";
+		384 = "OelStat384";
+		385 = "OelStat385";
+		386 = "OelStat386";
+		387 = "OelStat387";
+		388 = "OelStat388";
+		389 = "OelStat389";
+		390 = "OelStat390";
+		391 = "OelStat391";
+		392 = "OelStat392";
+		393 = "OelStat393";
+		394 = "OelStat394";
+		395 = "OelStat395";
+		396 = "OelStat396";
+		397 = "OelStat397";
+		398 = "OelEMechasuit2GMechasuit2G", 1, 0, 0;
+		399 = "OelEMechasuit2Gempty", 1, 0, 0;
+		400 = "OelESkull", 1, 0, 1;
+		401 = "OelESkull", 1, 90, 1;
+		402 = "OelESkull", 1, 180, 1;
+		403 = "OelESkull", 1, 270, 1;
+		404 = "OelStat404";
+		405 = "OelStat405";
+		406 = "OelStat406";
+		407 = "OelStat407";
+		408 = "OelStat408";
+		409 = "OelStat409";
+		410 = "OelEMutantofficer", 1, 0, 0;
+		411 = "OelEMutantofficer", 1, 90, 0;
+		412 = "OelEMutantofficer", 1, 180, 0;
+		413 = "OelEMutantofficer", 1, 270, 0;
+		414 = "OelEMutantofficer", 1, 0, 1;
+		415 = "OelEMutantofficer", 1, 90, 1;
+		416 = "OelEMutantofficer", 1, 180, 1;
+		417 = "OelEMutantofficer", 1, 270, 1;
+		418 = "OelEBoxingbadass", 1, 0, 0;
+		419 = "OelAmbient419";
+		420 = "OelAmbient420";
+		421 = "OelAmbient421";
+		422 = "OelStat422";
+		424 = "OelAmbient424";
+		448 = "OelWallPatch448";
+		449 = "OelWallPatch449";
+		450 = "OelWallPatch450";
+		451 = "OelWallPatch451";
+		452 = "OelWallPatch452";
+		453 = "OelWallPatch453";
+		454 = "OelWallPatch454";
+		455 = "OelWallPatch455";
+		456 = "OelWallPatch456";
+		457 = "OelWallPatch457";
+		458 = "OelWallPatch458";
+		459 = "OelWallPatch459";
+		460 = "OelWallPatch460";
+		461 = "OelWallPatch461";
+		462 = "OelWallPatch462";
+		463 = "OelWallPatch463";
+		464 = "OelWallPatch464";
+		465 = "OelWallPatch465";
+		466 = "OelWallPatch466";
+		467 = "OelWallPatch467";
+		468 = "OelWallPatch468";
+		469 = "OelWallPatch469";
+		470 = "OelWallPatch470";
+		471 = "OelWallPatch471";
+		472 = "OelWallPatch472";
+		473 = "OelWallPatch473";
+		474 = "OelWallPatch474";
+		475 = "OelWallPatch475";
+		476 = "OelWallPatch476";
+		477 = "OelWallPatch477";
+		478 = "OelWallPatch478";
+		479 = "OelWallPatch479";
+		480 = "OelWallPatch480";
+		481 = "OelWallPatch481";
+		482 = "OelWallPatch482";
+		483 = "OelWallPatch483";
+		484 = "OelWallPatch484";
+		485 = "OelWallPatch485";
+		486 = "OelWallPatch486";
+		487 = "OelWallPatch487";
+		488 = "OelWallPatch488";
+		489 = "OelWallPatch489";
+		490 = "OelWallPatch490";
+		491 = "OelWallPatch491";
+		492 = "OelWallPatch492";
+		493 = "OelWallPatch493";
+		494 = "OelWallPatch494";
+		495 = "OelWallPatch495";
+		496 = "OelWallPatch496";
+		497 = "OelWallPatch497";
+		498 = "OelWallPatch498";
+		499 = "OelWallPatch499";
+		500 = "OelWallPatch500";
+		501 = "OelWallPatch501";
+		502 = "OelWallPatch502";
+		503 = "OelWallPatch503";
+		504 = "OelWallPatch504";
+		505 = "OelWallPatch505";
+		506 = "OelWallPatch506";
+		507 = "OelWallPatch507";
+		508 = "OelWallPatch508";
+		509 = "OelWallPatch509";
+		510 = "OelWallPatch510";
+		511 = "OelWallPatch511";
+		512 = "OelETablemutdamage", 1, 0, 0;
+		513 = "OelEClothmutdamage", 1, 0, 0;
+		514 = "OelStat514";
+	}
+}

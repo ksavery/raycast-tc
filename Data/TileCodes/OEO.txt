@@ -1,0 +1,805 @@
+// OEO: map tile and object codes -> walls, doors and actors
+
+OEO
+{
+	0
+	{
+		Walls
+		{
+			Default
+			{
+				Tiles = 0x01-0x59;
+				Flags = Wall;
+			}
+			0x01
+			{
+				Pattern = "OEO/Wall0000", "OEO/Wall0001";
+			}
+			0x02
+			{
+				Pattern = "OEO/Wall0002", "OEO/Wall0003";
+			}
+			0x03
+			{
+				Pattern = "OEO/Wall0004", "OEO/Wall0005";
+			}
+			0x04
+			{
+				Pattern = "OEO/Wall0006", "OEO/Wall0007";
+			}
+			0x05
+			{
+				Pattern = "OEO/Wall0008", "OEO/Wall0009";
+			}
+			0x06
+			{
+				Pattern = "OEO/Wall0010", "OEO/Wall0011";
+			}
+			0x07
+			{
+				Pattern = "OEO/Wall0012", "OEO/Wall0013";
+			}
+			0x08
+			{
+				Pattern = "OEO/Wall0014", "OEO/Wall0015";
+			}
+			0x09
+			{
+				Pattern = "OEO/Wall0016", "OEO/Wall0017";
+			}
+			0x0A
+			{
+				Pattern = "OEO/Wall0018", "OEO/Wall0019";
+			}
+			0x0B
+			{
+				Pattern = "OEO/Wall0020", "OEO/Wall0021";
+			}
+			0x0C
+			{
+				Pattern = "OEO/Wall0022", "OEO/Wall0023";
+			}
+			0x0D
+			{
+				Pattern = "OEO/Wall0024", "OEO/Wall0025";
+			}
+			0x0E
+			{
+				Pattern = "OEO/Wall0026", "OEO/Wall0027";
+			}
+			0x0F
+			{
+				Pattern = "OEO/Wall0028", "OEO/Wall0029";
+			}
+			0x10
+			{
+				Pattern = "OEO/Wall0030", "OEO/Wall0031";
+			}
+			0x11
+			{
+				Pattern = "OEO/Wall0032", "OEO/Wall0033";
+			}
+			0x12
+			{
+				Pattern = "OEO/Wall0034", "OEO/Wall0035";
+			}
+			0x13
+			{
+				Pattern = "OEO/Wall0036", "OEO/Wall0037";
+			}
+			0x14
+			{
+				Pattern = "OEO/Wall0038", "OEO/Wall0039";
+			}
+			0x15
+			{
+				Pattern = "OEO/Wall0040", "OEO/Wall0041";
+			}
+			0x16
+			{
+				Pattern = "OEO/Wall0042", "OEO/Wall0043";
+			}
+			0x17
+			{
+				Pattern = "OEO/Wall0044", "OEO/Wall0045";
+			}
+			0x18
+			{
+				Pattern = "OEO/Wall0046", "OEO/Wall0047";
+			}
+			0x19
+			{
+				Pattern = "OEO/Wall0048", "OEO/Wall0049";
+			}
+			0x1A
+			{
+				Pattern = "OEO/Wall0050", "OEO/Wall0051";
+			}
+			0x1B
+			{
+				Pattern = "OEO/Wall0052", "OEO/Wall0053";
+			}
+			0x1C
+			{
+				Pattern = "OEO/Wall0054", "OEO/Wall0055";
+			}
+			0x1D
+			{
+				Pattern = "OEO/Wall0056", "OEO/Wall0057";
+			}
+			0x1E
+			{
+				Pattern = "OEO/Wall0058", "OEO/Wall0059";
+			}
+			0x1F
+			{
+				Pattern = "OEO/Wall0060", "OEO/Wall0061";
+			}
+			0x20
+			{
+				Pattern = "OEO/Wall0062", "OEO/Wall0063";
+			}
+			0x21
+			{
+				Pattern = "OEO/Wall0064", "OEO/Wall0065";
+			}
+			0x22
+			{
+				Pattern = "OEO/Wall0066", "OEO/Wall0067";
+			}
+			0x23
+			{
+				Pattern = "OEO/Wall0068", "OEO/Wall0069";
+			}
+			0x24
+			{
+				Pattern = "OEO/Wall0070", "OEO/Wall0071";
+			}
+			0x25
+			{
+				Pattern = "OEO/Wall0072", "OEO/Wall0073";
+			}
+			0x26
+			{
+				Pattern = "OEO/Wall0074", "OEO/Wall0075";
+			}
+			0x27
+			{
+				Pattern = "OEO/Wall0076", "OEO/Wall0077";
+			}
+			0x28
+			{
+				Pattern = "OEO/Wall0078", "OEO/Wall0079";
+			}
+			0x29
+			{
+				Pattern = "OEO/Wall0080", "OEO/Wall0081";
+			}
+			0x2A
+			{
+				Pattern = "OEO/Wall0082", "OEO/Wall0083";
+			}
+			0x2B
+			{
+				Pattern = "OEO/Wall0084", "OEO/Wall0085";
+			}
+			0x2C
+			{
+				Pattern = "OEO/Wall0086", "OEO/Wall0087";
+			}
+			0x2D
+			{
+				Pattern = "OEO/Wall0088", "OEO/Wall0089";
+			}
+			0x2E
+			{
+				Pattern = "OEO/Wall0090", "OEO/Wall0091";
+			}
+			0x2F
+			{
+				Pattern = "OEO/Wall0092", "OEO/Wall0093";
+			}
+			0x30
+			{
+				Pattern = "OEO/Wall0094", "OEO/Wall0095";
+			}
+			0x31
+			{
+				Pattern = "OEO/Wall0096", "OEO/Wall0097";
+			}
+			0x32
+			{
+				Pattern = "OEO/Wall0098", "OEO/Wall0099";
+			}
+			0x33
+			{
+				Pattern = "OEO/Wall0100", "OEO/Wall0101";
+			}
+			0x34
+			{
+				Pattern = "OEO/Wall0102", "OEO/Wall0103";
+			}
+			0x35
+			{
+				Pattern = "OEO/Wall0104", "OEO/Wall0105";
+			}
+			0x36
+			{
+				Pattern = "OEO/Wall0106", "OEO/Wall0107";
+			}
+			0x37
+			{
+				Pattern = "OEO/Wall0108", "OEO/Wall0109";
+			}
+			0x38
+			{
+				Pattern = "OEO/Wall0110", "OEO/Wall0111";
+			}
+			0x39
+			{
+				Pattern = "OEO/Wall0112", "OEO/Wall0113";
+			}
+			0x3A
+			{
+				Pattern = "OEO/Wall0114", "OEO/Wall0115";
+			}
+			0x3B
+			{
+				Pattern = "OEO/Wall0116", "OEO/Wall0117";
+			}
+			0x3C
+			{
+				Pattern = "OEO/Wall0118", "OEO/Wall0119";
+			}
+			0x3D
+			{
+				Pattern = "OEO/Wall0120", "OEO/Wall0121";
+			}
+			0x3E
+			{
+				Pattern = "OEO/Wall0122", "OEO/Wall0123";
+			}
+			0x3F
+			{
+				Pattern = "OEO/Wall0124", "OEO/Wall0125";
+			}
+			0x40
+			{
+				Pattern = "OEO/Wall0126", "OEO/Wall0127";
+			}
+			0x41
+			{
+				Pattern = "OEO/Wall0128", "OEO/Wall0129";
+			}
+			0x42
+			{
+				Pattern = "OEO/Wall0130", "OEO/Wall0131";
+			}
+			0x43
+			{
+				Pattern = "OEO/Wall0132", "OEO/Wall0133";
+			}
+			0x44
+			{
+				Pattern = "OEO/Wall0134", "OEO/Wall0135";
+			}
+			0x45
+			{
+				Pattern = "OEO/Wall0136", "OEO/Wall0137";
+			}
+			0x46
+			{
+				Pattern = "OEO/Wall0138", "OEO/Wall0139";
+			}
+			0x47
+			{
+				Pattern = "OEO/Wall0140", "OEO/Wall0141";
+			}
+			0x48
+			{
+				Pattern = "OEO/Wall0142", "OEO/Wall0143";
+			}
+			0x49
+			{
+				Pattern = "OEO/Wall0144", "OEO/Wall0145";
+			}
+			0x4A
+			{
+				Pattern = "OEO/Wall0146", "OEO/Wall0147";
+			}
+			0x4B
+			{
+				Pattern = "OEO/Wall0148", "OEO/Wall0149";
+			}
+			0x4C
+			{
+				Pattern = "OEO/Wall0150", "OEO/Wall0151";
+			}
+			0x4D
+			{
+				Pattern = "OEO/Wall0152", "OEO/Wall0153";
+			}
+			0x4E
+			{
+				Pattern = "OEO/Wall0154", "OEO/Wall0155";
+			}
+			0x4F
+			{
+				Pattern = "OEO/Wall0156", "OEO/Wall0157";
+			}
+			0x50
+			{
+				Pattern = "OEO/Wall0158", "OEO/Wall0159";
+			}
+			0x51
+			{
+				Pattern = "OEO/Wall0160", "OEO/Wall0161";
+			}
+			0x52
+			{
+				Pattern = "OEO/Wall0162", "OEO/Wall0163";
+			}
+			0x53
+			{
+				Pattern = "OEO/Wall0164", "OEO/Wall0165";
+			}
+			0x54
+			{
+				Pattern = "OEO/Wall0166", "OEO/Wall0167";
+			}
+			0x55
+			{
+				Pattern = "OEO/Wall0168", "OEO/Wall0169";
+			}
+			0x56
+			{
+				Pattern = "OEO/Wall0170", "OEO/Wall0171";
+			}
+			0x57
+			{
+				Pattern = "OEO/Wall0172", "OEO/Wall0173";
+			}
+			0x58
+			{
+				Pattern = "OEO/Wall0174", "OEO/Wall0175";
+			}
+			0x59
+			{
+				Pattern = "OEO/Wall0176", "OEO/Wall0177";
+			}
+		}
+
+		// Eisenfaust.exe: SpawnDoor(x, y, !(tile & 1), (tile - 90) / 2) for tiles 90-105, so 8
+		// door types. HitHorizDoor/HitVertDoor take page PMSpriteStart + face[lock] - 0x22
+		// (horizontal) / - 0x21 (vertical), the door sides PMSpriteStart + frame[lock] - 0x22/0x21,
+		// tables at .data 0x43e7c4 (face: 10 1a 1c 1e 20 14 16 18) and 0x43e7cc (frame:
+		// 12 06 0a 04 0e 08 08 0c); PMSpriteStart = 466. OperateDoor needs keys for locks 1-4 only.
+		Doors
+		{
+			Default
+			{
+				Tiles = 0x5A, 0x5B;
+				Pattern = "OEO/Wall0448", "OEO/Wall0449";
+				Frame = "OEO/Wall0450", "OEO/Wall0451";
+				Flags = Door;
+			}
+
+			Locked
+			{
+				0x5C
+				{
+					Pattern = "OEO/Wall0458", "OEO/Wall0459";
+					Frame = "OEO/Wall0438", "OEO/Wall0439";
+					Key = 1;
+					Flags = Door;
+				}
+				0x5D
+				{
+					Pattern = "OEO/Wall0458", "OEO/Wall0459";
+					Frame = "OEO/Wall0438", "OEO/Wall0439";
+					Key = 1;
+					Flags = Door;
+				}
+				0x5E
+				{
+					Pattern = "OEO/Wall0460", "OEO/Wall0461";
+					Frame = "OEO/Wall0442", "OEO/Wall0443";
+					Key = 2;
+					Flags = Door;
+				}
+				0x5F
+				{
+					Pattern = "OEO/Wall0460", "OEO/Wall0461";
+					Frame = "OEO/Wall0442", "OEO/Wall0443";
+					Key = 2;
+					Flags = Door;
+				}
+				0x60
+				{
+					Pattern = "OEO/Wall0462", "OEO/Wall0463";
+					Frame = "OEO/Wall0436", "OEO/Wall0437";
+					Key = 3;
+					Flags = Door;
+				}
+				0x61
+				{
+					Pattern = "OEO/Wall0462", "OEO/Wall0463";
+					Frame = "OEO/Wall0436", "OEO/Wall0437";
+					Key = 3;
+					Flags = Door;
+				}
+				0x62
+				{
+					Pattern = "OEO/Wall0464", "OEO/Wall0465";
+					Frame = "OEO/Wall0446", "OEO/Wall0447";
+					Key = 4;
+					Flags = Door;
+				}
+				0x63
+				{
+					Pattern = "OEO/Wall0464", "OEO/Wall0465";
+					Frame = "OEO/Wall0446", "OEO/Wall0447";
+					Key = 4;
+					Flags = Door;
+				}
+			}
+
+			Cell
+			{
+				Default
+				{
+					Tiles = 0x64, 0x65;
+					Pattern = "OEO/Wall0452", "OEO/Wall0453";
+					Frame = "OEO/Wall0440", "OEO/Wall0441";
+					Flags = Door;
+				}
+			}
+
+			CellSlime
+			{
+				Default
+				{
+					Tiles = 0x66, 0x67;
+					Pattern = "OEO/Wall0454", "OEO/Wall0455";
+					Frame = "OEO/Wall0440", "OEO/Wall0441";
+					Flags = Door;
+				}
+			}
+
+			CellWood
+			{
+				Default
+				{
+					Tiles = 0x68, 0x69;
+					Pattern = "OEO/Wall0456", "OEO/Wall0457";
+					Frame = "OEO/Wall0444", "OEO/Wall0445";
+					Flags = Door;
+				}
+			}
+		}
+	}
+
+	1
+	{
+		// BEGIN oeogen statics
+		// ScanInfoPlane: plane-1 code -> SpawnStatic(statinfo index)
+		1 = "OeoStat067";
+		2 = "OeoStat068";
+		5 = "OeoStat133";
+		6 = "OeoStat134";
+		7 = "OeoStat135";
+		8 = "OeoStat191";
+		9 = "OeoStat192";
+		10 = "OeoStat193";
+		11 = "OeoStat194";
+		12 = "OeoStat195";
+		13 = "OeoStat196";
+		14 = "OeoStat197";
+		15 = "OeoStat198";
+		17 = "OeoStat228";
+		18 = "OeoStat229";
+		23 = "OeoStat000";
+		24 = "OeoStat001";
+		25 = "OeoStat002";
+		26 = "OeoStat003";
+		27 = "OeoStat004";
+		28 = "OeoStat005";
+		29 = "OeoStat006";
+		30 = "OeoStat007";
+		31 = "OeoStat008";
+		32 = "OeoStat009";
+		33 = "OeoStat010";
+		34 = "OeoStat011";
+		35 = "OeoStat012";
+		37 = "OeoStat014";
+		38 = "OeoStat015";
+		39 = "OeoStat016";
+		40 = "OeoStat017";
+		41 = "OeoStat018";
+		42 = "OeoStat019";
+		43 = "OeoStat020";
+		44 = "OeoStat021";
+		46 = "OeoStat023";
+		47 = "OeoStat024";
+		48 = "OeoStat025";
+		49 = "OeoStat026";
+		50 = "OeoStat027";
+		51 = "OeoStat028";
+		52 = "OeoStat029";
+		53 = "OeoStat030";
+		54 = "OeoStat031";
+		55 = "OeoStat032";
+		56 = "OeoStat033";
+		57 = "OeoStat034";
+		58 = "OeoStat035";
+		61 = "OeoStat038";
+		62 = "OeoStat039";
+		63 = "OeoStat040";
+		64 = "OeoStat041";
+		65 = "OeoStat042";
+		66 = "OeoStat043";
+		67 = "OeoStat044";
+		68 = "OeoStat045";
+		69 = "OeoStat046";
+		70 = "OeoStat047";
+		71 = "OeoStat048";
+		72 = "OeoStat049";
+		73 = "OeoStat050";
+		74 = "OeoStat051";
+		76 = "OeoStat053";
+		77 = "OeoStat054";
+		78 = "OeoStat055";
+		79 = "OeoStat056";
+		80 = "OeoStat057";
+		81 = "OeoStat058";
+		82 = "OeoStat059";
+		83 = "OeoStat060";
+		84 = "OeoStat061";
+		85 = "OeoStat062";
+		86 = "OeoStat063";
+		88 = "OeoStat065";
+		89 = "OeoStat066";
+		100 = "OeoStat241";
+		101 = "OeoStat242";
+		102 = "OeoStat243";
+		103 = "OeoStat244";
+		104 = "OeoStat245";
+		105 = "OeoStat246";
+		136 = "OeoStat253";
+		137 = "OeoStat258";
+		170 = "OeoStat271";
+		171 = "OeoStat278";
+		172 = "OeoStat279";
+		173 = "OeoStat280";
+		196 = "OeoStat249";
+		206 = "OeoStat254";
+		207 = "OeoStat255";
+		208 = "OeoStat256";
+		209 = "OeoStat257";
+		214 = "OeoStat259";
+		215 = "OeoStat260";
+		224 = "OeoStat199";
+		225 = "OeoStat200";
+		226 = "OeoStat201";
+		227 = "OeoStat202";
+		228 = "OeoStat281";
+		229 = "OeoStat282";
+		230 = "OeoStat283";
+		231 = "OeoStat284";
+		232 = "OeoStat285";
+		233 = "OeoStat286";
+		242 = "OeoStat230";
+		243 = "OeoStat231";
+		244 = "OeoStat233";
+		245 = "OeoStat234";
+		246 = "OeoStat235";
+		247 = "OeoStat236";
+		248 = "OeoStat237";
+		249 = "OeoStat238";
+		250 = "OeoStat239";
+		251 = "OeoStat240";
+		260 = "OeoStat158";
+		261 = "OeoStat159";
+		262 = "OeoStat069";
+		263 = "OeoStat070";
+		264 = "OeoStat071";
+		266 = "OeoStat073";
+		267 = "OeoStat074";
+		269 = "OeoStat076";
+		270 = "OeoStat077";
+		271 = "OeoStat078";
+		272 = "OeoStat079";
+		273 = "OeoStat080";
+		274 = "OeoStat081";
+		276 = "OeoStat083";
+		277 = "OeoStat084";
+		278 = "OeoStat085";
+		279 = "OeoStat086";
+		280 = "OeoStat087";
+		282 = "OeoStat089";
+		283 = "OeoStat090";
+		284 = "OeoStat091";
+		285 = "OeoStat092";
+		286 = "OeoStat093";
+		287 = "OeoStat094";
+		288 = "OeoStat095";
+		289 = "OeoStat096";
+		290 = "OeoStat097";
+		291 = "OeoStat098";
+		293 = "OeoStat100";
+		294 = "OeoStat101";
+		295 = "OeoStat102";
+		296 = "OeoStat103";
+		297 = "OeoStat104";
+		298 = "OeoStat105";
+		299 = "OeoStat106";
+		301 = "OeoStat108";
+		302 = "OeoStat109";
+		303 = "OeoStat110";
+		304 = "OeoStat111";
+		305 = "OeoStat112";
+		306 = "OeoStat295";
+		307 = "OeoStat295";
+		308 = "OeoStat294";
+		310 = "OeoStat117";
+		311 = "OeoStat118";
+		312 = "OeoStat119";
+		313 = "OeoStat120";
+		314 = "OeoStat121";
+		316 = "OeoStat123";
+		318 = "OeoStat125";
+		319 = "OeoStat126";
+		320 = "OeoStat127";
+		321 = "OeoStat128";
+		323 = "OeoStat130";
+		324 = "OeoStat131";
+		329 = "OeoStat136";
+		330 = "OeoStat137";
+		331 = "OeoStat138";
+		332 = "OeoStat139";
+		333 = "OeoStat140";
+		334 = "OeoStat141";
+		335 = "OeoStat142";
+		336 = "OeoStat143";
+		337 = "OeoStat144";
+		338 = "OeoStat145";
+		339 = "OeoStat146";
+		340 = "OeoStat147";
+		341 = "OeoStat148";
+		344 = "OeoStat151";
+		345 = "OeoStat152";
+		346 = "OeoStat153";
+		347 = "OeoStat154";
+		348 = "OeoStat155";
+		349 = "OeoStat156";
+		350 = "OeoStat157";
+		353 = "OeoStat160";
+		354 = "OeoStat161";
+		355 = "OeoStat162";
+		356 = "OeoStat163";
+		357 = "OeoStat164";
+		360 = "OeoStat167";
+		361 = "OeoStat168";
+		364 = "OeoStat171";
+		365 = "OeoStat172";
+		366 = "OeoStat173";
+		367 = "OeoStat174";
+		368 = "OeoStat175";
+		369 = "OeoStat176";
+		370 = "OeoStat177";
+		372 = "OeoStat296";
+		373 = "OeoStat180";
+		374 = "OeoStat181";
+		375 = "OeoStat182";
+		376 = "OeoStat183";
+		377 = "OeoStat184";
+		378 = "OeoStat185";
+		379 = "OeoStat186";
+		380 = "OeoStat187";
+		381 = "OeoStat188";
+		382 = "OeoStat189";
+		383 = "OeoStat190";
+		392 = "OeoStat261";
+		393 = "OeoStat262";
+		394 = "OeoStat263";
+		395 = "OeoStat264";
+		396 = "OeoStat265";
+		397 = "OeoStat266";
+		398 = "OeoStat267";
+		399 = "OeoStat268";
+		400 = "OeoStat269";
+		401 = "OeoStat270";
+		402 = "OeoStat271";
+		403 = "OeoStat272";
+		404 = "OeoStat273";
+		405 = "OeoStat274";
+		406 = "OeoStat275";
+		407 = "OeoStat270";
+		417 = "OeoStat277";
+		418 = "OeoStat291";
+		419 = "OeoStat290";
+		420 = "OeoStat288";
+		421 = "OeoStat289";
+		424 = "OeoStat292";
+		425 = "OeoStat293";
+		426 = "OeoStat209";
+		427 = "OeoStat210";
+		428 = "OeoStat211";
+		429 = "OeoStat212";
+		430 = "OeoStat213";
+		431 = "OeoStat214";
+		432 = "OeoStat215";
+		433 = "OeoStat216";
+		434 = "OeoStat217";
+		435 = "OeoStat218";
+		436 = "OeoStat219";
+		437 = "OeoStat220";
+		438 = "OeoStat221";
+		439 = "OeoStat222";
+		440 = "OeoStat223";
+		441 = "OeoStat224";
+		445 = "OeoStat247";
+		446 = "OeoStat248";
+		// Origins' own actors (OeoEnemies.zs)
+		3 = "OeoActor3";
+		4 = "OeoActor4";
+		16 = "OeoActor16";
+		36 = "OeoActor36";
+		45 = "OeoActor45";
+		59 = "OeoActor59";
+		60 = "OeoActor60";
+		75 = "OeoActor75";
+		87 = "OeoActor87";
+		106 = "OeoSpectre";
+		107 = "OeoAngel";
+		124 = "OeoActor124";
+		125 = "OeoTrans";
+		134 = "OeoActor134";
+		135 = "OeoActor134";
+		142 = "OeoUber";
+		143 = "OeoWill";
+		160 = "OeoGatler";
+		161 = "OeoDeath";
+		179 = "OeoFat";
+		265 = "OeoActor265";
+		268 = "OeoActor268";
+		275 = "OeoActor275";
+		281 = "OeoActor281";
+		292 = "OeoActor292";
+		300 = "OeoActor300";
+		309 = "OeoActor309";
+		315 = "OeoActor315";
+		317 = "OeoActor317";
+		322 = "OeoActor322";
+		342 = "OeoActor134";
+		343 = "OeoActor343";
+		351 = "OeoActor351";
+		352 = "OeoActor352";
+		358 = "OeoActor358";
+		359 = "OeoActor359";
+		362 = "OeoActor362";
+		363 = "OeoActor363";
+		384 = "OeoActor384";
+		385 = "OeoActor385";
+		386 = "OeoActor386";
+		387 = "OeoActor387";
+		388 = "OeoActor388";
+		389 = "OeoActor389";
+		390 = "OeoActor390";
+		391 = "OeoActor391";
+		408 = "OeoActor408";
+		411 = "OeoActor411";
+		414 = "OeoActor414";
+		422 = "OeoActor422";
+		423 = "OeoActor423";
+		442 = "OeoActor442";
+		443 = "OeoActor443";
+		444 = "OeoActor444";
+		482 = "OeoActor482";
+		// END oeogen statics
+		99 = "RcExitTile"; // VictoryTile
+		100 = "RcEndLevelTile"; // CheckExitType: how levels end
+		102 = "RcAlertTile";
+		509 = "OeoObjectiveExit"; // Eisenfaust.exe player movement: plane-1 0x1FD ends the level (after its TNT / comm-matrix objectives)
+	}
+}

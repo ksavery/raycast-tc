@@ -1,0 +1,80 @@
+ListMenu "GameMenu"
+{
+	Linespacing 24
+	Selector "Selector", -10, -6
+	Font "BigFont", "TrueWhite"
+	StaticTextCentered 160, 0, "$M_GAME"
+	Position 72, 40
+	Box 308, 90, -8 // three games: down to 6 below the last, as the TC's own picker
+	Font "SmallFont", "WolfMenuGray"
+	StaticTextCentered 160, 14, "Operation Eisenfaust"
+	Font "BigFont", "WolfMenuGray", "WolfMenuLightGray"
+	GameSelection "Origins", "o", "GAME_OEO", "OEO"
+	GameSelection "Origins Remastered", "r", "GAME_OER", "OER"
+	GameSelection "Legacy", "l", "GAME_OEL", "OEL"
+	Class "WolfModGameMenu" // only this pack's games; one is picked at once
+}
+
+ListMenu "SaveGameMenu"
+{
+	TopStrip 10
+	StripTitle 0, 0, "M_SaveGm"
+	Position 80, 65
+
+	Class "CampaignSaveMenu"
+}
+
+ListMenu "LoadGameMenu"
+{
+	NetgameMessage "$LOADNET"
+
+	TopStrip 10
+	StripTitle 0, 0, "M_LoadGm"
+	Position 80, 65
+
+	Class "CampaignLoadMenu"
+}
+
+OptionMenu "TCOptions"
+{
+	Title "$M_OPTIONS"
+	SubMenu "$M_ENGINEOPTIONS",				"OptionsMenu"
+	StaticText ""
+	StaticText "$M_GAMEPLAYOPTIONS", 1
+	Option "$M_OPTIONSMOVEMENT",				"g_momentum", "YesNo"
+	Option "$M_OPTIONSFREELOOK",				"freelook", "YesNo"
+	Option "$M_OPTIONSCHEATS",				"goobers", "YesNo"
+	Slider "$M_OPTIONSMPENEMYBUFF",			"g_buffpercent", 0.0, 1.0, 0.05, 2
+	StaticText ""
+	StaticText "$M_COSMETICOPTIONS", 1
+	Option "$M_OPTIONSLOADING",				"g_nointro", "YesNo"
+	Option "$M_OPTIONSPUFFS",				"g_noblood", "NoYes"
+	Option "$M_OPTIONSDYNAMICLIGHTS",		"g_dynamiclights", "YesNo"
+	Slider "Distance Shading",				"raycast_tc_shadestrength", 0.0, 2.0, 0.25, 2
+	Slider "Field of View",					"fov", 75, 120, 5, 0
+	Option "$M_OPTIONSUSEFLATS",			"g_useflats", "FlatStyle"
+	Option "$M_OPTIONSMENUBACK",			"g_menubackstyle", "BackStyle"
+	Option "$M_OPTIONSHITWALLSND",			"g_wallhitsounds", "YesNo"
+	StaticText ""
+	StaticText "$M_HUDOPTIONS", 1
+	Option "$M_OPTIONSHUDSTYLE",			"hud_althud", "YesNo"
+	Option "$M_OPTIONSFADESTYLE",			"g_fadestyle", "YesNo"
+	Slider "$M_OPTIONSFADESPEED",			"g_fizzlespeed", 0.5, 4.0, 0.5, 1, "g_fadestyle", 1
+	Option "$M_OPTIONSVIEWBOB",				"g_viewbobscale", "YesNo"
+	Option "$M_OPTIONSTRANLSLATEWPN",		"g_translatewpnsprites", "YesNo"
+	Option "$M_OPTIONSBORDER",				"g_borderstyle", "BorderStyle"
+	Option "$M_OPTIONSHUDRATIO",			"g_hudratio", "ForceRatios"
+	StaticText ""
+	StaticText "$M_COMPATABILITYOPTIONS", 1
+	Option "$M_OPTIONSDEAFGUARDDOORS",		"g_deafguarddoors", "DeafGuardTileOptions"
+	StaticText ""
+	SafeCommand "$M_OPTIONSRESET",			"g_resetdefaults"
+	SafeCommand "$M_OPTIONSSAVE",			"writeini"
+	Command "$OPTMNU_CONSOLE",				"menuconsole"
+}
+
+// Read This! / F1: the game's own help text (Scripts/RaycastTc/ReadThis.zs)
+OptionMenu "HelpMenu"
+{
+	Class "RaycastHelpMenu"
+}

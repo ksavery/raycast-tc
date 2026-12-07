@@ -1,0 +1,436 @@
+// Operation Eisenfaust: Origins Remastered: the game's own sounds under
+// the TC's names (tools/origsounds.py from Eisenfaust.exe's digimap; Sounds/OER/ staged by tools/stage.py). OriginsSounds uses them on OER maps.
+
+oer/adlib000 "Sounds/OER/adlib000.wav"
+oer/adlib001 "Sounds/OER/adlib001.wav"
+oer/adlib002 "Sounds/OER/adlib002.wav"
+oer/adlib003 "Sounds/OER/adlib003.wav"
+oer/adlib004 "Sounds/OER/adlib004.wav"
+oer/adlib005 "Sounds/OER/adlib005.wav"
+oer/adlib006 "Sounds/OER/adlib006.wav"
+oer/adlib007 "Sounds/OER/adlib007.wav"
+oer/adlib008 "Sounds/OER/adlib008.wav"
+oer/adlib009 "Sounds/OER/adlib009.wav"
+oer/adlib012 "Sounds/OER/adlib012.wav"
+oer/adlib020 "Sounds/OER/adlib020.wav"
+oer/adlib028 "Sounds/OER/adlib028.wav"
+oer/adlib030 "Sounds/OER/adlib030.wav"
+oer/adlib031 "Sounds/OER/adlib031.wav"
+oer/adlib032 "Sounds/OER/adlib032.wav"
+oer/adlib033 "Sounds/OER/adlib033.wav"
+oer/adlib034 "Sounds/OER/adlib034.wav"
+oer/adlib035 "Sounds/OER/adlib035.wav"
+oer/adlib036 "Sounds/OER/adlib036.wav"
+oer/adlib037 "Sounds/OER/adlib037.wav"
+oer/adlib042 "Sounds/OER/adlib042.wav"
+oer/adlib043 "Sounds/OER/adlib043.wav"
+oer/adlib044 "Sounds/OER/adlib044.wav"
+oer/adlib045 "Sounds/OER/adlib045.wav"
+oer/adlib047 "Sounds/OER/adlib047.wav"
+oer/adlib048 "Sounds/OER/adlib048.wav"
+oer/adlib049 "Sounds/OER/adlib049.wav"
+oer/adlib062 "Sounds/OER/adlib062.wav"
+oer/adlib064 "Sounds/OER/adlib064.wav"
+oer/adlib069 "Sounds/OER/adlib069.wav"
+oer/adlib078 "Sounds/OER/adlib078.wav"
+oer/adlib080 "Sounds/OER/adlib080.wav"
+oer/digi-01 "Sounds/OER/digi-1.wav"
+oer/digi000 "Sounds/OER/digi00.wav"
+oer/digi001 "Sounds/OER/digi01.wav"
+oer/digi002 "Sounds/OER/digi02.wav"
+oer/digi003 "Sounds/OER/digi03.wav"
+oer/digi004 "Sounds/OER/digi04.wav"
+oer/digi005 "Sounds/OER/digi05.wav"
+oer/digi006 "Sounds/OER/digi06.wav"
+oer/digi007 "Sounds/OER/digi07.wav"
+oer/digi008 "Sounds/OER/digi08.wav"
+oer/digi009 "Sounds/OER/digi09.wav"
+oer/digi010 "Sounds/OER/digi10.wav"
+oer/digi011 "Sounds/OER/digi11.wav"
+oer/digi012 "Sounds/OER/digi12.wav"
+oer/digi013 "Sounds/OER/digi13.wav"
+oer/digi014 "Sounds/OER/digi14.wav"
+oer/digi015 "Sounds/OER/digi15.wav"
+oer/digi016 "Sounds/OER/digi16.wav"
+oer/digi017 "Sounds/OER/digi17.wav"
+oer/digi018 "Sounds/OER/digi18.wav"
+oer/digi019 "Sounds/OER/digi19.wav"
+oer/digi020 "Sounds/OER/digi20.wav"
+oer/digi021 "Sounds/OER/digi21.wav"
+oer/digi022 "Sounds/OER/digi22.wav"
+oer/digi023 "Sounds/OER/digi23.wav"
+oer/digi024 "Sounds/OER/digi24.wav"
+oer/digi025 "Sounds/OER/digi25.wav"
+oer/digi026 "Sounds/OER/digi26.wav"
+oer/digi027 "Sounds/OER/digi27.wav"
+oer/digi028 "Sounds/OER/digi28.wav"
+oer/digi029 "Sounds/OER/digi29.wav"
+oer/digi030 "Sounds/OER/digi30.wav"
+oer/digi031 "Sounds/OER/digi31.wav"
+oer/digi032 "Sounds/OER/digi32.wav"
+oer/digi033 "Sounds/OER/digi33.wav"
+oer/digi034 "Sounds/OER/digi34.wav"
+oer/digi035 "Sounds/OER/digi35.wav"
+oer/digi036 "Sounds/OER/digi36.wav"
+oer/digi037 "Sounds/OER/digi37.wav"
+oer/digi038 "Sounds/OER/digi38.wav"
+oer/digi039 "Sounds/OER/digi39.wav"
+oer/digi040 "Sounds/OER/digi40.wav"
+oer/digi041 "Sounds/OER/digi41.wav"
+oer/digi042 "Sounds/OER/digi42.wav"
+oer/digi043 "Sounds/OER/digi43.wav"
+oer/digi044 "Sounds/OER/digi44.wav"
+oer/digi045 "Sounds/OER/digi45.wav"
+oer/digi046 "Sounds/OER/digi46.wav"
+oer/digi047 "Sounds/OER/digi47.wav"
+oer/digi048 "Sounds/OER/digi48.wav"
+oer/digi049 "Sounds/OER/digi49.wav"
+oer/digi050 "Sounds/OER/digi50.wav"
+oer/digi051 "Sounds/OER/digi51.wav"
+oer/digi052 "Sounds/OER/digi52.wav"
+oer/digi053 "Sounds/OER/digi53.wav"
+oer/digi054 "Sounds/OER/digi54.wav"
+oer/digi055 "Sounds/OER/digi55.wav"
+oer/digi056 "Sounds/OER/digi56.wav"
+oer/digi057 "Sounds/OER/digi57.wav"
+oer/digi058 "Sounds/OER/digi58.wav"
+oer/digi059 "Sounds/OER/digi59.wav"
+oer/digi060 "Sounds/OER/digi60.wav"
+oer/digi061 "Sounds/OER/digi61.wav"
+oer/digi062 "Sounds/OER/digi62.wav"
+oer/digi063 "Sounds/OER/digi63.wav"
+oer/digi064 "Sounds/OER/digi64.wav"
+oer/digi065 "Sounds/OER/digi65.wav"
+oer/digi066 "Sounds/OER/digi66.wav"
+oer/digi067 "Sounds/OER/digi67.wav"
+oer/digi068 "Sounds/OER/digi68.wav"
+oer/digi069 "Sounds/OER/digi69.wav"
+oer/digi070 "Sounds/OER/digi70.wav"
+oer/digi071 "Sounds/OER/digi71.wav"
+oer/digi072 "Sounds/OER/digi72.wav"
+oer/digi073 "Sounds/OER/digi73.wav"
+oer/digi074 "Sounds/OER/digi74.wav"
+oer/digi075 "Sounds/OER/digi75.wav"
+oer/digi076 "Sounds/OER/digi76.wav"
+oer/digi077 "Sounds/OER/digi77.wav"
+oer/digi078 "Sounds/OER/digi78.wav"
+oer/digi079 "Sounds/OER/digi79.wav"
+oer/digi080 "Sounds/OER/digi80.wav"
+oer/digi081 "Sounds/OER/digi81.wav"
+oer/digi082 "Sounds/OER/digi82.wav"
+oer/digi083 "Sounds/OER/digi83.wav"
+oer/digi084 "Sounds/OER/digi84.wav"
+oer/digi085 "Sounds/OER/digi85.wav"
+oer/digi086 "Sounds/OER/digi86.wav"
+oer/digi087 "Sounds/OER/digi87.wav"
+oer/digi088 "Sounds/OER/digi88.wav"
+oer/digi089 "Sounds/OER/digi89.wav"
+oer/digi090 "Sounds/OER/digi90.wav"
+oer/digi091 "Sounds/OER/digi91.wav"
+oer/digi092 "Sounds/OER/digi92.wav"
+oer/digi093 "Sounds/OER/digi93.wav"
+oer/digi094 "Sounds/OER/digi94.wav"
+oer/digi095 "Sounds/OER/digi95.wav"
+oer/digi096 "Sounds/OER/digi96.wav"
+oer/digi097 "Sounds/OER/digi97.wav"
+oer/digi098 "Sounds/OER/digi98.wav"
+oer/digi099 "Sounds/OER/digi99.wav"
+oer/digi100 "Sounds/OER/digi100.wav"
+oer/digi101 "Sounds/OER/digi101.wav"
+oer/digi102 "Sounds/OER/digi102.wav"
+oer/digi103 "Sounds/OER/digi103.wav"
+oer/digi104 "Sounds/OER/digi104.wav"
+oer/digi105 "Sounds/OER/digi105.wav"
+oer/digi106 "Sounds/OER/digi106.wav"
+oer/digi107 "Sounds/OER/digi107.wav"
+oer/digi108 "Sounds/OER/digi108.wav"
+oer/digi109 "Sounds/OER/digi109.wav"
+oer/digi110 "Sounds/OER/digi110.wav"
+oer/digi111 "Sounds/OER/digi111.wav"
+oer/digi112 "Sounds/OER/digi112.wav"
+oer/digi113 "Sounds/OER/digi113.wav"
+oer/digi114 "Sounds/OER/digi114.wav"
+oer/digi115 "Sounds/OER/digi115.wav"
+oer/digi116 "Sounds/OER/digi116.wav"
+oer/digi117 "Sounds/OER/digi117.wav"
+oer/digi118 "Sounds/OER/digi118.wav"
+oer/digi119 "Sounds/OER/digi119.wav"
+oer/digi120 "Sounds/OER/digi120.wav"
+oer/digi121 "Sounds/OER/digi121.wav"
+oer/digi122 "Sounds/OER/digi122.wav"
+oer/digi123 "Sounds/OER/digi123.wav"
+oer/digi124 "Sounds/OER/digi124.wav"
+oer/digi125 "Sounds/OER/digi125.wav"
+oer/digi126 "Sounds/OER/digi126.wav"
+oer/digi127 "Sounds/OER/digi127.wav"
+oer/digi128 "Sounds/OER/digi128.wav"
+oer/digi129 "Sounds/OER/digi129.wav"
+oer/digi130 "Sounds/OER/digi130.wav"
+oer/digi131 "Sounds/OER/digi131.wav"
+oer/digi132 "Sounds/OER/digi132.wav"
+oer/digi133 "Sounds/OER/digi133.wav"
+oer/digi134 "Sounds/OER/digi134.wav"
+oer/digi135 "Sounds/OER/digi135.wav"
+oer/digi136 "Sounds/OER/digi136.wav"
+oer/digi137 "Sounds/OER/digi137.wav"
+oer/digi138 "Sounds/OER/digi138.wav"
+oer/digi139 "Sounds/OER/digi139.wav"
+oer/digi140 "Sounds/OER/digi140.wav"
+oer/digi141 "Sounds/OER/digi141.wav"
+oer/digi142 "Sounds/OER/digi142.wav"
+
+$alias oer/pickups/ammo oer/adlib031  // GETAMMOSND
+$alias oer/pickups/ammobox oer/adlib064  // GETAMMOBOXSND
+$alias oer/pickups/mgun oer/adlib030  // GETMACHINESND
+$alias oer/pickups/cgun oer/digi038  // GETGATLINGSND
+$alias oer/pickups/cgunsod oer/digi038  // GETGATLINGSND
+$alias oer/pickups/food oer/adlib033  // HEALTH1SND
+$alias oer/pickups/medkit oer/adlib034  // HEALTH2SND
+$alias oer/pickups/life oer/adlib044  // BONUS1UPSND
+$alias oer/pickups/key oer/adlib012  // GETKEYSND
+$alias oer/pickups/chest oer/adlib037  // BONUS3SND
+$alias oer/pickups/cross oer/adlib035  // BONUS1SND
+$alias oer/pickups/crown oer/adlib045  // BONUS4SND
+$alias oer/pickups/cup oer/adlib036  // BONUS2SND
+$alias oer/spear/pickup oer/digi039  // GETSPEARSND
+$alias oer/door/classic/open oer/digi003  // OPENDOORSND
+$alias oer/door/classic/close oer/digi002  // CLOSEDOORSND
+$alias oer/door/classic/secret oer/digi013  // PUSHWALLSND
+$alias oer/switches/elevator oer/digi022  // LEVELDONESND
+$alias oer/menu/activate oer/adlib032  // SHOOTSND
+$alias oer/menu/backup oer/digi060  // ESCPRESSEDSND
+$alias oer/menu/change oer/adlib004  // MOVEGUN2SND
+$alias oer/menu/select oer/adlib032  // SHOOTSND
+$alias oer/menu/clear oer/digi060  // ESCPRESSEDSND
+$alias oer/menu/cursor oer/adlib004  // MOVEGUN2SND
+$alias oer/menu/dismiss oer/digi060  // ESCPRESSEDSND
+$alias oer/menu/prompt oer/adlib004  // MOVEGUN2SND
+$alias oer/menu/alert oer/adlib006  // NOWAYSND
+$alias oer/stats/bonus100 oer/adlib048  // PERCENT100SND
+$alias oer/stats/bonuscount oer/adlib043  // ENDBONUS2SND
+$alias oer/stats/total oer/adlib042  // ENDBONUS1SND
+$alias oer/stats/nobonus oer/adlib047  // NOBONUSSND
+$alias oer/weapons/wknife oer/digi064  // ATKKNIFESND
+$alias oer/weapons/wpistol oer/digi005  // ATKPISTOLSND
+$alias oer/weapons/wmachinegun oer/digi004  // ATKMACHINEGUNSND
+$alias oer/weapons/wchaingun oer/digi006  // ATKGATLINGSND
+$alias oer/bj/hitwall oer/adlib000  // HITWALLSND
+$alias oer/shots/burst oer/digi009  // SSFIRESND
+$alias oer/shots/single oer/digi017  // NAZIFIRESND
+$alias oer/boss/attack oer/digi008  // BOSSFIRESND
+$alias oer/syringe/throw oer/adlib078  // KNIGHTMISSILESND
+$alias oer/missile/fire oer/adlib008  // MISSILEFIRESND
+$alias oer/missile/hit oer/adlib001  // MISSILEHITSND
+$alias oer/missile/sodfire oer/adlib008  // MISSILEFIRESND
+$alias oer/slurpie oer/digi018  // SLURPIESND
+$alias oer/nazi/die oer/digi025  // DEATHSCREAM6SND
+$alias oer/dog/sight oer/digi001  // DOGBARKSND
+$alias oer/dog/attack oer/digi021  // DOGATTACKSND
+$alias oer/dog/death oer/digi014  // DOGDEATHSND
+$alias oer/brown/die1 oer/digi010  // DEATHSCREAM1SND
+$alias oer/brown/die2 oer/digi011  // DEATHSCREAM2SND
+$alias oer/brown/die4 oer/digi023  // DEATHSCREAM4SND
+$alias oer/brown/die5 oer/digi024  // DEATHSCREAM5SND
+$alias oer/brown/die6 oer/digi026  // DEATHSCREAM7SND
+$alias oer/brown/die7 oer/digi027  // DEATHSCREAM8SND
+$alias oer/brown/die8 oer/digi028  // DEATHSCREAM9SND
+$alias oer/brown/sight oer/digi000  // HALTSND
+$alias oer/blue/sight oer/digi007  // SCHUTZADSND
+$alias oer/blue/death oer/digi016  // LEBENSND
+$alias oer/white/sight oer/digi019  // SPIONSND
+$alias oer/white/death oer/digi020  // NEINSOVASSND
+$alias oer/mutant/death oer/digi015  // AHHHGSND
+$alias oer/trans/sight oer/digi029  // TRANSSIGHTSND
+$alias oer/trans/death oer/digi030  // TRANSDEATHSND
+$alias oer/uber/death oer/digi033  // UBERDEATHSND
+$alias oer/dk/sight oer/digi034  // KNIGHTSIGHTSND
+$alias oer/dk/death oer/digi035  // KNIGHTDEATHSND
+$alias oer/spectre/sight oer/adlib003  // GHOSTSIGHTSND
+$alias oer/aod/sight oer/digi036  // ANGELSIGHTSND
+$alias oer/aod/death oer/digi037  // ANGELDEATHSND
+$alias oer/aod/fire oer/adlib069  // ANGELFIRESND
+$alias oer/wilhelm/sight oer/digi031  // WILHELMSIGHTSND
+$alias oer/wilhelm/death oer/digi032  // WILHELMDEATHSND
+$alias oer/world/landmine oer/digi040  // sound 13
+$alias oer/snd/000 oer/adlib000
+$alias oer/snd/001 oer/adlib001
+$alias oer/snd/002 oer/adlib002
+$alias oer/snd/003 oer/adlib003
+$alias oer/snd/004 oer/adlib004
+$alias oer/snd/005 oer/adlib005
+$alias oer/snd/006 oer/adlib006
+$alias oer/snd/007 oer/adlib007
+$alias oer/snd/008 oer/adlib008
+$alias oer/snd/009 oer/adlib009
+$alias oer/snd/010 oer/digi014
+$alias oer/snd/011 oer/digi006
+$alias oer/snd/012 oer/adlib012
+$alias oer/snd/013 oer/digi040
+$alias oer/snd/014 oer/digi041
+$alias oer/snd/015 oer/digi042
+$alias oer/snd/016 oer/digi012
+$alias oer/snd/017 oer/digi043
+$alias oer/snd/018 oer/digi003
+$alias oer/snd/019 oer/digi002
+$alias oer/snd/020 oer/adlib020
+$alias oer/snd/021 oer/digi000
+$alias oer/snd/022 oer/digi011
+$alias oer/snd/023 oer/digi064
+$alias oer/snd/024 oer/digi005
+$alias oer/snd/025 oer/digi023
+$alias oer/snd/026 oer/digi004
+$alias oer/snd/027 oer/digi044
+$alias oer/snd/028 oer/adlib028
+$alias oer/snd/029 oer/digi010
+$alias oer/snd/030 oer/adlib030
+$alias oer/snd/031 oer/adlib031
+$alias oer/snd/032 oer/adlib032
+$alias oer/snd/033 oer/adlib033
+$alias oer/snd/034 oer/adlib034
+$alias oer/snd/035 oer/adlib035
+$alias oer/snd/036 oer/adlib036
+$alias oer/snd/037 oer/adlib037
+$alias oer/snd/038 oer/digi038
+$alias oer/snd/039 oer/digi060
+$alias oer/snd/040 oer/digi022
+$alias oer/snd/041 oer/digi001
+$alias oer/snd/042 oer/adlib042
+$alias oer/snd/043 oer/adlib043
+$alias oer/snd/044 oer/adlib044
+$alias oer/snd/045 oer/adlib045
+$alias oer/snd/046 oer/digi013
+$alias oer/snd/047 oer/adlib047
+$alias oer/snd/048 oer/adlib048
+$alias oer/snd/049 oer/adlib049
+$alias oer/snd/050 oer/digi023
+$alias oer/snd/051 oer/digi007
+$alias oer/snd/052 oer/digi015
+$alias oer/snd/053 oer/digi024
+$alias oer/snd/054 oer/digi026
+$alias oer/snd/055 oer/digi027
+$alias oer/snd/056 oer/digi016
+$alias oer/snd/057 oer/digi025
+$alias oer/snd/058 oer/digi017
+$alias oer/snd/059 oer/digi008
+$alias oer/snd/060 oer/digi009
+$alias oer/snd/061 oer/digi018
+$alias oer/snd/062 oer/adlib062
+$alias oer/snd/063 oer/digi028
+$alias oer/snd/064 oer/adlib064
+$alias oer/snd/065 oer/digi036
+$alias oer/snd/066 oer/digi019
+$alias oer/snd/067 oer/digi020
+$alias oer/snd/068 oer/digi021
+$alias oer/snd/069 oer/adlib069
+$alias oer/snd/070 oer/digi029
+$alias oer/snd/071 oer/digi030
+$alias oer/snd/072 oer/digi031
+$alias oer/snd/073 oer/digi032
+$alias oer/snd/074 oer/digi033
+$alias oer/snd/075 oer/digi034
+$alias oer/snd/076 oer/digi035
+$alias oer/snd/077 oer/digi037
+$alias oer/snd/078 oer/adlib078
+$alias oer/snd/079 oer/digi039
+$alias oer/snd/080 oer/adlib080
+$alias oer/snd/081 oer/digi045
+$alias oer/snd/082 oer/digi046
+$alias oer/snd/083 oer/digi047
+$alias oer/snd/084 oer/digi048
+$alias oer/snd/085 oer/digi049
+$alias oer/snd/086 oer/digi050
+$alias oer/snd/087 oer/digi051
+$alias oer/snd/088 oer/digi052
+$alias oer/snd/089 oer/digi053
+$alias oer/snd/090 oer/digi054
+$alias oer/snd/091 oer/digi055
+$alias oer/snd/092 oer/digi056
+$alias oer/snd/093 oer/digi057
+$alias oer/snd/094 oer/digi058
+$alias oer/snd/095 oer/digi059
+$alias oer/snd/096 oer/digi061
+$alias oer/snd/097 oer/digi062
+$alias oer/snd/098 oer/digi063
+$alias oer/snd/099 oer/digi065
+$alias oer/snd/100 oer/digi067
+$alias oer/snd/101 oer/digi068
+$alias oer/snd/102 oer/digi066
+$alias oer/snd/103 oer/digi069
+$alias oer/snd/104 oer/digi070
+$alias oer/snd/105 oer/digi071
+$alias oer/snd/106 oer/digi072
+$alias oer/snd/107 oer/digi074
+$alias oer/snd/108 oer/digi073
+$alias oer/snd/109 oer/digi075
+$alias oer/snd/110 oer/digi076
+$alias oer/snd/111 oer/digi077
+$alias oer/snd/112 oer/digi078
+$alias oer/snd/113 oer/digi079
+$alias oer/snd/114 oer/digi080
+$alias oer/snd/115 oer/digi081
+$alias oer/snd/116 oer/digi082
+$alias oer/snd/117 oer/digi083
+$alias oer/snd/118 oer/digi084
+$alias oer/snd/119 oer/digi085
+$alias oer/snd/120 oer/digi086
+$alias oer/snd/121 oer/digi087
+$alias oer/snd/122 oer/digi088
+$alias oer/snd/123 oer/digi089
+$alias oer/snd/124 oer/digi090
+$alias oer/snd/125 oer/digi091
+$alias oer/snd/126 oer/digi092
+$alias oer/snd/127 oer/digi093
+$alias oer/snd/128 oer/digi094
+$alias oer/snd/129 oer/digi095
+$alias oer/snd/130 oer/digi096
+$alias oer/snd/131 oer/digi097
+$alias oer/snd/132 oer/digi098
+$alias oer/snd/133 oer/digi099
+$alias oer/snd/134 oer/digi100
+$alias oer/snd/135 oer/digi101
+$alias oer/snd/136 oer/digi102
+$alias oer/snd/137 oer/digi103
+$alias oer/snd/138 oer/digi104
+$alias oer/snd/139 oer/digi105
+$alias oer/snd/140 oer/digi106
+$alias oer/snd/141 oer/digi107
+$alias oer/snd/142 oer/digi108
+$alias oer/snd/143 oer/digi109
+$alias oer/snd/144 oer/digi110
+$alias oer/snd/145 oer/digi111
+$alias oer/snd/146 oer/digi112
+$alias oer/snd/147 oer/digi113
+$alias oer/snd/148 oer/digi114
+$alias oer/snd/149 oer/digi115
+$alias oer/snd/150 oer/digi116
+$alias oer/snd/151 oer/digi117
+$alias oer/snd/152 oer/digi118
+$alias oer/snd/153 oer/digi119
+$alias oer/snd/154 oer/digi120
+$alias oer/snd/155 oer/digi121
+$alias oer/snd/156 oer/digi122
+$alias oer/snd/157 oer/digi123
+$alias oer/snd/158 oer/digi124
+$alias oer/snd/159 oer/digi125
+$alias oer/snd/160 oer/digi126
+$alias oer/snd/161 oer/digi127
+$alias oer/snd/162 oer/digi128
+$alias oer/snd/163 oer/digi129
+$alias oer/snd/164 oer/digi130
+$alias oer/snd/165 oer/digi131
+$alias oer/snd/166 oer/digi132
+$alias oer/snd/167 oer/digi133
+$alias oer/snd/168 oer/digi134
+$alias oer/snd/169 oer/digi135
+$alias oer/snd/170 oer/digi136
+$alias oer/snd/171 oer/digi137
+$alias oer/snd/172 oer/digi138
+$alias oer/snd/173 oer/digi139
+$alias oer/snd/174 oer/digi140
+$alias oer/snd/175 oer/digi141
+$alias oer/snd/176 oer/digi142
+$alias oer/snd/177 oer/digi001
+$alias oer/snd/44100 oer/digi-01
+$alias oer/scenery/0 oer/digi129  // sound 163
+$alias oer/scenery/1 oer/digi127  // sound 161
+$alias oer/scenery/2 oer/digi128  // sound 162

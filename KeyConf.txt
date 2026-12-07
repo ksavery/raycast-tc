@@ -1,0 +1,10 @@
+// Operation Eisenfaust: Legacy's Medkit control (its controls menu lists Use, Reload,
+// Medkit...): use a carried portable medkit (Scripts/Custom/OelRules.zs).
+alias oel_medkit "netevent oel_medkit"
+addkeysection "Eisenfaust: Legacy" OelKeys
+addmenukey "Use portable medkit" oel_medkit
+defaultbind h oel_medkit
+addmenukey "Reload" +reload
+addmenukey "Alt-fire (double barrel, scope, mecha charge)" +altattack
+defaultbind r +reload
+defaultbind mouse2 +altattack

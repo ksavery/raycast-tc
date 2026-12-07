@@ -1,0 +1,50 @@
+// The TC's locks 62/63 (red/green keys) also open with Operation Eisenfaust: Legacy's
+// bronze and turquoise keys (Legacy.exe CheckLock: locks 3 and 4). Locks 60/61 are the
+// TC's own (gold, silver); OEL's gold and silver keys are YellowKey/BlueKey species.
+Lock 62
+{
+	//$Title "Red Key"
+	Any { RedKey OelKeyBronze }
+	Message "You need the Bronze Key to open this door"
+	Mapcolor 205 127 50
+}
+
+Lock 63
+{
+	//$Title "Green Key"
+	Any { GreenKey OelKeyTurquoise }
+	Message "You need the Turquois Key to open this door"
+	Mapcolor 64 224 208
+}
+
+// Both Origins editions' keys (Eisenfaust.exe GetBonus 5-8: the Blood, Moss, Horror and Mutant
+// keys), on their own locks so the automap shows each door in its key sprite's colour (the
+// Mutant key's purple-and-green stripes as one blend). OriginsKeyLocks.zs moves Origins doors
+// from the TC's locks 60-63 onto these.
+Lock 160
+{
+	Any { YellowKey YellowKeyLost }
+	Message "You need the Blood Key to open this door"
+	Mapcolor 132 0 132
+}
+
+Lock 161
+{
+	Any { BlueKey BlueKeyLost }
+	Message "You need the Moss Key to open this door"
+	Mapcolor 4 152 0
+}
+
+Lock 162
+{
+	Any { RedKey }
+	Message "You need the Horror Key to open this door"
+	Mapcolor 128 80 44
+}
+
+Lock 163
+{
+	Any { GreenKey }
+	Message "You need the Mutant Key to open this door"
+	Mapcolor 64 200 160
+}

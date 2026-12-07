@@ -1,0 +1,45 @@
+// Operation Eisenfaust: Legacy door sounds. Legacy.exe ED_GetThemedSound picks the wood or
+// metal set by the map's door set: woodenDoorStartTile 429 (Editstate.wle tileInfo) plays
+// OPENDOORWOOD/CLOSEDOORWOOD, the lab and bunker sets the metal ones (RaycastTcExtension.DoorSound).
+:OELDOORWOODOPEN
+	Volume 127
+	PlayUntilDone oel/opendoorwoodsnd
+	NoStopCutoff
+end
+
+:OELDOORWOODCLOSE
+	Volume 127
+	PlayUntilDone oel/closedoorwoodsnd
+	NoStopCutoff
+end
+
+[OELDOORWOOD
+	Door 21
+	0 OELDOORWOODOPEN
+	1 OELDOORWOODCLOSE
+]
+
+:OELDOORMETALOPEN
+	Volume 127
+	PlayUntilDone oel/opendoormetalsnd
+	NoStopCutoff
+end
+
+:OELDOORMETALCLOSE
+	Volume 127
+	PlayUntilDone oel/closedoormetalsnd
+	NoStopCutoff
+end
+
+[OELDOORMETAL
+	Door 22
+	0 OELDOORMETALOPEN
+	1 OELDOORMETALCLOSE
+]
+
+:OELPUSHWALL
+	Door 23
+	Volume 127
+	PlayUntilDone oel/pushwallsnd
+	NoStopCutoff
+end

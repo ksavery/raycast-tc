@@ -1,0 +1,832 @@
+// OER (Origins Remastered): walls and doors as Origins (the same door_tex/door_sides tables
+// in its Eisenfaust.exe), door pages from PMSpriteStart 484 - 0x34 (Origins: 466 - 0x22); objects: tools/oeogen.py
+
+OER
+{
+	0
+	{
+		Walls
+		{
+			Default
+			{
+				Tiles = 0x01-0x59;
+				Flags = Wall;
+			}
+			0x01
+			{
+				Pattern = "OER/Wall0000", "OER/Wall0001";
+			}
+			0x02
+			{
+				Pattern = "OER/Wall0002", "OER/Wall0003";
+			}
+			0x03
+			{
+				Pattern = "OER/Wall0004", "OER/Wall0005";
+			}
+			0x04
+			{
+				Pattern = "OER/Wall0006", "OER/Wall0007";
+			}
+			0x05
+			{
+				Pattern = "OER/Wall0008", "OER/Wall0009";
+			}
+			0x06
+			{
+				Pattern = "OER/Wall0010", "OER/Wall0011";
+			}
+			0x07
+			{
+				Pattern = "OER/Wall0012", "OER/Wall0013";
+			}
+			0x08
+			{
+				Pattern = "OER/Wall0014", "OER/Wall0015";
+			}
+			0x09
+			{
+				Pattern = "OER/Wall0016", "OER/Wall0017";
+			}
+			0x0A
+			{
+				Pattern = "OER/Wall0018", "OER/Wall0019";
+			}
+			0x0B
+			{
+				Pattern = "OER/Wall0020", "OER/Wall0021";
+			}
+			0x0C
+			{
+				Pattern = "OER/Wall0022", "OER/Wall0023";
+			}
+			0x0D
+			{
+				Pattern = "OER/Wall0024", "OER/Wall0025";
+			}
+			0x0E
+			{
+				Pattern = "OER/Wall0026", "OER/Wall0027";
+			}
+			0x0F
+			{
+				Pattern = "OER/Wall0028", "OER/Wall0029";
+			}
+			0x10
+			{
+				Pattern = "OER/Wall0030", "OER/Wall0031";
+			}
+			0x11
+			{
+				Pattern = "OER/Wall0032", "OER/Wall0033";
+			}
+			0x12
+			{
+				Pattern = "OER/Wall0034", "OER/Wall0035";
+			}
+			0x13
+			{
+				Pattern = "OER/Wall0036", "OER/Wall0037";
+			}
+			0x14
+			{
+				Pattern = "OER/Wall0038", "OER/Wall0039";
+			}
+			0x15
+			{
+				Pattern = "OER/Wall0040", "OER/Wall0041";
+			}
+			0x16
+			{
+				Pattern = "OER/Wall0042", "OER/Wall0043";
+			}
+			0x17
+			{
+				Pattern = "OER/Wall0044", "OER/Wall0045";
+			}
+			0x18
+			{
+				Pattern = "OER/Wall0046", "OER/Wall0047";
+			}
+			0x19
+			{
+				Pattern = "OER/Wall0048", "OER/Wall0049";
+			}
+			0x1A
+			{
+				Pattern = "OER/Wall0050", "OER/Wall0051";
+			}
+			0x1B
+			{
+				Pattern = "OER/Wall0052", "OER/Wall0053";
+			}
+			0x1C
+			{
+				Pattern = "OER/Wall0054", "OER/Wall0055";
+			}
+			0x1D
+			{
+				Pattern = "OER/Wall0056", "OER/Wall0057";
+			}
+			0x1E
+			{
+				Pattern = "OER/Wall0058", "OER/Wall0059";
+			}
+			0x1F
+			{
+				Pattern = "OER/Wall0060", "OER/Wall0061";
+			}
+			0x20
+			{
+				Pattern = "OER/Wall0062", "OER/Wall0063";
+			}
+			0x21
+			{
+				Pattern = "OER/Wall0064", "OER/Wall0065";
+			}
+			0x22
+			{
+				Pattern = "OER/Wall0066", "OER/Wall0067";
+			}
+			0x23
+			{
+				Pattern = "OER/Wall0068", "OER/Wall0069";
+			}
+			0x24
+			{
+				Pattern = "OER/Wall0070", "OER/Wall0071";
+			}
+			0x25
+			{
+				Pattern = "OER/Wall0072", "OER/Wall0073";
+			}
+			0x26
+			{
+				Pattern = "OER/Wall0074", "OER/Wall0075";
+			}
+			0x27
+			{
+				Pattern = "OER/Wall0076", "OER/Wall0077";
+			}
+			0x28
+			{
+				Pattern = "OER/Wall0078", "OER/Wall0079";
+			}
+			0x29
+			{
+				Pattern = "OER/Wall0080", "OER/Wall0081";
+			}
+			0x2A
+			{
+				Pattern = "OER/Wall0082", "OER/Wall0083";
+			}
+			0x2B
+			{
+				Pattern = "OER/Wall0084", "OER/Wall0085";
+			}
+			0x2C
+			{
+				Pattern = "OER/Wall0086", "OER/Wall0087";
+			}
+			0x2D
+			{
+				Pattern = "OER/Wall0088", "OER/Wall0089";
+			}
+			0x2E
+			{
+				Pattern = "OER/Wall0090", "OER/Wall0091";
+			}
+			0x2F
+			{
+				Pattern = "OER/Wall0092", "OER/Wall0093";
+			}
+			0x30
+			{
+				Pattern = "OER/Wall0094", "OER/Wall0095";
+			}
+			0x31
+			{
+				Pattern = "OER/Wall0096", "OER/Wall0097";
+			}
+			0x32
+			{
+				Pattern = "OER/Wall0098", "OER/Wall0099";
+			}
+			0x33
+			{
+				Pattern = "OER/Wall0100", "OER/Wall0101";
+			}
+			0x34
+			{
+				Pattern = "OER/Wall0102", "OER/Wall0103";
+			}
+			0x35
+			{
+				Pattern = "OER/Wall0104", "OER/Wall0105";
+			}
+			0x36
+			{
+				Pattern = "OER/Wall0106", "OER/Wall0107";
+			}
+			0x37
+			{
+				Pattern = "OER/Wall0108", "OER/Wall0109";
+			}
+			0x38
+			{
+				Pattern = "OER/Wall0110", "OER/Wall0111";
+			}
+			0x39
+			{
+				Pattern = "OER/Wall0112", "OER/Wall0113";
+			}
+			0x3A
+			{
+				Pattern = "OER/Wall0114", "OER/Wall0115";
+			}
+			0x3B
+			{
+				Pattern = "OER/Wall0116", "OER/Wall0117";
+			}
+			0x3C
+			{
+				Pattern = "OER/Wall0118", "OER/Wall0119";
+			}
+			0x3D
+			{
+				Pattern = "OER/Wall0120", "OER/Wall0121";
+			}
+			0x3E
+			{
+				Pattern = "OER/Wall0122", "OER/Wall0123";
+			}
+			0x3F
+			{
+				Pattern = "OER/Wall0124", "OER/Wall0125";
+			}
+			0x40
+			{
+				Pattern = "OER/Wall0126", "OER/Wall0127";
+			}
+			0x41
+			{
+				Pattern = "OER/Wall0128", "OER/Wall0129";
+			}
+			0x42
+			{
+				Pattern = "OER/Wall0130", "OER/Wall0131";
+			}
+			0x43
+			{
+				Pattern = "OER/Wall0132", "OER/Wall0133";
+			}
+			0x44
+			{
+				Pattern = "OER/Wall0134", "OER/Wall0135";
+			}
+			0x45
+			{
+				Pattern = "OER/Wall0136", "OER/Wall0137";
+			}
+			0x46
+			{
+				Pattern = "OER/Wall0138", "OER/Wall0139";
+			}
+			0x47
+			{
+				Pattern = "OER/Wall0140", "OER/Wall0141";
+			}
+			0x48
+			{
+				Pattern = "OER/Wall0142", "OER/Wall0143";
+			}
+			0x49
+			{
+				Pattern = "OER/Wall0144", "OER/Wall0145";
+			}
+			0x4A
+			{
+				Pattern = "OER/Wall0146", "OER/Wall0147";
+			}
+			0x4B
+			{
+				Pattern = "OER/Wall0148", "OER/Wall0149";
+			}
+			0x4C
+			{
+				Pattern = "OER/Wall0150", "OER/Wall0151";
+			}
+			0x4D
+			{
+				Pattern = "OER/Wall0152", "OER/Wall0153";
+			}
+			0x4E
+			{
+				Pattern = "OER/Wall0154", "OER/Wall0155";
+			}
+			0x4F
+			{
+				Pattern = "OER/Wall0156", "OER/Wall0157";
+			}
+			0x50
+			{
+				Pattern = "OER/Wall0158", "OER/Wall0159";
+			}
+			0x51
+			{
+				Pattern = "OER/Wall0160", "OER/Wall0161";
+			}
+			0x52
+			{
+				Pattern = "OER/Wall0162", "OER/Wall0163";
+			}
+			0x53
+			{
+				Pattern = "OER/Wall0164", "OER/Wall0165";
+			}
+			0x54
+			{
+				Pattern = "OER/Wall0166", "OER/Wall0167";
+			}
+			0x55
+			{
+				Pattern = "OER/Wall0168", "OER/Wall0169";
+			}
+			0x56
+			{
+				Pattern = "OER/Wall0170", "OER/Wall0171";
+			}
+			0x57
+			{
+				Pattern = "OER/Wall0172", "OER/Wall0173";
+			}
+			0x58
+			{
+				Pattern = "OER/Wall0174", "OER/Wall0175";
+			}
+			0x59
+			{
+				Pattern = "OER/Wall0176", "OER/Wall0177";
+			}
+		}
+
+		// Eisenfaust.exe: SpawnDoor(x, y, !(tile & 1), (tile - 90) / 2) for tiles 90-105, so 8
+		// door types. HitHorizDoor/HitVertDoor take page PMSpriteStart + face[lock] - 0x22
+		// (horizontal) / - 0x21 (vertical), the door sides PMSpriteStart + frame[lock] - 0x22/0x21
+		// (Remastered: - 0x34 / - 0x33, tables at 0x50b040 / 0x50b038, the same values),
+		// tables at .data 0x43e7c4 (face: 10 1a 1c 1e 20 14 16 18) and 0x43e7cc (frame:
+		// 12 06 0a 04 0e 08 08 0c); PMSpriteStart = 466. OperateDoor needs keys for locks 1-4 only.
+		Doors
+		{
+			Default
+			{
+				Tiles = 0x5A, 0x5B;
+				Pattern = "OER/Wall0448", "OER/Wall0449";
+				Frame = "OER/Wall0450", "OER/Wall0451";
+				Flags = Door;
+			}
+
+			Locked
+			{
+				0x5C
+				{
+					Pattern = "OER/Wall0458", "OER/Wall0459";
+					Frame = "OER/Wall0438", "OER/Wall0439";
+					Key = 1;
+					Flags = Door;
+				}
+				0x5D
+				{
+					Pattern = "OER/Wall0458", "OER/Wall0459";
+					Frame = "OER/Wall0438", "OER/Wall0439";
+					Key = 1;
+					Flags = Door;
+				}
+				0x5E
+				{
+					Pattern = "OER/Wall0460", "OER/Wall0461";
+					Frame = "OER/Wall0442", "OER/Wall0443";
+					Key = 2;
+					Flags = Door;
+				}
+				0x5F
+				{
+					Pattern = "OER/Wall0460", "OER/Wall0461";
+					Frame = "OER/Wall0442", "OER/Wall0443";
+					Key = 2;
+					Flags = Door;
+				}
+				0x60
+				{
+					Pattern = "OER/Wall0462", "OER/Wall0463";
+					Frame = "OER/Wall0436", "OER/Wall0437";
+					Key = 3;
+					Flags = Door;
+				}
+				0x61
+				{
+					Pattern = "OER/Wall0462", "OER/Wall0463";
+					Frame = "OER/Wall0436", "OER/Wall0437";
+					Key = 3;
+					Flags = Door;
+				}
+				0x62
+				{
+					Pattern = "OER/Wall0464", "OER/Wall0465";
+					Frame = "OER/Wall0446", "OER/Wall0447";
+					Key = 4;
+					Flags = Door;
+				}
+				0x63
+				{
+					Pattern = "OER/Wall0464", "OER/Wall0465";
+					Frame = "OER/Wall0446", "OER/Wall0447";
+					Key = 4;
+					Flags = Door;
+				}
+			}
+
+			Cell
+			{
+				Default
+				{
+					Tiles = 0x64, 0x65;
+					Pattern = "OER/Wall0452", "OER/Wall0453";
+					Frame = "OER/Wall0440", "OER/Wall0441";
+					Flags = Door;
+				}
+			}
+
+			CellSlime
+			{
+				Default
+				{
+					Tiles = 0x66, 0x67;
+					Pattern = "OER/Wall0454", "OER/Wall0455";
+					Frame = "OER/Wall0440", "OER/Wall0441";
+					Flags = Door;
+				}
+			}
+
+			CellWood
+			{
+				Default
+				{
+					Tiles = 0x68, 0x69;
+					Pattern = "OER/Wall0456", "OER/Wall0457";
+					Frame = "OER/Wall0444", "OER/Wall0445";
+					Flags = Door;
+				}
+			}
+		}
+	}
+
+	1
+	{
+		// Remastered: a mutant standing in an area marked by plane-1 178 is a scientist
+		// (SetAuxEnemyAreas, AuxEnemyRemap: en 20 -> 21); PrepareMap moves those codes here
+		8408 = "OerScientist", 1, 0, 0;
+		8409 = "OerScientist", 1, 90, 0;
+		8410 = "OerScientist", 1, 180, 0;
+		8411 = "OerScientist", 1, 270, 0;
+		8412 = "OerScientist", 1, 0, 1;
+		8413 = "OerScientist", 1, 90, 1;
+		8414 = "OerScientist", 1, 180, 1;
+		8415 = "OerScientist", 1, 270, 1;
+		8426 = "OerScientist", 3, 0, 0;
+		8427 = "OerScientist", 3, 90, 0;
+		8428 = "OerScientist", 3, 180, 0;
+		8429 = "OerScientist", 3, 270, 0;
+		8430 = "OerScientist", 3, 0, 1;
+		8431 = "OerScientist", 3, 90, 1;
+		8432 = "OerScientist", 3, 180, 1;
+		8433 = "OerScientist", 3, 270, 1;
+		8444 = "OerScientist", 4, 0, 0;
+		8445 = "OerScientist", 4, 90, 0;
+		8446 = "OerScientist", 4, 180, 0;
+		8447 = "OerScientist", 4, 270, 0;
+		8448 = "OerScientist", 4, 0, 1;
+		8449 = "OerScientist", 4, 90, 1;
+		8450 = "OerScientist", 4, 180, 1;
+		8451 = "OerScientist", 4, 270, 1;
+		// BEGIN oergen statics
+		// SetupGameLevel: plane-1 code -> SpawnStatic(statinfo index)
+		4096 = "OerStat067";
+		4097 = "OerStat068";
+		4103 = "OerStat191";
+		9 = "OerStat192";
+		10 = "OerStat193";
+		11 = "OerStat194";
+		12 = "OerStat195";
+		13 = "OerStat196";
+		14 = "OerStat197";
+		15 = "OerStat198";
+		17 = "OerStat228";
+		18 = "OerStat229";
+		23 = "OerStat000";
+		24 = "OerStat001";
+		25 = "OerStat002";
+		26 = "OerStat003";
+		27 = "OerStat004";
+		28 = "OerStat005";
+		29 = "OerStat006";
+		30 = "OerStat007";
+		31 = "OerStat008";
+		32 = "OerStat009";
+		33 = "OerStat010";
+		34 = "OerStat011";
+		35 = "OerStat012";
+		37 = "OerStat014";
+		38 = "OerStat015";
+		39 = "OerStat016";
+		40 = "OerStat017";
+		41 = "OerStat018";
+		42 = "OerStat019";
+		43 = "OerStat020";
+		44 = "OerStat021";
+		46 = "OerStat023";
+		47 = "OerStat024";
+		48 = "OerStat025";
+		49 = "OerStat026";
+		50 = "OerStat027";
+		51 = "OerStat028";
+		52 = "OerStat029";
+		53 = "OerStat030";
+		54 = "OerStat031";
+		55 = "OerStat032";
+		56 = "OerStat033";
+		57 = "OerStat034";
+		58 = "OerStat035";
+		61 = "OerStat038";
+		62 = "OerStat039";
+		63 = "OerStat040";
+		64 = "OerStat041";
+		65 = "OerStat042";
+		66 = "OerStat043";
+		67 = "OerStat044";
+		68 = "OerStat045";
+		69 = "OerStat046";
+		70 = "OerStat047";
+		71 = "OerStat048";
+		72 = "OerStat049";
+		73 = "OerStat050";
+		74 = "OerStat051";
+		76 = "OerStat053";
+		77 = "OerStat054";
+		78 = "OerStat055";
+		79 = "OerStat056";
+		80 = "OerStat057";
+		81 = "OerStat058";
+		82 = "OerStat059";
+		83 = "OerStat060";
+		84 = "OerStat061";
+		85 = "OerStat062";
+		86 = "OerStat063";
+		88 = "OerStat065";
+		89 = "OerStat066";
+		100 = "OerStat241";
+		101 = "OerStat242";
+		102 = "OerStat243";
+		103 = "OerStat244";
+		104 = "OerStat245";
+		105 = "OerStat246";
+		134 = "OerStat251";
+		135 = "OerStat252";
+		136 = "OerStat253";
+		137 = "OerStat258";
+		170 = "OerStat271";
+		171 = "OerStat278";
+		172 = "OerStat279";
+		173 = "OerStat280";
+		196 = "OerStat249";
+		206 = "OerStat254";
+		207 = "OerStat255";
+		208 = "OerStat256";
+		209 = "OerStat257";
+		214 = "OerStat259";
+		215 = "OerStat260";
+		224 = "OerStat199";
+		225 = "OerStat200";
+		226 = "OerStat201";
+		227 = "OerStat202";
+		228 = "OerStat281";
+		229 = "OerStat282";
+		230 = "OerStat283";
+		231 = "OerStat284";
+		232 = "OerStat285";
+		233 = "OerStat286";
+		242 = "OerStat230";
+		243 = "OerStat231";
+		244 = "OerStat233";
+		245 = "OerStat234";
+		246 = "OerStat235";
+		247 = "OerStat236";
+		248 = "OerStat237";
+		249 = "OerStat238";
+		250 = "OerStat239";
+		251 = "OerStat240";
+		260 = "OerStat158";
+		261 = "OerStat159";
+		262 = "OerStat069";
+		263 = "OerStat070";
+		264 = "OerStat071";
+		266 = "OerStat073";
+		267 = "OerStat074";
+		269 = "OerStat076";
+		270 = "OerStat077";
+		271 = "OerStat078";
+		272 = "OerStat079";
+		273 = "OerStat080";
+		274 = "OerStat081";
+		276 = "OerStat083";
+		277 = "OerStat084";
+		278 = "OerStat085";
+		279 = "OerStat086";
+		280 = "OerStat087";
+		282 = "OerStat089";
+		283 = "OerStat090";
+		284 = "OerStat091";
+		285 = "OerStat092";
+		286 = "OerStat093";
+		287 = "OerStat094";
+		288 = "OerStat095";
+		289 = "OerStat096";
+		290 = "OerStat097";
+		291 = "OerStat098";
+		293 = "OerStat100";
+		294 = "OerStat101";
+		295 = "OerStat102";
+		296 = "OerStat103";
+		297 = "OerStat104";
+		298 = "OerStat105";
+		299 = "OerStat106";
+		301 = "OerStat108";
+		302 = "OerStat109";
+		303 = "OerStat110";
+		304 = "OerStat111";
+		305 = "OerStat112";
+		306 = "OerStat295";
+		307 = "OerStat295";
+		308 = "OerStat294";
+		310 = "OerStat117";
+		311 = "OerStat118";
+		312 = "OerStat119";
+		313 = "OerStat120";
+		314 = "OerStat121";
+		316 = "OerStat123";
+		318 = "OerStat125";
+		319 = "OerStat126";
+		320 = "OerStat127";
+		321 = "OerStat128";
+		323 = "OerStat130";
+		324 = "OerStat131";
+		329 = "OerStat136";
+		330 = "OerStat137";
+		331 = "OerStat138";
+		332 = "OerStat139";
+		333 = "OerStat140";
+		334 = "OerStat141";
+		335 = "OerStat142";
+		336 = "OerStat143";
+		337 = "OerStat144";
+		338 = "OerStat145";
+		339 = "OerStat146";
+		340 = "OerStat147";
+		341 = "OerStat148";
+		342 = "OerStat149";
+		344 = "OerStat151";
+		345 = "OerStat152";
+		346 = "OerStat153";
+		347 = "OerStat154";
+		348 = "OerStat155";
+		349 = "OerStat156";
+		350 = "OerStat157";
+		353 = "OerStat160";
+		354 = "OerStat161";
+		355 = "OerStat162";
+		356 = "OerStat163";
+		357 = "OerStat164";
+		360 = "OerStat167";
+		361 = "OerStat168";
+		364 = "OerStat171";
+		365 = "OerStat172";
+		366 = "OerStat173";
+		367 = "OerStat174";
+		368 = "OerStat175";
+		369 = "OerStat176";
+		370 = "OerStat177";
+		371 = "OerStat297";
+		372 = "OerStat296";
+		373 = "OerStat180";
+		374 = "OerStat181";
+		375 = "OerStat182";
+		376 = "OerStat183";
+		377 = "OerStat184";
+		378 = "OerStat185";
+		379 = "OerStat186";
+		380 = "OerStat187";
+		381 = "OerStat188";
+		382 = "OerStat189";
+		383 = "OerStat190";
+		392 = "OerStat261";
+		393 = "OerStat262";
+		394 = "OerStat263";
+		395 = "OerStat264";
+		396 = "OerStat265";
+		397 = "OerStat266";
+		398 = "OerStat267";
+		399 = "OerStat268";
+		400 = "OerStat269";
+		401 = "OerStat270";
+		402 = "OerStat271";
+		403 = "OerStat272";
+		404 = "OerStat273";
+		405 = "OerStat274";
+		406 = "OerStat275";
+		407 = "OerStat270";
+		417 = "OerStat277";
+		418 = "OerStat291";
+		419 = "OerStat290";
+		420 = "OerStat288";
+		421 = "OerStat289";
+		424 = "OerStat292";
+		425 = "OerStat293";
+		426 = "OerStat209";
+		427 = "OerStat210";
+		428 = "OerStat211";
+		429 = "OerStat212";
+		430 = "OerStat213";
+		431 = "OerStat214";
+		432 = "OerStat215";
+		433 = "OerStat216";
+		434 = "OerStat217";
+		435 = "OerStat218";
+		436 = "OerStat219";
+		437 = "OerStat220";
+		438 = "OerStat221";
+		439 = "OerStat222";
+		440 = "OerStat223";
+		441 = "OerStat224";
+		445 = "OerStat247";
+		446 = "OerStat248";
+		// Remastered's own actors (OerEnemies.zs)
+		4098 = "OerBarrel1";
+		4099 = "OerPr1";
+		16 = "OerBarrel2";
+		36 = "OerPs7";
+		45 = "OerPs8";
+		59 = "OerPs4";
+		60 = "OerPs6";
+		75 = "OerBarrel1";
+		87 = "OerPr7";
+		106 = "OerSpectre";
+		107 = "OerAngel";
+		125 = "OerTrans";
+		142 = "OerUber";
+		143 = "OerWill";
+		160 = "OerGatler";
+		161 = "OerDeath";
+		179 = "OerFat";
+		265 = "OerPs5";
+		268 = "OerPr5";
+		275 = "OerPs3";
+		281 = "OerPr6";
+		292 = "OerPr3";
+		300 = "OerPr4";
+		309 = "OerPsurrenderfr";
+		315 = "OerPr2";
+		317 = "OerPsurrenderbk";
+		322 = "OerStreetlightoff";
+		343 = "OerPrline";
+		351 = "OerBoss";
+		352 = "OerGretel";
+		358 = "OerStreetlighton";
+		359 = "OerPrchattrio";
+		362 = "OerPs1";
+		363 = "OerPs2";
+		384 = "OerGrd2Stand0";
+		385 = "OerGrd2Stand1";
+		386 = "OerGrd2Stand2";
+		387 = "OerGrd2Stand3";
+		388 = "OerGrd2Path0";
+		389 = "OerGrd2Path1";
+		390 = "OerGrd2Path2";
+		391 = "OerGrd2Path3";
+		408 = "OerTort1";
+		410 = "OerTort1";
+		411 = "OerTort2";
+		412 = "OerTort2";
+		414 = "OerTort3";
+		416 = "OerTort3";
+		422 = "OerMinigungd";
+		423 = "OerGdwml";
+		442 = "OerSnowpr1";
+		443 = "OerSnowpr2";
+		444 = "OerSnowman";
+		// END oergen statics
+		99 = "RcExitTile"; // VictoryTile
+		100 = "RcEndLevelTile";
+		102 = "RcAlertTile";
+		509 = "OeoObjectiveExit";
+	}
+}

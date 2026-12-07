@@ -1,0 +1,1094 @@
+// AnimDefs.OEO: VSWAP textures and sprite offsets
+// 466 walls, 1047 sprites
+canvastexture "OEO/Wall0000" 64 64
+canvastexture "OEO/Wall0001" 64 64
+canvastexture "OEO/Wall0002" 64 64
+canvastexture "OEO/Wall0003" 64 64
+canvastexture "OEO/Wall0004" 64 64
+canvastexture "OEO/Wall0005" 64 64
+canvastexture "OEO/Wall0006" 64 64
+canvastexture "OEO/Wall0007" 64 64
+canvastexture "OEO/Wall0008" 64 64
+canvastexture "OEO/Wall0009" 64 64
+canvastexture "OEO/Wall0010" 64 64
+canvastexture "OEO/Wall0011" 64 64
+canvastexture "OEO/Wall0012" 64 64
+canvastexture "OEO/Wall0013" 64 64
+canvastexture "OEO/Wall0014" 64 64
+canvastexture "OEO/Wall0015" 64 64
+canvastexture "OEO/Wall0016" 64 64
+canvastexture "OEO/Wall0017" 64 64
+canvastexture "OEO/Wall0018" 64 64
+canvastexture "OEO/Wall0019" 64 64
+canvastexture "OEO/Wall0020" 64 64
+canvastexture "OEO/Wall0021" 64 64
+canvastexture "OEO/Wall0022" 64 64
+canvastexture "OEO/Wall0023" 64 64
+canvastexture "OEO/Wall0024" 64 64
+canvastexture "OEO/Wall0025" 64 64
+canvastexture "OEO/Wall0026" 64 64
+canvastexture "OEO/Wall0027" 64 64
+canvastexture "OEO/Wall0028" 64 64
+canvastexture "OEO/Wall0029" 64 64
+canvastexture "OEO/Wall0030" 64 64
+canvastexture "OEO/Wall0031" 64 64
+canvastexture "OEO/Wall0032" 64 64
+canvastexture "OEO/Wall0033" 64 64
+canvastexture "OEO/Wall0034" 64 64
+canvastexture "OEO/Wall0035" 64 64
+canvastexture "OEO/Wall0036" 64 64
+canvastexture "OEO/Wall0037" 64 64
+canvastexture "OEO/Wall0038" 64 64
+canvastexture "OEO/Wall0039" 64 64
+canvastexture "OEO/Wall0040" 64 64
+canvastexture "OEO/Wall0041" 64 64
+canvastexture "OEO/Wall0042" 64 64
+canvastexture "OEO/Wall0043" 64 64
+canvastexture "OEO/Wall0044" 64 64
+canvastexture "OEO/Wall0045" 64 64
+canvastexture "OEO/Wall0046" 64 64
+canvastexture "OEO/Wall0047" 64 64
+canvastexture "OEO/Wall0048" 64 64
+canvastexture "OEO/Wall0049" 64 64
+canvastexture "OEO/Wall0050" 64 64
+canvastexture "OEO/Wall0051" 64 64
+canvastexture "OEO/Wall0052" 64 64
+canvastexture "OEO/Wall0053" 64 64
+canvastexture "OEO/Wall0054" 64 64
+canvastexture "OEO/Wall0055" 64 64
+canvastexture "OEO/Wall0056" 64 64
+canvastexture "OEO/Wall0057" 64 64
+canvastexture "OEO/Wall0058" 64 64
+canvastexture "OEO/Wall0059" 64 64
+canvastexture "OEO/Wall0060" 64 64
+canvastexture "OEO/Wall0061" 64 64
+canvastexture "OEO/Wall0062" 64 64
+canvastexture "OEO/Wall0063" 64 64
+canvastexture "OEO/Wall0064" 64 64
+canvastexture "OEO/Wall0065" 64 64
+canvastexture "OEO/Wall0066" 64 64
+canvastexture "OEO/Wall0067" 64 64
+canvastexture "OEO/Wall0068" 64 64
+canvastexture "OEO/Wall0069" 64 64
+canvastexture "OEO/Wall0070" 64 64
+canvastexture "OEO/Wall0071" 64 64
+canvastexture "OEO/Wall0072" 64 64
+canvastexture "OEO/Wall0073" 64 64
+canvastexture "OEO/Wall0074" 64 64
+canvastexture "OEO/Wall0075" 64 64
+canvastexture "OEO/Wall0076" 64 64
+canvastexture "OEO/Wall0077" 64 64
+canvastexture "OEO/Wall0078" 64 64
+canvastexture "OEO/Wall0079" 64 64
+canvastexture "OEO/Wall0080" 64 64
+canvastexture "OEO/Wall0081" 64 64
+canvastexture "OEO/Wall0082" 64 64
+canvastexture "OEO/Wall0083" 64 64
+canvastexture "OEO/Wall0084" 64 64
+canvastexture "OEO/Wall0085" 64 64
+canvastexture "OEO/Wall0086" 64 64
+canvastexture "OEO/Wall0087" 64 64
+canvastexture "OEO/Wall0088" 64 64
+canvastexture "OEO/Wall0089" 64 64
+canvastexture "OEO/Wall0090" 64 64
+canvastexture "OEO/Wall0091" 64 64
+canvastexture "OEO/Wall0092" 64 64
+canvastexture "OEO/Wall0093" 64 64
+canvastexture "OEO/Wall0094" 64 64
+canvastexture "OEO/Wall0095" 64 64
+canvastexture "OEO/Wall0096" 64 64
+canvastexture "OEO/Wall0097" 64 64
+canvastexture "OEO/Wall0098" 64 64
+canvastexture "OEO/Wall0099" 64 64
+canvastexture "OEO/Wall0100" 64 64
+canvastexture "OEO/Wall0101" 64 64
+canvastexture "OEO/Wall0102" 64 64
+canvastexture "OEO/Wall0103" 64 64
+canvastexture "OEO/Wall0104" 64 64
+canvastexture "OEO/Wall0105" 64 64
+canvastexture "OEO/Wall0106" 64 64
+canvastexture "OEO/Wall0107" 64 64
+canvastexture "OEO/Wall0108" 64 64
+canvastexture "OEO/Wall0109" 64 64
+canvastexture "OEO/Wall0110" 64 64
+canvastexture "OEO/Wall0111" 64 64
+canvastexture "OEO/Wall0112" 64 64
+canvastexture "OEO/Wall0113" 64 64
+canvastexture "OEO/Wall0114" 64 64
+canvastexture "OEO/Wall0115" 64 64
+canvastexture "OEO/Wall0116" 64 64
+canvastexture "OEO/Wall0117" 64 64
+canvastexture "OEO/Wall0118" 64 64
+canvastexture "OEO/Wall0119" 64 64
+canvastexture "OEO/Wall0120" 64 64
+canvastexture "OEO/Wall0121" 64 64
+canvastexture "OEO/Wall0122" 64 64
+canvastexture "OEO/Wall0123" 64 64
+canvastexture "OEO/Wall0124" 64 64
+canvastexture "OEO/Wall0125" 64 64
+canvastexture "OEO/Wall0126" 64 64
+canvastexture "OEO/Wall0127" 64 64
+canvastexture "OEO/Wall0128" 64 64
+canvastexture "OEO/Wall0129" 64 64
+canvastexture "OEO/Wall0130" 64 64
+canvastexture "OEO/Wall0131" 64 64
+canvastexture "OEO/Wall0132" 64 64
+canvastexture "OEO/Wall0133" 64 64
+canvastexture "OEO/Wall0134" 64 64
+canvastexture "OEO/Wall0135" 64 64
+canvastexture "OEO/Wall0136" 64 64
+canvastexture "OEO/Wall0137" 64 64
+canvastexture "OEO/Wall0138" 64 64
+canvastexture "OEO/Wall0139" 64 64
+canvastexture "OEO/Wall0140" 64 64
+canvastexture "OEO/Wall0141" 64 64
+canvastexture "OEO/Wall0142" 64 64
+canvastexture "OEO/Wall0143" 64 64
+canvastexture "OEO/Wall0144" 64 64
+canvastexture "OEO/Wall0145" 64 64
+canvastexture "OEO/Wall0146" 64 64
+canvastexture "OEO/Wall0147" 64 64
+canvastexture "OEO/Wall0148" 64 64
+canvastexture "OEO/Wall0149" 64 64
+canvastexture "OEO/Wall0150" 64 64
+canvastexture "OEO/Wall0151" 64 64
+canvastexture "OEO/Wall0152" 64 64
+canvastexture "OEO/Wall0153" 64 64
+canvastexture "OEO/Wall0154" 64 64
+canvastexture "OEO/Wall0155" 64 64
+canvastexture "OEO/Wall0156" 64 64
+canvastexture "OEO/Wall0157" 64 64
+canvastexture "OEO/Wall0158" 64 64
+canvastexture "OEO/Wall0159" 64 64
+canvastexture "OEO/Wall0160" 64 64
+canvastexture "OEO/Wall0161" 64 64
+canvastexture "OEO/Wall0162" 64 64
+canvastexture "OEO/Wall0163" 64 64
+canvastexture "OEO/Wall0164" 64 64
+canvastexture "OEO/Wall0165" 64 64
+canvastexture "OEO/Wall0166" 64 64
+canvastexture "OEO/Wall0167" 64 64
+canvastexture "OEO/Wall0168" 64 64
+canvastexture "OEO/Wall0169" 64 64
+canvastexture "OEO/Wall0170" 64 64
+canvastexture "OEO/Wall0171" 64 64
+canvastexture "OEO/Wall0172" 64 64
+canvastexture "OEO/Wall0173" 64 64
+canvastexture "OEO/Wall0174" 64 64
+canvastexture "OEO/Wall0175" 64 64
+canvastexture "OEO/Wall0176" 64 64
+canvastexture "OEO/Wall0177" 64 64
+canvastexture "OEO/Wall0178" 64 64
+canvastexture "OEO/Wall0179" 64 64
+canvastexture "OEO/Wall0180" 64 64
+canvastexture "OEO/Wall0181" 64 64
+canvastexture "OEO/Wall0182" 64 64
+canvastexture "OEO/Wall0183" 64 64
+canvastexture "OEO/Wall0184" 64 64
+canvastexture "OEO/Wall0185" 64 64
+canvastexture "OEO/Wall0186" 64 64
+canvastexture "OEO/Wall0187" 64 64
+canvastexture "OEO/Wall0188" 64 64
+canvastexture "OEO/Wall0189" 64 64
+canvastexture "OEO/Wall0190" 64 64
+canvastexture "OEO/Wall0191" 64 64
+canvastexture "OEO/Wall0192" 64 64
+canvastexture "OEO/Wall0193" 64 64
+canvastexture "OEO/Wall0194" 64 64
+canvastexture "OEO/Wall0195" 64 64
+canvastexture "OEO/Wall0196" 64 64
+canvastexture "OEO/Wall0197" 64 64
+canvastexture "OEO/Wall0198" 64 64
+canvastexture "OEO/Wall0199" 64 64
+canvastexture "OEO/Wall0200" 64 64
+canvastexture "OEO/Wall0201" 64 64
+canvastexture "OEO/Wall0202" 64 64
+canvastexture "OEO/Wall0203" 64 64
+canvastexture "OEO/Wall0204" 64 64
+canvastexture "OEO/Wall0205" 64 64
+canvastexture "OEO/Wall0206" 64 64
+canvastexture "OEO/Wall0207" 64 64
+canvastexture "OEO/Wall0208" 64 64
+canvastexture "OEO/Wall0209" 64 64
+canvastexture "OEO/Wall0210" 64 64
+canvastexture "OEO/Wall0211" 64 64
+canvastexture "OEO/Wall0212" 64 64
+canvastexture "OEO/Wall0213" 64 64
+canvastexture "OEO/Wall0214" 64 64
+canvastexture "OEO/Wall0215" 64 64
+canvastexture "OEO/Wall0216" 64 64
+canvastexture "OEO/Wall0217" 64 64
+canvastexture "OEO/Wall0218" 64 64
+canvastexture "OEO/Wall0219" 64 64
+canvastexture "OEO/Wall0220" 64 64
+canvastexture "OEO/Wall0221" 64 64
+canvastexture "OEO/Wall0222" 64 64
+canvastexture "OEO/Wall0223" 64 64
+canvastexture "OEO/Wall0224" 64 64
+canvastexture "OEO/Wall0225" 64 64
+canvastexture "OEO/Wall0226" 64 64
+canvastexture "OEO/Wall0227" 64 64
+canvastexture "OEO/Wall0228" 64 64
+canvastexture "OEO/Wall0229" 64 64
+canvastexture "OEO/Wall0230" 64 64
+canvastexture "OEO/Wall0231" 64 64
+canvastexture "OEO/Wall0232" 64 64
+canvastexture "OEO/Wall0233" 64 64
+canvastexture "OEO/Wall0234" 64 64
+canvastexture "OEO/Wall0235" 64 64
+canvastexture "OEO/Wall0236" 64 64
+canvastexture "OEO/Wall0237" 64 64
+canvastexture "OEO/Wall0238" 64 64
+canvastexture "OEO/Wall0239" 64 64
+canvastexture "OEO/Wall0240" 64 64
+canvastexture "OEO/Wall0241" 64 64
+canvastexture "OEO/Wall0242" 64 64
+canvastexture "OEO/Wall0243" 64 64
+canvastexture "OEO/Wall0244" 64 64
+canvastexture "OEO/Wall0245" 64 64
+canvastexture "OEO/Wall0246" 64 64
+canvastexture "OEO/Wall0247" 64 64
+canvastexture "OEO/Wall0248" 64 64
+canvastexture "OEO/Wall0249" 64 64
+canvastexture "OEO/Wall0250" 64 64
+canvastexture "OEO/Wall0251" 64 64
+canvastexture "OEO/Wall0252" 64 64
+canvastexture "OEO/Wall0253" 64 64
+canvastexture "OEO/Wall0254" 64 64
+canvastexture "OEO/Wall0255" 64 64
+canvastexture "OEO/Wall0256" 64 64
+canvastexture "OEO/Wall0257" 64 64
+canvastexture "OEO/Wall0258" 64 64
+canvastexture "OEO/Wall0259" 64 64
+canvastexture "OEO/Wall0260" 64 64
+canvastexture "OEO/Wall0261" 64 64
+canvastexture "OEO/Wall0262" 64 64
+canvastexture "OEO/Wall0263" 64 64
+canvastexture "OEO/Wall0264" 64 64
+canvastexture "OEO/Wall0265" 64 64
+canvastexture "OEO/Wall0266" 64 64
+canvastexture "OEO/Wall0267" 64 64
+canvastexture "OEO/Wall0268" 64 64
+canvastexture "OEO/Wall0269" 64 64
+canvastexture "OEO/Wall0270" 64 64
+canvastexture "OEO/Wall0271" 64 64
+canvastexture "OEO/Wall0272" 64 64
+canvastexture "OEO/Wall0273" 64 64
+canvastexture "OEO/Wall0274" 64 64
+canvastexture "OEO/Wall0275" 64 64
+canvastexture "OEO/Wall0276" 64 64
+canvastexture "OEO/Wall0277" 64 64
+canvastexture "OEO/Wall0278" 64 64
+canvastexture "OEO/Wall0279" 64 64
+canvastexture "OEO/Wall0280" 64 64
+canvastexture "OEO/Wall0281" 64 64
+canvastexture "OEO/Wall0282" 64 64
+canvastexture "OEO/Wall0283" 64 64
+canvastexture "OEO/Wall0284" 64 64
+canvastexture "OEO/Wall0285" 64 64
+canvastexture "OEO/Wall0286" 64 64
+canvastexture "OEO/Wall0287" 64 64
+canvastexture "OEO/Wall0288" 64 64
+canvastexture "OEO/Wall0289" 64 64
+canvastexture "OEO/Wall0290" 64 64
+canvastexture "OEO/Wall0291" 64 64
+canvastexture "OEO/Wall0292" 64 64
+canvastexture "OEO/Wall0293" 64 64
+canvastexture "OEO/Wall0294" 64 64
+canvastexture "OEO/Wall0295" 64 64
+canvastexture "OEO/Wall0296" 64 64
+canvastexture "OEO/Wall0297" 64 64
+canvastexture "OEO/Wall0298" 64 64
+canvastexture "OEO/Wall0299" 64 64
+canvastexture "OEO/Wall0300" 64 64
+canvastexture "OEO/Wall0301" 64 64
+canvastexture "OEO/Wall0302" 64 64
+canvastexture "OEO/Wall0303" 64 64
+canvastexture "OEO/Wall0304" 64 64
+canvastexture "OEO/Wall0305" 64 64
+canvastexture "OEO/Wall0306" 64 64
+canvastexture "OEO/Wall0307" 64 64
+canvastexture "OEO/Wall0308" 64 64
+canvastexture "OEO/Wall0309" 64 64
+canvastexture "OEO/Wall0310" 64 64
+canvastexture "OEO/Wall0311" 64 64
+canvastexture "OEO/Wall0312" 64 64
+canvastexture "OEO/Wall0313" 64 64
+canvastexture "OEO/Wall0314" 64 64
+canvastexture "OEO/Wall0315" 64 64
+canvastexture "OEO/Wall0316" 64 64
+canvastexture "OEO/Wall0317" 64 64
+canvastexture "OEO/Wall0318" 64 64
+canvastexture "OEO/Wall0319" 64 64
+canvastexture "OEO/Wall0320" 64 64
+canvastexture "OEO/Wall0321" 64 64
+canvastexture "OEO/Wall0322" 64 64
+canvastexture "OEO/Wall0323" 64 64
+canvastexture "OEO/Wall0324" 64 64
+canvastexture "OEO/Wall0325" 64 64
+canvastexture "OEO/Wall0326" 64 64
+canvastexture "OEO/Wall0327" 64 64
+canvastexture "OEO/Wall0328" 64 64
+canvastexture "OEO/Wall0329" 64 64
+canvastexture "OEO/Wall0330" 64 64
+canvastexture "OEO/Wall0331" 64 64
+canvastexture "OEO/Wall0332" 64 64
+canvastexture "OEO/Wall0333" 64 64
+canvastexture "OEO/Wall0334" 64 64
+canvastexture "OEO/Wall0335" 64 64
+canvastexture "OEO/Wall0336" 64 64
+canvastexture "OEO/Wall0337" 64 64
+canvastexture "OEO/Wall0338" 64 64
+canvastexture "OEO/Wall0339" 64 64
+canvastexture "OEO/Wall0340" 64 64
+canvastexture "OEO/Wall0341" 64 64
+canvastexture "OEO/Wall0342" 64 64
+canvastexture "OEO/Wall0343" 64 64
+canvastexture "OEO/Wall0344" 64 64
+canvastexture "OEO/Wall0345" 64 64
+canvastexture "OEO/Wall0346" 64 64
+canvastexture "OEO/Wall0347" 64 64
+canvastexture "OEO/Wall0348" 64 64
+canvastexture "OEO/Wall0349" 64 64
+canvastexture "OEO/Wall0350" 64 64
+canvastexture "OEO/Wall0351" 64 64
+canvastexture "OEO/Wall0352" 64 64
+canvastexture "OEO/Wall0353" 64 64
+canvastexture "OEO/Wall0354" 64 64
+canvastexture "OEO/Wall0355" 64 64
+canvastexture "OEO/Wall0356" 64 64
+canvastexture "OEO/Wall0357" 64 64
+canvastexture "OEO/Wall0358" 64 64
+canvastexture "OEO/Wall0359" 64 64
+canvastexture "OEO/Wall0360" 64 64
+canvastexture "OEO/Wall0361" 64 64
+canvastexture "OEO/Wall0362" 64 64
+canvastexture "OEO/Wall0363" 64 64
+canvastexture "OEO/Wall0364" 64 64
+canvastexture "OEO/Wall0365" 64 64
+canvastexture "OEO/Wall0366" 64 64
+canvastexture "OEO/Wall0367" 64 64
+canvastexture "OEO/Wall0368" 64 64
+canvastexture "OEO/Wall0369" 64 64
+canvastexture "OEO/Wall0370" 64 64
+canvastexture "OEO/Wall0371" 64 64
+canvastexture "OEO/Wall0372" 64 64
+canvastexture "OEO/Wall0373" 64 64
+canvastexture "OEO/Wall0374" 64 64
+canvastexture "OEO/Wall0375" 64 64
+canvastexture "OEO/Wall0376" 64 64
+canvastexture "OEO/Wall0377" 64 64
+canvastexture "OEO/Wall0378" 64 64
+canvastexture "OEO/Wall0379" 64 64
+canvastexture "OEO/Wall0380" 64 64
+canvastexture "OEO/Wall0381" 64 64
+canvastexture "OEO/Wall0382" 64 64
+canvastexture "OEO/Wall0383" 64 64
+canvastexture "OEO/Wall0384" 64 64
+canvastexture "OEO/Wall0385" 64 64
+canvastexture "OEO/Wall0386" 64 64
+canvastexture "OEO/Wall0387" 64 64
+canvastexture "OEO/Wall0388" 64 64
+canvastexture "OEO/Wall0389" 64 64
+canvastexture "OEO/Wall0390" 64 64
+canvastexture "OEO/Wall0391" 64 64
+canvastexture "OEO/Wall0392" 64 64
+canvastexture "OEO/Wall0393" 64 64
+canvastexture "OEO/Wall0394" 64 64
+canvastexture "OEO/Wall0395" 64 64
+canvastexture "OEO/Wall0396" 64 64
+canvastexture "OEO/Wall0397" 64 64
+canvastexture "OEO/Wall0398" 64 64
+canvastexture "OEO/Wall0399" 64 64
+canvastexture "OEO/Wall0400" 64 64
+canvastexture "OEO/Wall0401" 64 64
+canvastexture "OEO/Wall0402" 64 64
+canvastexture "OEO/Wall0403" 64 64
+canvastexture "OEO/Wall0404" 64 64
+canvastexture "OEO/Wall0405" 64 64
+canvastexture "OEO/Wall0406" 64 64
+canvastexture "OEO/Wall0407" 64 64
+canvastexture "OEO/Wall0408" 64 64
+canvastexture "OEO/Wall0409" 64 64
+canvastexture "OEO/Wall0410" 64 64
+canvastexture "OEO/Wall0411" 64 64
+canvastexture "OEO/Wall0412" 64 64
+canvastexture "OEO/Wall0413" 64 64
+canvastexture "OEO/Wall0414" 64 64
+canvastexture "OEO/Wall0415" 64 64
+canvastexture "OEO/Wall0416" 64 64
+canvastexture "OEO/Wall0417" 64 64
+canvastexture "OEO/Wall0418" 64 64
+canvastexture "OEO/Wall0419" 64 64
+canvastexture "OEO/Wall0420" 64 64
+canvastexture "OEO/Wall0421" 64 64
+canvastexture "OEO/Wall0422" 64 64
+canvastexture "OEO/Wall0423" 64 64
+canvastexture "OEO/Wall0424" 64 64
+canvastexture "OEO/Wall0425" 64 64
+canvastexture "OEO/Wall0426" 64 64
+canvastexture "OEO/Wall0427" 64 64
+canvastexture "OEO/Wall0428" 64 64
+canvastexture "OEO/Wall0429" 64 64
+canvastexture "OEO/Wall0430" 64 64
+canvastexture "OEO/Wall0431" 64 64
+canvastexture "OEO/Wall0432" 64 64
+canvastexture "OEO/Wall0433" 64 64
+canvastexture "OEO/Wall0434" 64 64
+canvastexture "OEO/Wall0435" 64 64
+canvastexture "OEO/Wall0436" 64 64
+canvastexture "OEO/Wall0437" 64 64
+canvastexture "OEO/Wall0438" 64 64
+canvastexture "OEO/Wall0439" 64 64
+canvastexture "OEO/Wall0440" 64 64
+canvastexture "OEO/Wall0441" 64 64
+canvastexture "OEO/Wall0442" 64 64
+canvastexture "OEO/Wall0443" 64 64
+canvastexture "OEO/Wall0444" 64 64
+canvastexture "OEO/Wall0445" 64 64
+canvastexture "OEO/Wall0446" 64 64
+canvastexture "OEO/Wall0447" 64 64
+canvastexture "OEO/Wall0448" 64 64
+canvastexture "OEO/Wall0449" 64 64
+canvastexture "OEO/Wall0450" 64 64
+canvastexture "OEO/Wall0451" 64 64
+canvastexture "OEO/Wall0452" 64 64
+canvastexture "OEO/Wall0453" 64 64
+canvastexture "OEO/Wall0454" 64 64
+canvastexture "OEO/Wall0455" 64 64
+canvastexture "OEO/Wall0456" 64 64
+canvastexture "OEO/Wall0457" 64 64
+canvastexture "OEO/Wall0458" 64 64
+canvastexture "OEO/Wall0459" 64 64
+canvastexture "OEO/Wall0460" 64 64
+canvastexture "OEO/Wall0461" 64 64
+canvastexture "OEO/Wall0462" 64 64
+canvastexture "OEO/Wall0463" 64 64
+canvastexture "OEO/Wall0464" 64 64
+canvastexture "OEO/Wall0465" 64 64
+canvastexture "O016F0" 64 64 translucent offset -128 -97
+canvastexture "O016G0" 64 64 translucent offset -128 -97
+canvastexture "O016H0" 64 64 translucent offset -128 -97
+canvastexture "O016I0" 64 64 translucent offset -128 -97
+canvastexture "O016J0" 64 64 translucent offset -128 -97
+canvastexture "O016K0" 64 64 translucent offset -128 -97
+canvastexture "O016L0" 64 64 translucent offset -128 -97
+canvastexture "O016M0" 64 64 translucent offset 32 64
+canvastexture "O016N0" 64 64 translucent offset 32 64
+canvastexture "O016O0" 64 64 translucent offset 32 64
+canvastexture "O016P0" 64 64 translucent offset 32 64
+canvastexture "O016Q0" 64 64 translucent offset 32 64
+canvastexture "O016R0" 64 64 translucent offset 32 64
+canvastexture "O016S0" 64 64 translucent offset 32 64
+canvastexture "O016T0" 64 64 translucent offset 32 64
+canvastexture "O016U0" 64 64 translucent offset 32 64
+canvastexture "O016V0" 64 64 translucent offset 32 64
+canvastexture "O016W0" 64 64 translucent offset 32 64
+canvastexture "O016X0" 64 64 translucent offset 32 64
+canvastexture "O016Y0" 64 64 translucent offset 32 64
+canvastexture "O016Z0" 64 64 translucent offset 32 64
+canvastexture "O017A0" 64 64 translucent offset 32 64
+canvastexture "O017B0" 64 64 translucent offset 32 64
+canvastexture "O017C0" 64 64 translucent offset 32 64
+canvastexture "O017D0" 64 64 translucent offset 32 64
+canvastexture "O017E0" 64 64 translucent offset 32 64
+canvastexture "O017F0" 64 64 translucent offset 32 64
+canvastexture "O017G0" 64 64 translucent offset 32 64
+canvastexture "O017H0" 64 64 translucent offset 32 64
+canvastexture "O017I0" 64 64 translucent offset 32 64
+canvastexture "O017J0" 64 64 translucent offset 32 64
+canvastexture "O017K0" 64 64 translucent offset 32 64
+canvastexture "O017L0" 64 64 translucent offset 32 64
+canvastexture "O017M0" 64 64 translucent offset 32 64
+canvastexture "O017N0" 64 64 translucent offset 32 64
+canvastexture "O017O0" 64 64 translucent offset 32 64
+canvastexture "O017P0" 64 64 translucent offset 32 64
+canvastexture "O017Q0" 64 64 translucent offset 32 64
+canvastexture "O017R0" 64 64 translucent offset 32 64
+canvastexture "O017S0" 64 64 translucent offset 32 64
+canvastexture "O017T0" 64 64 translucent offset 32 64
+canvastexture "O017U0" 64 64 translucent offset 32 64
+canvastexture "O017V0" 64 64 translucent offset 32 64
+canvastexture "O017W0" 64 64 translucent offset 32 64
+canvastexture "O017X0" 64 64 translucent offset 32 64
+canvastexture "O017Y0" 64 64 translucent offset 32 64
+canvastexture "O017Z0" 64 64 translucent offset 32 64
+canvastexture "O018A0" 64 64 translucent offset 32 64
+canvastexture "O018B0" 64 64 translucent offset 32 64
+canvastexture "O018C0" 64 64 translucent offset 32 64
+canvastexture "O018D0" 64 64 translucent offset 32 64
+canvastexture "O018E0" 64 64 translucent offset 32 64
+canvastexture "O018F0" 64 64 translucent offset 32 64
+canvastexture "O018G0" 64 64 translucent offset 32 64
+canvastexture "O018H0" 64 64 translucent offset 32 64
+canvastexture "O018I0" 64 64 translucent offset 32 64
+canvastexture "O018J0" 64 64 translucent offset 32 64
+canvastexture "O018K0" 64 64 translucent offset 32 64
+canvastexture "O018L0" 64 64 translucent offset 32 64
+canvastexture "O018M0" 64 64 translucent offset 32 64
+canvastexture "O018N0" 64 64 translucent offset 32 64
+canvastexture "O018O0" 64 64 translucent offset 32 64
+canvastexture "O018P0" 64 64 translucent offset 32 64
+canvastexture "O018Q0" 64 64 translucent offset 32 64
+canvastexture "O018R0" 64 64 translucent offset 32 64
+canvastexture "O018S0" 64 64 translucent offset 32 64
+canvastexture "O018T0" 64 64 translucent offset 32 64
+canvastexture "O018U0" 64 64 translucent offset 32 64
+canvastexture "O018V0" 64 64 translucent offset 32 64
+canvastexture "O018W0" 64 64 translucent offset 32 64
+canvastexture "O018X0" 64 64 translucent offset 32 64
+canvastexture "O018Y0" 64 64 translucent offset 32 64
+canvastexture "O018Z0" 64 64 translucent offset 32 64
+canvastexture "O019A0" 64 64 translucent offset 32 64
+canvastexture "O019B0" 64 64 translucent offset 32 64
+canvastexture "O019C0" 64 64 translucent offset 32 64
+canvastexture "O019D0" 64 64 translucent offset 32 64
+canvastexture "O019E0" 64 64 translucent offset 32 64
+canvastexture "O019F0" 64 64 translucent offset 32 64
+canvastexture "O019G0" 64 64 translucent offset 32 64
+canvastexture "O019H0" 64 64 translucent offset 32 64
+canvastexture "O019I0" 64 64 translucent offset 32 64
+canvastexture "O019J0" 64 64 translucent offset 32 64
+canvastexture "O019K0" 64 64 translucent offset 32 64
+canvastexture "O019L0" 64 64 translucent offset 32 64
+canvastexture "O019M0" 64 64 translucent offset 32 64
+canvastexture "O019N0" 64 64 translucent offset 32 64
+canvastexture "O019O0" 64 64 translucent offset 32 64
+canvastexture "O019P0" 64 64 translucent offset 32 64
+canvastexture "O019Q0" 64 64 translucent offset 32 64
+canvastexture "O019R0" 64 64 translucent offset 32 64
+canvastexture "O019S0" 64 64 translucent offset 32 64
+canvastexture "O019T0" 64 64 translucent offset 32 64
+canvastexture "O019U0" 64 64 translucent offset 32 64
+canvastexture "O019V0" 64 64 translucent offset 32 64
+canvastexture "O019W0" 64 64 translucent offset 32 64
+canvastexture "O019X0" 64 64 translucent offset 32 64
+canvastexture "O019Y0" 64 64 translucent offset 32 64
+canvastexture "O019Z0" 64 64 translucent offset 32 64
+canvastexture "O020A0" 64 64 translucent offset 32 64
+canvastexture "O020B0" 64 64 translucent offset 32 64
+canvastexture "O020C0" 64 64 translucent offset 32 64
+canvastexture "O020D0" 64 64 translucent offset 32 64
+canvastexture "O020E0" 64 64 translucent offset 32 64
+canvastexture "O020F0" 64 64 translucent offset 32 64
+canvastexture "O020G0" 64 64 translucent offset 32 64
+canvastexture "O020H0" 64 64 translucent offset 32 64
+canvastexture "O020I0" 64 64 translucent offset 32 64
+canvastexture "O020J0" 64 64 translucent offset 32 64
+canvastexture "O020K0" 64 64 translucent offset 32 64
+canvastexture "O020L0" 64 64 translucent offset 32 64
+canvastexture "O020M0" 64 64 translucent offset 32 64
+canvastexture "O020N0" 64 64 translucent offset 32 64
+canvastexture "O020O0" 64 64 translucent offset 32 64
+canvastexture "O020P0" 64 64 translucent offset 32 64
+canvastexture "O020Q0" 64 64 translucent offset 32 64
+canvastexture "O020R0" 64 64 translucent offset 32 64
+canvastexture "O020S0" 64 64 translucent offset 32 64
+canvastexture "O020T0" 64 64 translucent offset 32 64
+canvastexture "O020U0" 64 64 translucent offset 32 64
+canvastexture "O020V0" 64 64 translucent offset 32 64
+canvastexture "O020W0" 64 64 translucent offset 32 64
+canvastexture "O020X0" 64 64 translucent offset 32 64
+canvastexture "O020Y0" 64 64 translucent offset 32 64
+canvastexture "O020Z0" 64 64 translucent offset 32 64
+canvastexture "O021A0" 64 64 translucent offset 32 64
+canvastexture "O021B0" 64 64 translucent offset 32 64
+canvastexture "O021C0" 64 64 translucent offset 32 64
+canvastexture "O021D0" 64 64 translucent offset 32 64
+canvastexture "O021E0" 64 64 translucent offset 32 64
+canvastexture "O021F0" 64 64 translucent offset 32 64
+canvastexture "O021G0" 64 64 translucent offset 32 64
+canvastexture "O021H0" 64 64 translucent offset 32 64
+canvastexture "O021I0" 64 64 translucent offset 32 64
+canvastexture "O021J0" 64 64 translucent offset 32 64
+canvastexture "O021K0" 64 64 translucent offset 32 64
+canvastexture "O021L0" 64 64 translucent offset 32 64
+canvastexture "O021M0" 64 64 translucent offset 32 64
+canvastexture "O021N0" 64 64 translucent offset 32 64
+canvastexture "O021O0" 64 64 translucent offset 32 64
+canvastexture "O021P0" 64 64 translucent offset 32 64
+canvastexture "O021Q0" 64 64 translucent offset 32 64
+canvastexture "O021R0" 64 64 translucent offset 32 64
+canvastexture "O021S0" 64 64 translucent offset 32 64
+canvastexture "O021T0" 64 64 translucent offset 32 64
+canvastexture "O021U0" 64 64 translucent offset 32 64
+canvastexture "O021V0" 64 64 translucent offset 32 64
+canvastexture "O021W0" 64 64 translucent offset 32 64
+canvastexture "O021X0" 64 64 translucent offset 32 64
+canvastexture "O021Y0" 64 64 translucent offset 32 64
+canvastexture "O021Z0" 64 64 translucent offset 32 64
+canvastexture "O022A0" 64 64 translucent offset 32 64
+canvastexture "O022B0" 64 64 translucent offset 32 64
+canvastexture "O022C0" 64 64 translucent offset 32 64
+canvastexture "O022D0" 64 64 translucent offset 32 64
+canvastexture "O022E0" 64 64 translucent offset 32 64
+canvastexture "O022F0" 64 64 translucent offset 32 64
+canvastexture "O022G0" 64 64 translucent offset 32 64
+canvastexture "O022H0" 64 64 translucent offset 32 64
+canvastexture "O022I0" 64 64 translucent offset 32 64
+canvastexture "O022J0" 64 64 translucent offset 32 64
+canvastexture "O022K0" 64 64 translucent offset 32 64
+canvastexture "O022L0" 64 64 translucent offset 32 64
+canvastexture "O022M0" 64 64 translucent offset 32 64
+canvastexture "O022N0" 64 64 translucent offset 32 64
+canvastexture "O022O0" 64 64 translucent offset 32 64
+canvastexture "O022P0" 64 64 translucent offset 32 64
+canvastexture "O022Q0" 64 64 translucent offset 32 64
+canvastexture "O022R0" 64 64 translucent offset 32 64
+canvastexture "O022S0" 64 64 translucent offset 32 64
+canvastexture "O022T0" 64 64 translucent offset 32 64
+canvastexture "O022U0" 64 64 translucent offset 32 64
+canvastexture "O022V0" 64 64 translucent offset 32 64
+canvastexture "O022W0" 64 64 translucent offset 32 64
+canvastexture "O022X0" 64 64 translucent offset 32 64
+canvastexture "O022Y0" 64 64 translucent offset 32 64
+canvastexture "O022Z0" 64 64 translucent offset 32 64
+canvastexture "O023A0" 64 64 translucent offset 32 64
+canvastexture "O023B0" 64 64 translucent offset 32 64
+canvastexture "O023C0" 64 64 translucent offset 32 64
+canvastexture "O023D0" 64 64 translucent offset 32 64
+canvastexture "O023E0" 64 64 translucent offset 32 64
+canvastexture "O023F0" 64 64 translucent offset 32 64
+canvastexture "O023G0" 64 64 translucent offset 32 64
+canvastexture "O023H0" 64 64 translucent offset 32 64
+canvastexture "O023I0" 64 64 translucent offset 32 64
+canvastexture "O023J0" 64 64 translucent offset 32 64
+canvastexture "O023K0" 64 64 translucent offset 32 64
+canvastexture "O023L0" 64 64 translucent offset 32 64
+canvastexture "O023M0" 64 64 translucent offset 32 64
+canvastexture "O023N0" 64 64 translucent offset 32 64
+canvastexture "O023O0" 64 64 translucent offset 32 64
+canvastexture "O023P0" 64 64 translucent offset 32 64
+canvastexture "O023Q0" 64 64 translucent offset 32 64
+canvastexture "O023R0" 64 64 translucent offset 32 64
+canvastexture "O023S0" 64 64 translucent offset 32 64
+canvastexture "O023T0" 64 64 translucent offset 32 64
+canvastexture "O023U0" 64 64 translucent offset 32 64
+canvastexture "O023V0" 64 64 translucent offset 32 64
+canvastexture "O023W0" 64 64 translucent offset 32 64
+canvastexture "O023X0" 64 64 translucent offset 32 64
+canvastexture "O023Y0" 64 64 translucent offset 32 64
+canvastexture "O023Z0" 64 64 translucent offset 32 64
+canvastexture "O024A0" 64 64 translucent offset 32 64
+canvastexture "O024B0" 64 64 translucent offset 32 64
+canvastexture "O024C0" 64 64 translucent offset 32 64
+canvastexture "O024D0" 64 64 translucent offset 32 64
+canvastexture "O024E0" 64 64 translucent offset 32 64
+canvastexture "O024F0" 64 64 translucent offset 32 64
+canvastexture "O024G0" 64 64 translucent offset 32 64
+canvastexture "O024H0" 64 64 translucent offset 32 64
+canvastexture "O024I0" 64 64 translucent offset 32 64
+canvastexture "O024J0" 64 64 translucent offset 32 64
+canvastexture "O024K0" 64 64 translucent offset 32 64
+canvastexture "O024L0" 64 64 translucent offset 32 64
+canvastexture "O024M0" 64 64 translucent offset 32 64
+canvastexture "O024N0" 64 64 translucent offset 32 64
+canvastexture "O024O0" 64 64 translucent offset 32 64
+canvastexture "O024P0" 64 64 translucent offset 32 64
+canvastexture "O024Q0" 64 64 translucent offset 32 64
+canvastexture "O024R0" 64 64 translucent offset 32 64
+canvastexture "O024S0" 64 64 translucent offset 32 64
+canvastexture "O024T0" 64 64 translucent offset 32 64
+canvastexture "O024U0" 64 64 translucent offset 32 64
+canvastexture "O024V0" 64 64 translucent offset 32 64
+canvastexture "O024W0" 64 64 translucent offset 32 64
+canvastexture "O024X0" 64 64 translucent offset 32 64
+canvastexture "O024Y0" 64 64 translucent offset 32 64
+canvastexture "O024Z0" 64 64 translucent offset 32 64
+canvastexture "O025A0" 64 64 translucent offset 32 64
+canvastexture "O025B0" 64 64 translucent offset 32 64
+canvastexture "O025C0" 64 64 translucent offset 32 64
+canvastexture "O025D0" 64 64 translucent offset 32 64
+canvastexture "O025E0" 64 64 translucent offset 32 64
+canvastexture "O025F0" 64 64 translucent offset 32 64
+canvastexture "O025G0" 64 64 translucent offset 32 64
+canvastexture "O025H0" 64 64 translucent offset 32 64
+canvastexture "O025I0" 64 64 translucent offset 32 64
+canvastexture "O025J0" 64 64 translucent offset 32 64
+canvastexture "O025K0" 64 64 translucent offset 32 64
+canvastexture "O025L0" 64 64 translucent offset 32 64
+canvastexture "O025M0" 64 64 translucent offset 32 64
+canvastexture "O025N0" 64 64 translucent offset 32 64
+canvastexture "O025O0" 64 64 translucent offset 32 64
+canvastexture "O025P0" 64 64 translucent offset 32 64
+canvastexture "O025Q0" 64 64 translucent offset 32 64
+canvastexture "O025R0" 64 64 translucent offset 32 64
+canvastexture "O025S0" 64 64 translucent offset 32 64
+canvastexture "O025T0" 64 64 translucent offset 32 64
+canvastexture "O025U0" 64 64 translucent offset 32 64
+canvastexture "O025V0" 64 64 translucent offset 32 64
+canvastexture "O025W0" 64 64 translucent offset 32 64
+canvastexture "O025X0" 64 64 translucent offset 32 64
+canvastexture "O025Y0" 64 64 translucent offset 32 64
+canvastexture "O025Z0" 64 64 translucent offset 32 64
+canvastexture "O026A0" 64 64 translucent offset 32 64
+canvastexture "O026B0" 64 64 translucent offset 32 64
+canvastexture "O026C0" 64 64 translucent offset 32 64
+canvastexture "O026D0" 64 64 translucent offset 32 64
+canvastexture "O026E0" 64 64 translucent offset 32 64
+canvastexture "O026F0" 64 64 translucent offset 32 64
+canvastexture "O026G0" 64 64 translucent offset 32 64
+canvastexture "O026H0" 64 64 translucent offset 32 64
+canvastexture "O026I0" 64 64 translucent offset 32 64
+canvastexture "O026J0" 64 64 translucent offset 32 64
+canvastexture "O026K0" 64 64 translucent offset 32 64
+canvastexture "O026L0" 64 64 translucent offset 32 64
+canvastexture "O026M0" 64 64 translucent offset 32 64
+canvastexture "O026N0" 64 64 translucent offset 32 64
+canvastexture "O026O0" 64 64 translucent offset 32 64
+canvastexture "O026P0" 64 64 translucent offset 32 64
+canvastexture "O026Q0" 64 64 translucent offset 32 64
+canvastexture "O026R0" 64 64 translucent offset 32 64
+canvastexture "O026S0" 64 64 translucent offset 32 64
+canvastexture "O026T0" 64 64 translucent offset 32 64
+canvastexture "O026U0" 64 64 translucent offset 32 64
+canvastexture "O026V0" 64 64 translucent offset 32 64
+canvastexture "O026W0" 64 64 translucent offset 32 64
+canvastexture "O026X0" 64 64 translucent offset 32 64
+canvastexture "O026Y0" 64 64 translucent offset 32 64
+canvastexture "O026Z0" 64 64 translucent offset 32 64
+canvastexture "O027A0" 64 64 translucent offset 32 64
+canvastexture "O027B0" 64 64 translucent offset 32 64
+canvastexture "O027C0" 64 64 translucent offset 32 64
+canvastexture "O027D0" 64 64 translucent offset 32 64
+canvastexture "O027E0" 64 64 translucent offset 32 64
+canvastexture "O027F0" 64 64 translucent offset 32 64
+canvastexture "O027G0" 64 64 translucent offset 32 64
+canvastexture "O027H0" 64 64 translucent offset 32 64
+canvastexture "O027I0" 64 64 translucent offset 32 64
+canvastexture "O027J0" 64 64 translucent offset 32 64
+canvastexture "O027K0" 64 64 translucent offset 32 64
+canvastexture "O027L0" 64 64 translucent offset 32 64
+canvastexture "O027M0" 64 64 translucent offset 32 64
+canvastexture "O027N0" 64 64 translucent offset 32 64
+canvastexture "O027O0" 64 64 translucent offset 32 64
+canvastexture "O027P0" 64 64 translucent offset 32 64
+canvastexture "O027Q0" 64 64 translucent offset 32 64
+canvastexture "O027R0" 64 64 translucent offset 32 64
+canvastexture "O027S0" 64 64 translucent offset 32 64
+canvastexture "O027T0" 64 64 translucent offset 32 64
+canvastexture "O027U0" 64 64 translucent offset 32 64
+canvastexture "O027V0" 64 64 translucent offset 32 64
+canvastexture "O027W0" 64 64 translucent offset 32 64
+canvastexture "O027X0" 64 64 translucent offset 32 64
+canvastexture "O027Y0" 64 64 translucent offset 32 64
+canvastexture "O027Z0" 64 64 translucent offset 32 64
+canvastexture "O028A0" 64 64 translucent offset 32 64
+canvastexture "O028B0" 64 64 translucent offset 32 64
+canvastexture "O028C0" 64 64 translucent offset 32 64
+canvastexture "O028D0" 64 64 translucent offset 32 64
+canvastexture "O028E0" 64 64 translucent offset 32 64
+canvastexture "O028F0" 64 64 translucent offset 32 64
+canvastexture "O028G0" 64 64 translucent offset 32 64
+canvastexture "O028H0" 64 64 translucent offset 32 64
+canvastexture "O028I0" 64 64 translucent offset 32 64
+canvastexture "O028J0" 64 64 translucent offset 32 64
+canvastexture "O028K0" 64 64 translucent offset 32 64
+canvastexture "O028L0" 64 64 translucent offset 32 64
+canvastexture "O028M0" 64 64 translucent offset 32 64
+canvastexture "O028N0" 64 64 translucent offset 32 64
+canvastexture "O028O0" 64 64 translucent offset 32 64
+canvastexture "O028P0" 64 64 translucent offset 32 64
+canvastexture "O028Q0" 64 64 translucent offset 32 64
+canvastexture "O028R0" 64 64 translucent offset 32 64
+canvastexture "O028S0" 64 64 translucent offset 32 64
+canvastexture "O028T0" 64 64 translucent offset 32 64
+canvastexture "O028U0" 64 64 translucent offset 32 64
+canvastexture "O028V0" 64 64 translucent offset 32 64
+canvastexture "O028W0" 64 64 translucent offset 32 64
+canvastexture "O028X0" 64 64 translucent offset 32 64
+canvastexture "O028Y0" 64 64 translucent offset 32 64
+canvastexture "O028Z0" 64 64 translucent offset 32 64
+canvastexture "O029A0" 64 64 translucent offset 32 64
+canvastexture "O029B0" 64 64 translucent offset 32 64
+canvastexture "O029C0" 64 64 translucent offset 32 64
+canvastexture "O029D0" 64 64 translucent offset 32 64
+canvastexture "O029E0" 64 64 translucent offset 32 64
+canvastexture "O029F0" 64 64 translucent offset 32 64
+canvastexture "O029G0" 64 64 translucent offset 32 64
+canvastexture "O029H0" 64 64 translucent offset 32 64
+canvastexture "O029I0" 64 64 translucent offset 32 64
+canvastexture "O029J0" 64 64 translucent offset 32 64
+canvastexture "O029K0" 64 64 translucent offset 32 64
+canvastexture "O029L0" 64 64 translucent offset 32 64
+canvastexture "O029M0" 64 64 translucent offset 32 64
+canvastexture "O029N0" 64 64 translucent offset 32 64
+canvastexture "O029O0" 64 64 translucent offset 32 64
+canvastexture "O029P0" 64 64 translucent offset 32 64
+canvastexture "O029Q0" 64 64 translucent offset 32 64
+canvastexture "O029R0" 64 64 translucent offset 32 64
+canvastexture "O029S0" 64 64 translucent offset 32 64
+canvastexture "O029T0" 64 64 translucent offset 32 64
+canvastexture "O029U0" 64 64 translucent offset 32 64
+canvastexture "O029V0" 64 64 translucent offset 32 64
+canvastexture "O029W0" 64 64 translucent offset 32 64
+canvastexture "O029X0" 64 64 translucent offset 32 64
+canvastexture "O029Y0" 64 64 translucent offset 32 64
+canvastexture "O029Z0" 64 64 translucent offset 32 64
+canvastexture "O030A0" 64 64 translucent offset 32 64
+canvastexture "O030B0" 64 64 translucent offset 32 64
+canvastexture "O030C0" 64 64 translucent offset 32 64
+canvastexture "O030D0" 64 64 translucent offset 32 64
+canvastexture "O030E0" 64 64 translucent offset 32 64
+canvastexture "O030F0" 64 64 translucent offset 32 64
+canvastexture "O030G0" 64 64 translucent offset 32 64
+canvastexture "O030H0" 64 64 translucent offset 32 64
+canvastexture "O030I0" 64 64 translucent offset 32 64
+canvastexture "O030J0" 64 64 translucent offset 32 64
+canvastexture "O030K0" 64 64 translucent offset 32 64
+canvastexture "O030L0" 64 64 translucent offset 32 64
+canvastexture "O030M0" 64 64 translucent offset 32 64
+canvastexture "O030N0" 64 64 translucent offset 32 64
+canvastexture "O030O0" 64 64 translucent offset 32 64
+canvastexture "O030P0" 64 64 translucent offset 32 64
+canvastexture "O030Q0" 64 64 translucent offset 32 64
+canvastexture "O030R0" 64 64 translucent offset 32 64
+canvastexture "O030S0" 64 64 translucent offset 32 64
+canvastexture "O030T0" 64 64 translucent offset 32 64
+canvastexture "O030U0" 64 64 translucent offset 32 64
+canvastexture "O030V0" 64 64 translucent offset 32 64
+canvastexture "O030W0" 64 64 translucent offset 32 64
+canvastexture "O030X0" 64 64 translucent offset 32 64
+canvastexture "O030Y0" 64 64 translucent offset -128 -97
+canvastexture "O030Z0" 64 64 translucent offset -128 -97
+canvastexture "O031A0" 64 64 translucent offset -128 -97
+canvastexture "O031B0" 64 64 translucent offset -128 -97
+canvastexture "O031C0" 64 64 translucent offset -128 -97
+canvastexture "O031D0" 64 64 translucent offset -128 -97
+canvastexture "O031E0" 64 64 translucent offset -128 -97
+canvastexture "O031F0" 64 64 translucent offset -128 -97
+canvastexture "O031G0" 64 64 translucent offset 32 64
+canvastexture "O031H0" 64 64 translucent offset 32 64
+canvastexture "O031I0" 64 64 translucent offset 32 64
+canvastexture "O031J0" 64 64 translucent offset 32 64
+canvastexture "O031K0" 64 64 translucent offset 32 64
+canvastexture "O031L0" 64 64 translucent offset 32 64
+canvastexture "O031M0" 64 64 translucent offset 32 64
+canvastexture "O031N0" 64 64 translucent offset 32 64
+canvastexture "O031O0" 64 64 translucent offset 32 64
+canvastexture "O031P0" 64 64 translucent offset 32 64
+canvastexture "O031Q0" 64 64 translucent offset 32 64
+canvastexture "O031R0" 64 64 translucent offset 32 64
+canvastexture "O031S0" 64 64 translucent offset 32 64
+canvastexture "O031T0" 64 64 translucent offset 32 64
+canvastexture "O031U0" 64 64 translucent offset -128 -97
+canvastexture "O031V0" 64 64 translucent offset -128 -97
+canvastexture "O031W0" 64 64 translucent offset -128 -97
+canvastexture "O031X0" 64 64 translucent offset -128 -97
+canvastexture "O031Y0" 64 64 translucent offset -128 -97
+canvastexture "O031Z0" 64 64 translucent offset -128 -97
+canvastexture "O032A0" 64 64 translucent offset -128 -97
+canvastexture "O032B0" 64 64 translucent offset -128 -97
+canvastexture "O032C0" 64 64 translucent offset 32 64
+canvastexture "O032D0" 64 64 translucent offset -128 -97
+canvastexture "O032E0" 64 64 translucent offset -128 -97
+canvastexture "O032F0" 64 64 translucent offset -128 -97
+canvastexture "O032G0" 64 64 translucent offset -128 -97
+canvastexture "O032H0" 64 64 translucent offset -128 -97
+canvastexture "O032I0" 64 64 translucent offset -128 -97
+canvastexture "O032J0" 64 64 translucent offset -128 -97
+canvastexture "O032K0" 64 64 translucent offset -128 -97
+canvastexture "O032L0" 64 64 translucent offset -128 -97
+canvastexture "O032M0" 64 64 translucent offset -128 -97
+canvastexture "O032N0" 64 64 translucent offset -128 -97
+canvastexture "O032O0" 64 64 translucent offset 32 64
+canvastexture "O032P0" 64 64 translucent offset 32 64
+canvastexture "O032Q0" 64 64 translucent offset 32 64
+canvastexture "O032R0" 64 64 translucent offset 32 64
+canvastexture "O032S0" 64 64 translucent offset 32 64
+canvastexture "O032T0" 64 64 translucent offset 32 64
+canvastexture "O032U0" 64 64 translucent offset 32 64
+canvastexture "O032V0" 64 64 translucent offset 32 64
+canvastexture "O032W0" 64 64 translucent offset 32 64
+canvastexture "O032X0" 64 64 translucent offset 32 64
+canvastexture "O032Y0" 64 64 translucent offset 32 64
+canvastexture "O032Z0" 64 64 translucent offset 32 64
+canvastexture "O033A0" 64 64 translucent offset -128 -97
+canvastexture "O033B0" 64 64 translucent offset -128 -97
+canvastexture "O033C0" 64 64 translucent offset -128 -97
+canvastexture "O033D0" 64 64 translucent offset -128 -97
+canvastexture "O033E0" 64 64 translucent offset -128 -97
+canvastexture "O033F0" 64 64 translucent offset -128 -97
+canvastexture "O033G0" 64 64 translucent offset -128 -97
+canvastexture "O033H0" 64 64 translucent offset -128 -97
+canvastexture "O033I0" 64 64 translucent offset -128 -97
+canvastexture "O033J0" 64 64 translucent offset -128 -97
+canvastexture "O033K0" 64 64 translucent offset -128 -97
+canvastexture "O033L0" 64 64 translucent offset 32 64
+canvastexture "O033M0" 64 64 translucent offset 32 64
+canvastexture "O033N0" 64 64 translucent offset 32 64
+canvastexture "O033O0" 64 64 translucent offset 32 64
+canvastexture "O033P0" 64 64 translucent offset 32 64
+canvastexture "O033Q0" 64 64 translucent offset 32 64
+canvastexture "O033R0" 64 64 translucent offset 32 64
+canvastexture "O033S0" 64 64 translucent offset 32 64
+canvastexture "O033T0" 64 64 translucent offset 32 64
+canvastexture "O033U0" 64 64 translucent offset 32 64
+canvastexture "O033V0" 64 64 translucent offset 32 64
+canvastexture "O033W0" 64 64 translucent offset 32 64
+canvastexture "O033X0" 64 64 translucent offset 32 64
+canvastexture "O033Y0" 64 64 translucent offset 32 64
+canvastexture "O033Z0" 64 64 translucent offset 32 64
+canvastexture "O034A0" 64 64 translucent offset 32 64
+canvastexture "O034B0" 64 64 translucent offset 32 64
+canvastexture "O034C0" 64 64 translucent offset 32 64
+canvastexture "O034D0" 64 64 translucent offset 32 64
+canvastexture "O034E0" 64 64 translucent offset 32 64
+canvastexture "O034F0" 64 64 translucent offset 32 64
+canvastexture "O034G0" 64 64 translucent offset 32 64
+canvastexture "O034H0" 64 64 translucent offset 32 64
+canvastexture "O034I0" 64 64 translucent offset 32 64
+canvastexture "O034J0" 64 64 translucent offset 32 64
+canvastexture "O034K0" 64 64 translucent offset 32 64
+canvastexture "O034L0" 64 64 translucent offset 32 64
+canvastexture "O034M0" 64 64 translucent offset 32 64
+canvastexture "O034N0" 64 64 translucent offset 32 64
+canvastexture "O034O0" 64 64 translucent offset 32 64
+canvastexture "O034P0" 64 64 translucent offset 32 64
+canvastexture "O034Q0" 64 64 translucent offset 32 64
+canvastexture "O034R0" 64 64 translucent offset 32 64
+canvastexture "O034S0" 64 64 translucent offset 32 64
+canvastexture "O034T0" 64 64 translucent offset 32 64
+canvastexture "O034U0" 64 64 translucent offset 32 64
+canvastexture "O034V0" 64 64 translucent offset -128 -97
+canvastexture "O034W0" 64 64 translucent offset 32 64
+canvastexture "O034X0" 64 64 translucent offset -128 -97
+canvastexture "O034Y0" 64 64 translucent offset 32 64
+canvastexture "O034Z0" 64 64 translucent offset 32 64
+canvastexture "O035A0" 64 64 translucent offset 32 64
+canvastexture "O035B0" 64 64 translucent offset 32 64
+canvastexture "O035C0" 64 64 translucent offset 32 64
+canvastexture "O035D0" 64 64 translucent offset 32 64
+canvastexture "O035E0" 64 64 translucent offset 32 64
+canvastexture "O035F0" 64 64 translucent offset 32 64
+canvastexture "O035G0" 64 64 translucent offset 32 64
+canvastexture "O035H0" 64 64 translucent offset 32 64
+canvastexture "O035I0" 64 64 translucent offset 32 64
+canvastexture "O035J0" 64 64 translucent offset 32 64
+canvastexture "O035K0" 64 64 translucent offset 32 64
+canvastexture "O035L0" 64 64 translucent offset 32 64
+canvastexture "O035M0" 64 64 translucent offset 32 64
+canvastexture "O035N0" 64 64 translucent offset 32 64
+canvastexture "O035O0" 64 64 translucent offset 32 64
+canvastexture "O035P0" 64 64 translucent offset 32 64
+canvastexture "O035Q0" 64 64 translucent offset 32 64
+canvastexture "O035R0" 64 64 translucent offset 32 64
+canvastexture "O035S0" 64 64 translucent offset 32 64
+canvastexture "O035T0" 64 64 translucent offset 32 64
+canvastexture "O035U0" 64 64 translucent offset 32 64
+canvastexture "O035V0" 64 64 translucent offset 32 64
+canvastexture "O035W0" 64 64 translucent offset 32 64
+canvastexture "O035X0" 64 64 translucent offset 32 64
+canvastexture "O035Y0" 64 64 translucent offset 32 64
+canvastexture "O035Z0" 64 64 translucent offset 32 64
+canvastexture "O036A0" 64 64 translucent offset 32 64
+canvastexture "O036B0" 64 64 translucent offset 32 64
+canvastexture "O036C0" 64 64 translucent offset 32 64
+canvastexture "O036D0" 64 64 translucent offset 32 64
+canvastexture "O036E0" 64 64 translucent offset 32 64
+canvastexture "O036F0" 64 64 translucent offset 32 64
+canvastexture "O036G0" 64 64 translucent offset 32 64
+canvastexture "O036H0" 64 64 translucent offset 32 64
+canvastexture "O036I0" 64 64 translucent offset 32 64
+canvastexture "O036J0" 64 64 translucent offset 32 64
+canvastexture "O036K0" 64 64 translucent offset 32 64
+canvastexture "O036L0" 64 64 translucent offset 32 64
+canvastexture "O036M0" 64 64 translucent offset 32 64
+canvastexture "O036N0" 64 64 translucent offset 32 64
+canvastexture "O036O0" 64 64 translucent offset 32 64
+canvastexture "O036P0" 64 64 translucent offset 32 64
+canvastexture "O036Q0" 64 64 translucent offset 32 64
+canvastexture "O036R0" 64 64 translucent offset 32 64
+canvastexture "O036S0" 64 64 translucent offset 32 64
+canvastexture "O036T0" 64 64 translucent offset 32 64
+canvastexture "O036U0" 64 64 translucent offset 32 64
+canvastexture "O036V0" 64 64 translucent offset 32 64
+canvastexture "O036W0" 64 64 translucent offset 32 64
+canvastexture "O036X0" 64 64 translucent offset 32 64
+canvastexture "O036Y0" 64 64 translucent offset 32 64
+canvastexture "O036Z0" 64 64 translucent offset 32 64
+canvastexture "O037A0" 64 64 translucent offset 32 64
+canvastexture "O037B0" 64 64 translucent offset 32 64
+canvastexture "O037C0" 64 64 translucent offset 32 64
+canvastexture "O037D0" 64 64 translucent offset 32 64
+canvastexture "O037E0" 64 64 translucent offset 32 64
+canvastexture "O037F0" 64 64 translucent offset 32 64
+canvastexture "O037G0" 64 64 translucent offset 32 64
+canvastexture "O037H0" 64 64 translucent offset 32 64
+canvastexture "O037I0" 64 64 translucent offset 32 64
+canvastexture "O037J0" 64 64 translucent offset 32 64
+canvastexture "O037K0" 64 64 translucent offset 32 64
+canvastexture "O037L0" 64 64 translucent offset 32 64
+canvastexture "O037M0" 64 64 translucent offset 32 64
+canvastexture "O037N0" 64 64 translucent offset 32 64
+canvastexture "O037O0" 64 64 translucent offset 32 64
+canvastexture "O037P0" 64 64 translucent offset 32 64
+canvastexture "O037Q0" 64 64 translucent offset 32 64
+canvastexture "O037R0" 64 64 translucent offset 32 64
+canvastexture "O037S0" 64 64 translucent offset 32 64
+canvastexture "O037T0" 64 64 translucent offset 32 64
+canvastexture "O037U0" 64 64 translucent offset 32 64
+canvastexture "O037V0" 64 64 translucent offset 32 64
+canvastexture "O037W0" 64 64 translucent offset 32 64
+canvastexture "O037X0" 64 64 translucent offset 32 64
+canvastexture "O037Y0" 64 64 translucent offset 32 64
+canvastexture "O037Z0" 64 64 translucent offset 32 64
+canvastexture "O038A0" 64 64 translucent offset 32 64
+canvastexture "O038B0" 64 64 translucent offset 32 64
+canvastexture "O038C0" 64 64 translucent offset 32 64
+canvastexture "O038D0" 64 64 translucent offset 32 64
+canvastexture "O038E0" 64 64 translucent offset 32 64
+canvastexture "O038F0" 64 64 translucent offset 32 64
+canvastexture "O038G0" 64 64 translucent offset 32 64
+canvastexture "O038H0" 64 64 translucent offset 32 64
+canvastexture "O038I0" 64 64 translucent offset 32 64
+canvastexture "O038J0" 64 64 translucent offset 32 64
+canvastexture "O038K0" 64 64 translucent offset 32 64
+canvastexture "O038L0" 64 64 translucent offset 32 64
+canvastexture "O038M0" 64 64 translucent offset 32 64
+canvastexture "O038N0" 64 64 translucent offset 32 64
+canvastexture "O038O0" 64 64 translucent offset 32 64
+canvastexture "O038P0" 64 64 translucent offset 32 64
+canvastexture "O038Q0" 64 64 translucent offset 32 64
+canvastexture "O038R0" 64 64 translucent offset 32 64
+canvastexture "O038S0" 64 64 translucent offset 32 64
+canvastexture "O038T0" 64 64 translucent offset 32 64
+canvastexture "O038U0" 64 64 translucent offset 32 64
+canvastexture "O038V0" 64 64 translucent offset 32 64
+canvastexture "O038W0" 64 64 translucent offset 32 64
+canvastexture "O038X0" 64 64 translucent offset 32 64
+canvastexture "O038Y0" 64 64 translucent offset 32 64
+canvastexture "O038Z0" 64 64 translucent offset 32 64
+canvastexture "O039A0" 64 64 translucent offset 32 64
+canvastexture "O039B0" 64 64 translucent offset 32 64
+canvastexture "O039C0" 64 64 translucent offset 32 64
+canvastexture "O039D0" 64 64 translucent offset 32 64
+canvastexture "O039E0" 64 64 translucent offset 32 64
+canvastexture "O039F0" 64 64 translucent offset 32 64
+canvastexture "O039G0" 64 64 translucent offset 32 64
+canvastexture "O039H0" 64 64 translucent offset 32 64
+canvastexture "O039I0" 64 64 translucent offset 32 64
+canvastexture "O039J0" 64 64 translucent offset 32 64
+canvastexture "O039K0" 64 64 translucent offset 32 64
+canvastexture "O039L0" 64 64 translucent offset 32 64
+canvastexture "O039M0" 64 64 translucent offset 32 64
+canvastexture "O039N0" 64 64 translucent offset 32 64
+canvastexture "O039O0" 64 64 translucent offset 32 64
+canvastexture "O039P0" 64 64 translucent offset 32 64
+canvastexture "O039Q0" 64 64 translucent offset 32 64
+canvastexture "O039R0" 64 64 translucent offset 32 64
+canvastexture "O039S0" 64 64 translucent offset 32 64
+canvastexture "O039T0" 64 64 translucent offset 32 64
+canvastexture "O039U0" 64 64 translucent offset 32 64
+canvastexture "O039V0" 64 64 translucent offset 32 64
+canvastexture "O039W0" 64 64 translucent offset 32 64
+canvastexture "O039X0" 64 64 translucent offset 32 64
+canvastexture "O039Y0" 64 64 translucent offset 32 64
+canvastexture "O039Z0" 64 64 translucent offset 32 64
+canvastexture "O040A0" 64 64 translucent offset 32 64
+canvastexture "O040B0" 64 64 translucent offset 32 64
+canvastexture "O040C0" 64 64 translucent offset 32 64
+canvastexture "O040D0" 64 64 translucent offset 32 64
+canvastexture "O040E0" 64 64 translucent offset 32 64
+canvastexture "O040F0" 64 64 translucent offset 32 64
+canvastexture "O040G0" 64 64 translucent offset 32 64

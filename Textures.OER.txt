@@ -1,0 +1,719 @@
+// BEGIN oergen sprites
+Sprite R000C0, 64, 64 { }
+Sprite R000D0, 64, 64 { }
+Sprite R000E0, 64, 64 { }
+Sprite R000F0, 64, 64 { }
+Sprite R000G0, 64, 64 { }
+Sprite R000H0, 64, 64 { }
+Sprite R000I0, 64, 64 { }
+Sprite R000J0, 64, 64 { }
+Sprite R000K0, 64, 64 { }
+Sprite R000L0, 64, 64 { }
+Sprite R000M0, 64, 64 { }
+Sprite R000N0, 64, 64 { }
+Sprite R000O0, 64, 64 { }
+Sprite R000P0, 64, 64 { }
+Sprite R000Q0, 64, 64 { }
+Sprite R000R0, 64, 64 { }
+Sprite R000S0, 64, 64 { }
+Sprite R000T0, 64, 64 { }
+Sprite R000U0, 64, 64 { }
+Sprite R000V0, 64, 64 { }
+Sprite R000W0, 64, 64 { }
+Sprite R000X0, 64, 64 { }
+Sprite R000Y0, 64, 64 { }
+Sprite R000Z0, 64, 64 { }
+Sprite R001A0, 64, 64 { }
+Sprite R001B0, 64, 64 { }
+Sprite R001C0, 64, 64 { }
+Sprite R001D0, 64, 64 { }
+Sprite R001E0, 64, 64 { }
+Sprite R001F0, 64, 64 { }
+Sprite R001G0, 64, 64 { }
+Sprite R001H0, 64, 64 { }
+Sprite R001I0, 64, 64 { }
+Sprite R001J0, 64, 64 { }
+Sprite R001K0, 64, 64 { }
+Sprite R001L0, 64, 64 { }
+Sprite R001M0, 64, 64 { }
+Sprite R001N0, 64, 64 { }
+Sprite R001O0, 64, 64 { }
+Sprite R001P0, 64, 64 { }
+Sprite R001Q0, 64, 64 { }
+Sprite R001R0, 64, 64 { }
+Sprite R001S0, 64, 64 { }
+Sprite R001T0, 64, 64 { }
+Sprite R001U0, 64, 64 { }
+Sprite R001V0, 64, 64 { }
+Sprite R001W0, 64, 64 { }
+Sprite R001X0, 64, 64 { }
+Sprite R001Y0, 64, 64 { }
+Sprite R001Z0, 64, 64 { }
+Sprite R002A0, 64, 64 { }
+Sprite R002B0, 64, 64 { }
+Sprite R005I0, 64, 64 { }
+Sprite R007F0, 64, 64 { }
+Sprite R009D0, 64, 64 { }
+Sprite R011C0, 64, 64 { }
+Sprite R012O0, 64, 64 { }
+Sprite R012P0, 64, 64 { }
+Sprite R012Q0, 64, 64 { }
+Sprite R012R0, 64, 64 { }
+Sprite R012S0, 64, 64 { }
+Sprite R012T0, 64, 64 { }
+Sprite R012U0, 64, 64 { }
+Sprite R012V0, 64, 64 { }
+Sprite R012W0, 64, 64 { }
+Sprite R012X0, 64, 64 { }
+Sprite R012Y0, 64, 64 { }
+Sprite R012Z0, 64, 64 { }
+Sprite R013A0, 64, 64 { }
+Sprite R013B0, 64, 64 { }
+Sprite R013C0, 64, 64 { }
+Sprite R013D0, 64, 64 { }
+Sprite R013E0, 64, 64 { }
+Sprite R013F0, 64, 64 { }
+Sprite R013G0, 64, 64 { }
+Sprite R013H0, 64, 64 { }
+Sprite R013I0, 64, 64 { }
+Sprite R013J0, 64, 64 { }
+Sprite R013K0, 64, 64 { }
+Sprite R013L0, 64, 64 { }
+Sprite R013M0, 64, 64 { }
+Sprite R013N0, 64, 64 { }
+Sprite R013O0, 64, 64 { }
+Sprite R013P0, 64, 64 { }
+Sprite R013Q0, 64, 64 { }
+Sprite R013R0, 64, 64 { }
+Sprite R013S0, 64, 64 { }
+Sprite R013T0, 64, 64 { }
+Sprite R013U0, 64, 64 { }
+Sprite R013V0, 64, 64 { }
+Sprite R013W0, 64, 64 { }
+Sprite R013X0, 64, 64 { }
+Sprite R013Y0, 64, 64 { }
+Sprite R013Z0, 64, 64 { }
+Sprite R014A0, 64, 64 { }
+Sprite R014B0, 64, 64 { }
+Sprite R014C0, 64, 64 { }
+Sprite R014D0, 64, 64 { }
+Sprite R014E0, 64, 64 { }
+Sprite R014F0, 64, 64 { }
+Sprite R014G0, 64, 64 { }
+Sprite R014H0, 64, 64 { }
+Sprite R014I0, 64, 64 { }
+Sprite R014J0, 64, 64 { }
+Sprite R014K0, 64, 64 { }
+Sprite R014L0, 64, 64 { }
+Sprite R014M0, 64, 64 { }
+Sprite R014N0, 64, 64 { }
+Sprite R014O0, 64, 64 { }
+Sprite R014P0, 64, 64 { }
+Sprite R014Q0, 64, 64 { }
+Sprite R014R0, 64, 64 { }
+Sprite R014S0, 64, 64 { }
+Sprite R014T0, 64, 64 { }
+Sprite R014U0, 64, 64 { }
+Sprite R014V0, 64, 64 { }
+Sprite R014W0, 64, 64 { }
+Sprite R014X0, 64, 64 { }
+Sprite R014Y0, 64, 64 { }
+Sprite R014Z0, 64, 64 { }
+Sprite R015A0, 64, 64 { }
+Sprite R015B0, 64, 64 { }
+Sprite R015C0, 64, 64 { }
+Sprite R015D0, 64, 64 { }
+Sprite R015E0, 64, 64 { }
+Sprite R015F0, 64, 64 { }
+Sprite R015G0, 64, 64 { }
+Sprite R015H0, 64, 64 { }
+Sprite R015I0, 64, 64 { }
+Sprite R015J0, 64, 64 { }
+Sprite R015K0, 64, 64 { }
+Sprite R015L0, 64, 64 { }
+Sprite R015M0, 64, 64 { }
+Sprite R015N0, 64, 64 { }
+Sprite R015O0, 64, 64 { }
+Sprite R015P0, 64, 64 { }
+Sprite R015Q0, 64, 64 { }
+Sprite R015R0, 64, 64 { }
+Sprite R015S0, 64, 64 { }
+Sprite R015T0, 64, 64 { }
+Sprite R015U0, 64, 64 { }
+Sprite R015V0, 64, 64 { }
+Sprite R015W0, 64, 64 { }
+Sprite R015X0, 64, 64 { }
+Sprite R015Y0, 64, 64 { }
+Sprite R015Z0, 64, 64 { }
+Sprite R016A0, 64, 64 { }
+Sprite R016B0, 64, 64 { }
+Sprite R016C0, 64, 64 { }
+Sprite R016D0, 64, 64 { }
+Sprite R016E0, 64, 64 { }
+Sprite R016F0, 64, 64 { }
+Sprite R016G0, 64, 64 { }
+Sprite R016H0, 64, 64 { }
+Sprite R016I0, 64, 64 { }
+Sprite R016J0, 64, 64 { }
+Sprite R016K0, 64, 64 { }
+Sprite R016L0, 64, 64 { }
+Sprite R016M0, 64, 64 { }
+Sprite R016N0, 64, 64 { }
+Sprite R016O0, 64, 64 { }
+Sprite R016P0, 64, 64 { }
+Sprite R016Q0, 64, 64 { }
+Sprite R016R0, 64, 64 { }
+Sprite R016S0, 64, 64 { }
+Sprite R016T0, 64, 64 { }
+Sprite R016U0, 64, 64 { }
+Sprite R016V0, 64, 64 { }
+Sprite R016W0, 64, 64 { }
+Sprite R016X0, 64, 64 { }
+Sprite R016Y0, 64, 64 { }
+Sprite R016Z0, 64, 64 { }
+Sprite R017D0, 64, 64 { }
+Sprite R017E0, 64, 64 { }
+Sprite R017F0, 64, 64 { }
+Sprite R017H0, 64, 64 { }
+Sprite R017J0, 64, 64 { }
+Sprite R017M0, 64, 64 { }
+Sprite R017N0, 64, 64 { }
+Sprite R017O0, 64, 64 { }
+Sprite R017P0, 64, 64 { }
+Sprite R017V0, 64, 64 { }
+Sprite R017W0, 64, 64 { }
+Sprite R017X0, 64, 64 { }
+Sprite R017Y0, 64, 64 { }
+Sprite R017Z0, 64, 64 { }
+Sprite R018A0, 64, 64 { }
+Sprite R018B0, 64, 64 { }
+Sprite R018C0, 64, 64 { }
+Sprite R018D0, 64, 64 { }
+Sprite R018E0, 64, 64 { }
+Sprite R018G0, 64, 64 { }
+Sprite R018H0, 64, 64 { }
+Sprite R018I0, 64, 64 { }
+Sprite R018J0, 64, 64 { }
+Sprite R018K0, 64, 64 { }
+Sprite R018L0, 64, 64 { }
+Sprite R018P0, 64, 64 { }
+Sprite R018Q0, 64, 64 { }
+Sprite R018R0, 64, 64 { }
+Sprite R018S0, 64, 64 { }
+Sprite R018U0, 64, 64 { }
+Sprite R018V0, 64, 64 { }
+Sprite R018W0, 64, 64 { }
+Sprite R018X0, 64, 64 { }
+Sprite R018Y0, 64, 64 { }
+Sprite R018Z0, 64, 64 { }
+Sprite R019A0, 64, 64 { }
+Sprite R019B0, 64, 64 { }
+Sprite R019C0, 64, 64 { }
+Sprite R019D0, 64, 64 { }
+Sprite R019E0, 64, 64 { }
+Sprite R019F0, 64, 64 { }
+Sprite R019G0, 64, 64 { }
+Sprite R019H0, 64, 64 { }
+Sprite R019I0, 64, 64 { }
+Sprite R019J0, 64, 64 { }
+Sprite R019K0, 64, 64 { }
+Sprite R019L0, 64, 64 { }
+Sprite R019O0, 64, 64 { }
+Sprite R019P0, 64, 64 { }
+Sprite R019Q0, 64, 64 { }
+Sprite R019U0, 64, 64 { }
+Sprite R019V0, 64, 64 { }
+Sprite R019W0, 64, 64 { }
+Sprite R019Y0, 64, 64 { }
+Sprite R020A0, 64, 64 { }
+Sprite R020B0, 64, 64 { }
+Sprite R020C0, 64, 64 { }
+Sprite R020D0, 64, 64 { }
+Sprite R020E0, 64, 64 { }
+Sprite R020F0, 64, 64 { }
+Sprite R020G0, 64, 64 { }
+Sprite R020H0, 64, 64 { }
+Sprite R020I0, 64, 64 { }
+Sprite R020J0, 64, 64 { }
+Sprite R020K0, 64, 64 { }
+Sprite R020L0, 64, 64 { }
+Sprite R020M0, 64, 64 { }
+Sprite R020N0, 64, 64 { }
+Sprite R020O0, 64, 64 { }
+Sprite R020P0, 64, 64 { }
+Sprite R020Q0, 64, 64 { }
+Sprite R020R0, 64, 64 { }
+Sprite R020S0, 64, 64 { }
+Sprite R020T0, 64, 64 { }
+Sprite R020U0, 64, 64 { }
+Sprite R020V0, 64, 64 { }
+Sprite R020W0, 64, 64 { }
+Sprite R020X0, 64, 64 { }
+Sprite R020Y0, 64, 64 { }
+Sprite R020Z0, 64, 64 { }
+Sprite R021A0, 64, 64 { }
+Sprite R021B0, 64, 64 { }
+Sprite R021E0, 64, 64 { }
+Sprite R021F0, 64, 64 { }
+Sprite R021G0, 64, 64 { }
+Sprite R021H0, 64, 64 { }
+Sprite R021I0, 64, 64 { }
+Sprite R021J0, 64, 64 { }
+Sprite R021K0, 64, 64 { }
+Sprite R021M0, 64, 64 { }
+Sprite R021Q0, 64, 64 { }
+Sprite R021U0, 64, 64 { }
+Sprite R021X0, 64, 64 { }
+Sprite R021Y0, 64, 64 { }
+Sprite R021Z0, 64, 64 { }
+Sprite R022A0, 64, 64 { }
+Sprite R022B0, 64, 64 { }
+Sprite R022C0, 64, 64 { }
+Sprite R022D0, 64, 64 { }
+Sprite R022E0, 64, 64 { }
+Sprite R022F0, 64, 64 { }
+Sprite R022G0, 64, 64 { }
+Sprite R022J0, 64, 64 { }
+Sprite R022K0, 64, 64 { }
+Sprite R022L0, 64, 64 { }
+Sprite R022M0, 64, 64 { }
+Sprite R022N0, 64, 64 { }
+Sprite R022O0, 64, 64 { }
+Sprite R022P0, 64, 64 { }
+Sprite R022Q0, 64, 64 { }
+Sprite R022R0, 64, 64 { }
+Sprite R022S0, 64, 64 { }
+Sprite R022T0, 64, 64 { }
+Sprite R022U0, 64, 64 { }
+Sprite R022V0, 64, 64 { }
+Sprite R022W0, 64, 64 { }
+Sprite R022X0, 64, 64 { }
+Sprite R022Y0, 64, 64 { }
+Sprite R022Z0, 64, 64 { }
+Sprite R023A0, 64, 64 { }
+Sprite R023B0, 64, 64 { }
+Sprite R023C0, 64, 64 { }
+Sprite R023D0, 64, 64 { }
+Sprite R023E0, 64, 64 { }
+Sprite R023F0, 64, 64 { }
+Sprite R023G0, 64, 64 { }
+Sprite R023H0, 64, 64 { }
+Sprite R023I0, 64, 64 { }
+Sprite R023J0, 64, 64 { }
+Sprite R023K0, 64, 64 { }
+Sprite R023L0, 64, 64 { }
+Sprite R023M0, 64, 64 { }
+Sprite R023N0, 64, 64 { }
+Sprite R023O0, 64, 64 { }
+Sprite R023P0, 64, 64 { }
+Sprite R023Q0, 64, 64 { }
+Sprite R023R0, 64, 64 { }
+Sprite R023S0, 64, 64 { }
+Sprite R023T0, 64, 64 { }
+Sprite R023U0, 64, 64 { }
+Sprite R023V0, 64, 64 { }
+Sprite R023W0, 64, 64 { }
+Sprite R023X0, 64, 64 { }
+Sprite R023Y0, 64, 64 { }
+Sprite R023Z0, 64, 64 { }
+Sprite R024A0, 64, 64 { }
+Sprite R024D0, 64, 64 { }
+Sprite R024E0, 64, 64 { }
+Sprite R024F0, 64, 64 { }
+Sprite R024G0, 64, 64 { }
+Sprite R024H0, 64, 64 { }
+Sprite R024I0, 64, 64 { }
+Sprite R024J0, 64, 64 { }
+Sprite R024K0, 64, 64 { }
+Sprite R024L0, 64, 64 { }
+Sprite R024T0, 64, 64 { }
+Sprite R025B0, 64, 64 { }
+Sprite R025J0, 64, 64 { }
+Sprite R025R0, 64, 64 { }
+Sprite R026E0, 64, 64 { }
+Sprite R026F0, 64, 64 { }
+Sprite R026G0, 64, 64 { }
+Sprite R026H0, 64, 64 { }
+Sprite R026I0, 64, 64 { }
+Sprite R026J0, 64, 64 { }
+Sprite R026K0, 64, 64 { }
+Sprite R026L0, 64, 64 { }
+Sprite R026M0, 64, 64 { }
+Sprite R026T0, 64, 64 { }
+Sprite R026U0, 64, 64 { }
+Sprite R026Y0, 64, 64 { }
+Sprite R026Z0, 64, 64 { }
+Sprite R027A0, 64, 64 { }
+Sprite R027B0, 64, 64 { }
+Sprite R027C0, 64, 64 { }
+Sprite R027D0, 64, 64 { }
+Sprite R027G0, 64, 64 { }
+Sprite R027H0, 64, 64 { }
+Sprite R027I0, 64, 64 { }
+Sprite R027J0, 64, 64 { }
+Sprite R027K0, 64, 64 { }
+Sprite R027L0, 64, 64 { }
+Sprite R027W0, 64, 64 { }
+Sprite R027X0, 64, 64 { }
+Sprite R027Y0, 64, 64 { }
+Sprite R027Z0, 64, 64 { }
+Sprite R028A0, 64, 64 { }
+Sprite R028B0, 64, 64 { }
+Sprite R028C0, 64, 64 { }
+Sprite R028D0, 64, 64 { }
+Sprite R028E0, 64, 64 { }
+Sprite R028F0, 64, 64 { }
+Sprite R028G0, 64, 64 { }
+Sprite R028H0, 64, 64 { }
+Sprite R028I0, 64, 64 { }
+Sprite R028J0, 64, 64 { }
+Sprite R028K0, 64, 64 { }
+Sprite R028L0, 64, 64 { }
+Sprite R028O0, 64, 64 { }
+Sprite R028P0, 64, 64 { }
+Sprite R028Q0, 64, 64 { }
+Sprite R028R0, 64, 64 { }
+Sprite R028S0, 64, 64 { }
+Sprite R028T0, 64, 64 { }
+Sprite R028U0, 64, 64 { }
+Sprite R029C0, 64, 64 { }
+Sprite R029D0, 64, 64 { }
+Sprite R029E0, 64, 64 { }
+Sprite R029F0, 64, 64 { }
+Sprite R029G0, 64, 64 { }
+Sprite R029H0, 64, 64 { }
+Sprite R029I0, 64, 64 { }
+Sprite R029J0, 64, 64 { }
+Sprite R029K0, 64, 64 { }
+Sprite R029L0, 64, 64 { }
+Sprite R029M0, 64, 64 { }
+Sprite R029N0, 64, 64 { }
+Sprite R029O0, 64, 64 { }
+Sprite R029P0, 64, 64 { }
+Sprite R029Q0, 64, 64 { }
+Sprite R029R0, 64, 64 { }
+Sprite R029S0, 64, 64 { }
+Sprite R029T0, 64, 64 { }
+Sprite R029U0, 64, 64 { }
+Sprite R029V0, 64, 64 { }
+Sprite R029W0, 64, 64 { }
+Sprite R029X0, 64, 64 { }
+Sprite R029Y0, 64, 64 { }
+Sprite R029Z0, 64, 64 { }
+Sprite R030A0, 64, 64 { }
+Sprite R030B0, 64, 64 { }
+Sprite R030C0, 64, 64 { }
+Sprite R030D0, 64, 64 { }
+Sprite R030E0, 64, 64 { }
+Sprite R030F0, 64, 64 { }
+Sprite R030G0, 64, 64 { }
+Sprite R030H0, 64, 64 { }
+Sprite R030I0, 64, 64 { }
+Sprite R030J0, 64, 64 { }
+Sprite R030O0, 64, 64 { }
+Sprite R030P0, 64, 64 { }
+Sprite R030Q0, 64, 64 { }
+Sprite R030R0, 64, 64 { }
+Sprite R030S0, 64, 64 { }
+Sprite R030T0, 64, 64 { }
+Sprite R030U0, 64, 64 { }
+Sprite R030V0, 64, 64 { }
+Sprite R030W0, 64, 64 { }
+Sprite R030X0, 64, 64 { }
+Sprite R030Y0, 64, 64 { }
+Sprite R030Z0, 64, 64 { }
+Sprite R031A0, 64, 64 { }
+Sprite R031B0, 64, 64 { }
+Sprite R031C0, 64, 64 { }
+Sprite R031D0, 64, 64 { }
+Sprite R031E0, 64, 64 { }
+Sprite R031F0, 64, 64 { }
+Sprite R031G0, 64, 64 { }
+Sprite R031T0, 64, 64 { }
+Sprite R031U0, 64, 64 { }
+Sprite R031V0, 64, 64 { }
+Sprite R031W0, 64, 64 { }
+Sprite R031X0, 64, 64 { }
+Sprite R031Y0, 64, 64 { }
+Sprite R031Z0, 64, 64 { }
+Sprite R032A0, 64, 64 { }
+Sprite R032B0, 64, 64 { }
+Sprite R032D0, 64, 64 { }
+Sprite R032E0, 64, 64 { }
+Sprite R032F0, 64, 64 { }
+Sprite R032G0, 64, 64 { }
+Sprite R032H0, 64, 64 { }
+Sprite R032I0, 64, 64 { }
+Sprite R032J0, 64, 64 { }
+Sprite R032K0, 64, 64 { }
+Sprite R032L0, 64, 64 { }
+Sprite R032M0, 64, 64 { }
+Sprite R032N0, 64, 64 { }
+Sprite R032O0, 64, 64 { }
+Sprite R032P0, 64, 64 { }
+Sprite R032Q0, 64, 64 { }
+Sprite R032R0, 64, 64 { }
+Sprite R032S0, 64, 64 { }
+Sprite R032T0, 64, 64 { }
+Sprite R032U0, 64, 64 { }
+Sprite R032V0, 64, 64 { }
+Sprite R032W0, 64, 64 { }
+Sprite R032X0, 64, 64 { }
+Sprite R032Y0, 64, 64 { }
+Sprite R032Z0, 64, 64 { }
+Sprite R033A0, 64, 64 { }
+Sprite R033B0, 64, 64 { }
+Sprite R033C0, 64, 64 { }
+Sprite R033D0, 64, 64 { }
+Sprite R033E0, 64, 64 { }
+Sprite R033F0, 64, 64 { }
+Sprite R033G0, 64, 64 { }
+Sprite R033H0, 64, 64 { }
+Sprite R033I0, 64, 64 { }
+Sprite R033J0, 64, 64 { }
+Sprite R033K0, 64, 64 { }
+Sprite R033L0, 64, 64 { }
+Sprite R033M0, 64, 64 { }
+Sprite R033N0, 64, 64 { }
+Sprite R033O0, 64, 64 { }
+Sprite R033P0, 64, 64 { }
+Sprite R033Q0, 64, 64 { }
+Sprite R033R0, 64, 64 { }
+Sprite R033S0, 64, 64 { }
+Sprite R033T0, 64, 64 { }
+Sprite R033U0, 64, 64 { }
+Sprite R033V0, 64, 64 { }
+Sprite R033W0, 64, 64 { }
+Sprite R033Y0, 64, 64 { }
+Sprite R033Z0, 64, 64 { }
+Sprite R034A0, 64, 64 { }
+Sprite R034B0, 64, 64 { }
+Sprite R034C0, 64, 64 { }
+Sprite R034O0, 64, 64 { }
+Sprite R034P0, 64, 64 { }
+Sprite R034Q0, 64, 64 { }
+Sprite R034R0, 64, 64 { }
+Sprite R034S0, 64, 64 { }
+Sprite R034U0, 64, 64 { }
+Sprite R034V0, 64, 64 { }
+Sprite R034X0, 64, 64 { }
+Sprite R034Z0, 64, 64 { }
+Sprite R035D0, 64, 64 { }
+Sprite R035E0, 64, 64 { }
+Sprite R035F0, 64, 64 { }
+Sprite R035J0, 64, 64 { }
+Sprite R035N0, 64, 64 { }
+Sprite R035O0, 64, 64 { }
+Sprite R035P0, 64, 64 { }
+Sprite R035Q0, 64, 64 { }
+Sprite R035R0, 64, 64 { }
+Sprite R035T0, 64, 64 { }
+Sprite R035V0, 64, 64 { }
+Sprite R035X0, 64, 64 { }
+Sprite R035Z0, 64, 64 { }
+Sprite R036B0, 64, 64 { }
+Sprite R036D0, 64, 64 { }
+Sprite R036F0, 64, 64 { }
+Sprite R036H0, 64, 64 { }
+Sprite R036J0, 64, 64 { }
+Sprite R036L0, 64, 64 { }
+Sprite R036N0, 64, 64 { }
+Sprite R036P0, 64, 64 { }
+Sprite R036R0, 64, 64 { }
+Sprite R036T0, 64, 64 { }
+Sprite R036V0, 64, 64 { }
+Sprite R036X0, 64, 64 { }
+Sprite R036Z0, 64, 64 { }
+Sprite R037B0, 64, 64 { }
+Sprite R037D0, 64, 64 { }
+Sprite R037F0, 64, 64 { }
+Sprite R037H0, 64, 64 { }
+Sprite R037J0, 64, 64 { }
+Sprite R037L0, 64, 64 { }
+Sprite R037N0, 64, 64 { }
+Sprite R037X0, 64, 64 { }
+Sprite R037Y0, 64, 64 { }
+Sprite R037Z0, 64, 64 { }
+Sprite R038A0, 64, 64 { }
+Sprite R038B0, 64, 64 { }
+Sprite R038C0, 64, 64 { }
+Sprite R038D0, 64, 64 { }
+Sprite R038E0, 64, 64 { }
+Sprite R038F0, 64, 64 { }
+Sprite R038G0, 64, 64 { }
+Sprite R038H0, 64, 64 { }
+Sprite R038I0, 64, 64 { }
+Sprite R038J0, 64, 64 { }
+Sprite R038K0, 64, 64 { }
+Sprite R038V0, 64, 64 { }
+Sprite R038W0, 64, 64 { }
+Sprite R038X0, 64, 64 { }
+Sprite R038Y0, 64, 64 { }
+Sprite R038Z0, 64, 64 { }
+Sprite R039A0, 64, 64 { }
+Sprite R039B0, 64, 64 { }
+Sprite R039C0, 64, 64 { }
+Sprite R039D0, 64, 64 { }
+Sprite R039E0, 64, 64 { }
+Sprite R039F0, 64, 64 { }
+Sprite R039G0, 64, 64 { }
+Sprite R039H0, 64, 64 { }
+Sprite R039I0, 64, 64 { }
+Sprite R039J0, 64, 64 { }
+Sprite R040F0, 64, 64 { }
+Sprite R040U0, 64, 64 { }
+Sprite R040V0, 64, 64 { }
+Sprite R040W0, 64, 64 { }
+Sprite R040X0, 64, 64 { }
+Sprite R040Y0, 64, 64 { }
+Sprite R040Z0, 64, 64 { }
+Sprite R041A0, 64, 64 { }
+Sprite R041B0, 64, 64 { }
+Sprite R041G0, 64, 64 { }
+Sprite R043J0, 64, 64 { }
+Sprite R043K0, 64, 64 { }
+Sprite R043L0, 64, 64 { }
+Sprite R043M0, 64, 64 { }
+Sprite R043N0, 64, 64 { }
+Sprite R043O0, 64, 64 { }
+Sprite R043P0, 64, 64 { }
+Sprite R043Q0, 64, 64 { }
+Sprite R046Q0, 64, 64 { }
+Sprite R046R0, 64, 64 { }
+Sprite R046S0, 64, 64 { }
+Sprite R046T0, 64, 64 { }
+Sprite R046U0, 64, 64 { }
+Sprite R046W0, 64, 64 { }
+Sprite R046X0, 64, 64 { }
+Sprite R046Y0, 64, 64 { }
+Sprite R046Z0, 64, 64 { }
+Sprite R047A0, 64, 64 { }
+Sprite R047B0, 64, 64 { }
+Sprite R052W0, 64, 64 { }
+Sprite R052Y0, 64, 64 { }
+// END oergen sprites
+
+// Remastered's scientist (VSWAP 1078-1126, the stock enemy layout), TC letters
+Sprite RSCIE1, 64, 64 { }
+Sprite RSCIE2, 64, 64 { }
+Sprite RSCIE3, 64, 64 { }
+Sprite RSCIE4, 64, 64 { }
+Sprite RSCIE5, 64, 64 { }
+Sprite RSCIE6, 64, 64 { }
+Sprite RSCIE7, 64, 64 { }
+Sprite RSCIE8, 64, 64 { }
+Sprite RSCIA1, 64, 64 { }
+Sprite RSCIA2, 64, 64 { }
+Sprite RSCIA3, 64, 64 { }
+Sprite RSCIA4, 64, 64 { }
+Sprite RSCIA5, 64, 64 { }
+Sprite RSCIA6, 64, 64 { }
+Sprite RSCIA7, 64, 64 { }
+Sprite RSCIA8, 64, 64 { }
+Sprite RSCIB1, 64, 64 { }
+Sprite RSCIB2, 64, 64 { }
+Sprite RSCIB3, 64, 64 { }
+Sprite RSCIB4, 64, 64 { }
+Sprite RSCIB5, 64, 64 { }
+Sprite RSCIB6, 64, 64 { }
+Sprite RSCIB7, 64, 64 { }
+Sprite RSCIB8, 64, 64 { }
+Sprite RSCIC1, 64, 64 { }
+Sprite RSCIC2, 64, 64 { }
+Sprite RSCIC3, 64, 64 { }
+Sprite RSCIC4, 64, 64 { }
+Sprite RSCIC5, 64, 64 { }
+Sprite RSCIC6, 64, 64 { }
+Sprite RSCIC7, 64, 64 { }
+Sprite RSCIC8, 64, 64 { }
+Sprite RSCID1, 64, 64 { }
+Sprite RSCID2, 64, 64 { }
+Sprite RSCID3, 64, 64 { }
+Sprite RSCID4, 64, 64 { }
+Sprite RSCID5, 64, 64 { }
+Sprite RSCID6, 64, 64 { }
+Sprite RSCID7, 64, 64 { }
+Sprite RSCID8, 64, 64 { }
+Sprite RSCIF0, 64, 64 { }
+Sprite RSCIK0, 64, 64 { }
+Sprite RSCIL0, 64, 64 { }
+Sprite RSCIM0, 64, 64 { }
+Sprite RSCIJ0, 64, 64 { }
+Sprite RSCIN0, 64, 64 { }
+Sprite RSCIG0, 64, 64 { }
+Sprite RSCIH0, 64, 64 { }
+Sprite RSCII0, 64, 64 { }
+
+// OER parallax skies (bottom-left corner: 252, 268, 284, 300), 16 wall pages each
+Texture "OERSKY252", 1024, 64 { YScale 0.5
+	Patch "Graphics/OERSky/W0252.png", 0, 0
+	Patch "Graphics/OERSky/W0253.png", 64, 0
+	Patch "Graphics/OERSky/W0254.png", 128, 0
+	Patch "Graphics/OERSky/W0255.png", 192, 0
+	Patch "Graphics/OERSky/W0256.png", 256, 0
+	Patch "Graphics/OERSky/W0257.png", 320, 0
+	Patch "Graphics/OERSky/W0258.png", 384, 0
+	Patch "Graphics/OERSky/W0259.png", 448, 0
+	Patch "Graphics/OERSky/W0260.png", 512, 0
+	Patch "Graphics/OERSky/W0261.png", 576, 0
+	Patch "Graphics/OERSky/W0262.png", 640, 0
+	Patch "Graphics/OERSky/W0263.png", 704, 0
+	Patch "Graphics/OERSky/W0264.png", 768, 0
+	Patch "Graphics/OERSky/W0265.png", 832, 0
+	Patch "Graphics/OERSky/W0266.png", 896, 0
+	Patch "Graphics/OERSky/W0267.png", 960, 0
+}
+Texture "OERSKY268", 1024, 64 { YScale 0.5
+	Patch "Graphics/OERSky/W0268.png", 0, 0
+	Patch "Graphics/OERSky/W0269.png", 64, 0
+	Patch "Graphics/OERSky/W0270.png", 128, 0
+	Patch "Graphics/OERSky/W0271.png", 192, 0
+	Patch "Graphics/OERSky/W0272.png", 256, 0
+	Patch "Graphics/OERSky/W0273.png", 320, 0
+	Patch "Graphics/OERSky/W0274.png", 384, 0
+	Patch "Graphics/OERSky/W0275.png", 448, 0
+	Patch "Graphics/OERSky/W0276.png", 512, 0
+	Patch "Graphics/OERSky/W0277.png", 576, 0
+	Patch "Graphics/OERSky/W0278.png", 640, 0
+	Patch "Graphics/OERSky/W0279.png", 704, 0
+	Patch "Graphics/OERSky/W0280.png", 768, 0
+	Patch "Graphics/OERSky/W0281.png", 832, 0
+	Patch "Graphics/OERSky/W0282.png", 896, 0
+	Patch "Graphics/OERSky/W0283.png", 960, 0
+}
+Texture "OERSKY284", 1024, 64 { YScale 0.5
+	Patch "Graphics/OERSky/W0284.png", 0, 0
+	Patch "Graphics/OERSky/W0285.png", 64, 0
+	Patch "Graphics/OERSky/W0286.png", 128, 0
+	Patch "Graphics/OERSky/W0287.png", 192, 0
+	Patch "Graphics/OERSky/W0288.png", 256, 0
+	Patch "Graphics/OERSky/W0289.png", 320, 0
+	Patch "Graphics/OERSky/W0290.png", 384, 0
+	Patch "Graphics/OERSky/W0291.png", 448, 0
+	Patch "Graphics/OERSky/W0292.png", 512, 0
+	Patch "Graphics/OERSky/W0293.png", 576, 0
+	Patch "Graphics/OERSky/W0294.png", 640, 0
+	Patch "Graphics/OERSky/W0295.png", 704, 0
+	Patch "Graphics/OERSky/W0296.png", 768, 0
+	Patch "Graphics/OERSky/W0297.png", 832, 0
+	Patch "Graphics/OERSky/W0298.png", 896, 0
+	Patch "Graphics/OERSky/W0299.png", 960, 0
+}
+Texture "OERSKY300", 1024, 64 { YScale 0.5
+	Patch "Graphics/OERSky/W0300.png", 0, 0
+	Patch "Graphics/OERSky/W0301.png", 64, 0
+	Patch "Graphics/OERSky/W0302.png", 128, 0
+	Patch "Graphics/OERSky/W0303.png", 192, 0
+	Patch "Graphics/OERSky/W0304.png", 256, 0
+	Patch "Graphics/OERSky/W0305.png", 320, 0
+	Patch "Graphics/OERSky/W0306.png", 384, 0
+	Patch "Graphics/OERSky/W0307.png", 448, 0
+	Patch "Graphics/OERSky/W0308.png", 512, 0
+	Patch "Graphics/OERSky/W0309.png", 576, 0
+	Patch "Graphics/OERSky/W0310.png", 640, 0
+	Patch "Graphics/OERSky/W0311.png", 704, 0
+	Patch "Graphics/OERSky/W0312.png", 768, 0
+	Patch "Graphics/OERSky/W0313.png", 832, 0
+	Patch "Graphics/OERSky/W0314.png", 896, 0
+	Patch "Graphics/OERSky/W0315.png", 960, 0
+}

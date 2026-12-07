@@ -1,0 +1,151 @@
+gameinfo
+{
+	AddEventHandlers = "WolfModDefaults", "WolfModProjectiles", "WolfModBlockMarkers", "CampaignSavePolicy", "RaycastFlats", "RaycastTcLights", "OelRules", "OelWeather", "OeoStory", "OeoMission", "OriginsSounds", "OriginsShading", "OriginsCold", "OriginsKeyLocks", "RaycastTcWeapons", "WolfModSmokeTest"
+	StatScreen_Single = "RaycastTcStats"
+	StatScreen_Coop = "RaycastTcStats"
+	StatScreen_DM = "RaycastTcStats"
+}
+
+defaultmap
+{
+	NoCrouch
+	NoJump
+	No_Grinding_Polyobj
+	Cluster = -1
+	sky1 = "CEILING"
+}
+
+// --- Operation Eisenfaust: Origins (OEO, 42 levels, map_base = 9000) ---
+// OEO: songs, par times and secret levels from the game's campaign file peisenfaust.sod
+// (level / type / song / par minutes; secrets from levels 8, 17, 22 return to the next level)
+map OEOL01 "Prison Break" { levelnum = 9001 next = OEOL02 par = 165 music = "Music/OEOMUS04.wlf" }
+map OEOL02 "Prison Break 2" { levelnum = 9002 next = OEOL03 par = 270 music = "Music/OEOMUS13.wlf" }
+map OEOL03 "Prison 1" { levelnum = 9003 next = OEOL04 par = 285 music = "Music/OEOMUS02.wlf" }
+map OEOL04 "Prison 2" { levelnum = 9004 next = OEOL05 par = 780 music = "Music/OEOMUS01.wlf" }
+map OEOL05 "Prison Boss 2" { levelnum = 9005 next = OEOL06 par = 300 music = "Music/OEOMUS15.wlf" }
+map OEOL06 "Rain Dog" { levelnum = 9006 next = OEOL07 par = 720 music = "Music/OEOMUS00.wlf" }
+map OEOL07 "Prison Boss" { levelnum = 9007 next = OEOL08 par = 0 music = "Music/OEOMUS05.wlf" }
+map OEOL08 "Library" { levelnum = 9008 next = OEOL09 secretnext = OEOL30 par = 585 music = "Music/OEOMUS11.wlf" }
+map OEOL09 "The Garden" { levelnum = 9009 next = OEOL10 par = 720 music = "Music/OEOMUS09.wlf" }
+map OEOL10 "VIP Executions" { levelnum = 9010 next = OEOL11 par = 0 music = "Music/OEOMUS15.wlf" }
+map OEOL11 "Out in the snow" { levelnum = 9011 next = OEOL12 par = 390 music = "Music/OEOMUS18.wlf" }
+map OEOL12 "Executive area" { levelnum = 9012 next = OEOL13 par = 570 music = "Music/OEOMUS08.wlf" }
+map OEOL13 "Departed" { levelnum = 9013 next = OEOL14 par = 660 music = "Music/OEOMUS03.wlf" }
+map OEOL14 "Trains of Death" { levelnum = 9014 next = OEOL15 par = 810 music = "Music/OEOMUS12.wlf" }
+map OEOL15 "Cold Feet" { levelnum = 9015 next = OEOL16 par = 840 music = "Music/OEOMUS15.wlf" }
+map OEOL16 "Blood Check" { levelnum = 9016 next = OEOL17 par = 0 music = "Music/OEOMUS10.wlf" }
+map OEOL17 "Brain Freeze" { levelnum = 9017 next = OEOL18 secretnext = OEOL31 par = 540 music = "Music/OEOMUS06.wlf" }
+map OEOL18 "Cold Storage" { levelnum = 9018 next = OEOL19 par = 510 music = "Music/OEOMUS21.wlf" }
+map OEOL19 "Intersection" { levelnum = 9019 next = OEOL20 par = 540 music = "Music/OEOMUS23.wlf" }
+map OEOL20 "The Assasination" { levelnum = 9020 next = OEOL21 par = 0 music = "Music/OEOMUS15.wlf" }
+map OEOL21 "Prison Lab Level" { levelnum = 9021 next = OEOL22 par = 570 music = "Music/OEOMUS22.wlf" }
+map OEOL22 "Prison Lab Boss" { levelnum = 9022 next = OEOL23 secretnext = OEOL32 par = 0 music = "Music/OEOMUS19.wlf" }
+map OEOL23 "Blow Up" { levelnum = 9023 next = OEOL24 par = 870 music = "Music/OEOMUS17.wlf" }
+map OEOL24 "Freeze Pipes" { levelnum = 9024 next = OEOL25 par = 990 music = "Music/OEOMUS23.wlf" }
+map OEOL25 "Schlotterheim" { levelnum = 9025 next = OEOL26 par = 0 music = "Music/OEOMUS04.wlf" }
+map OEOL26 "Mutant Revolt" { levelnum = 9026 next = OEOL27 par = 300 music = "Music/OEOMUS13.wlf" }
+map OEOL27 "TNT" { levelnum = 9027 next = OEOL28 par = 720 music = "Music/OEOMUS02.wlf" }
+map OEOL28 "Aftermath" { levelnum = 9028 next = OEOL29 par = 300 music = "Music/OEOMUS01.wlf" }
+map OEOL29 "The Arena" { levelnum = 9029 next = OEOL33 par = 0 music = "Music/OEOMUS00.wlf" }
+map OEOL30 "Morals" { levelnum = 9030 next = OEOL09 par = 0 music = "Music/OEOMUS05.wlf" }
+map OEOL31 "Secret Level 1" { levelnum = 9031 next = OEOL18 par = 0 music = "Music/OEOMUS11.wlf" }
+map OEOL32 "Secret Level 2" { levelnum = 9032 next = OEOL23 par = 0 music = "Music/OEOMUS09.wlf" }
+map OEOL33 "Outside1" { levelnum = 9033 next = OEOL34 par = 0 music = "Music/OEOMUS18.wlf" }
+map OEOL34 "Secured Wood" { levelnum = 9034 next = OEOL35 par = 0 music = "Music/OEOMUS08.wlf" }
+map OEOL35 "Entrance" { levelnum = 9035 next = OEOL36 par = 0 music = "Music/OEOMUS03.wlf" }
+map OEOL36 "Stone Cold" { levelnum = 9036 next = OEOL37 par = 0 music = "Music/OEOMUS12.wlf" }
+map OEOL37 "Barrels Go BOOM!" { levelnum = 9037 next = OEOL38 par = 0 music = "Music/OEOMUS10.wlf" }
+map OEOL38 "Don't Shoot!" { levelnum = 9038 next = OEOL39 par = 0 music = "Music/OEOMUS06.wlf" }
+map OEOL39 "Prison of Death" { levelnum = 9039 next = OEOL40 par = 0 music = "Music/OEOMUS21.wlf" }
+map OEOL40 "No (Machine)gun" { levelnum = 9040 next = OEOL41 par = 0 music = "Music/OEOMUS23.wlf" }
+map OEOL41 "Execution" { levelnum = 9041 next = OEOL42 par = 0 music = "Music/OEOMUS22.wlf" }
+map OEOL42 "43 Secrets" { levelnum = 9042 next = EndGame1 par = 0 music = "Music/OEOMUS19.wlf" }
+
+// --- Operation Eisenfaust: Origins Remastered (OER, 54 levels, levelnum 9100) ---------
+// --- generated by tools/campaign.py from peisenfaust.sod: Story Mode (32), Bonus Maps (10), Christmas Bonus Pack (6), Lost Missions (2), Woolie Pack (4)
+map OERL01 "Prison Break" { levelnum = 9101 next = OERL02 par = 165 music = "Music/OERMUS04.wlf" }
+map OERL02 "Prison Break 2" { levelnum = 9102 next = OERL03 par = 270 music = "Music/OERMUS13.wlf" }
+map OERL03 "Prison 1" { levelnum = 9103 next = OERL04 par = 285 music = "Music/OERMUS02.wlf" }
+map OERL04 "Prison 2" { levelnum = 9104 next = OERL05 par = 780 music = "Music/OERMUS01.wlf" }
+map OERL05 "Prison Boss 2" { levelnum = 9105 next = OERL06 par = 300 music = "Music/OERMUS15.wlf" }
+map OERL06 "Rain Dog" { levelnum = 9106 next = OERL07 par = 720 music = "Music/OERMUS00.wlf" }
+map OERL07 "Prison Boss" { levelnum = 9107 next = OERL08 par = 0 music = "Music/OERMUS05.wlf" }
+map OERL08 "Library" { levelnum = 9108 next = OERL09 secretnext = OERL30 par = 585 music = "Music/OERMUS11.wlf" }
+map OERL09 "The Garden" { levelnum = 9109 next = OERL10 par = 720 music = "Music/OERMUS09.wlf" }
+map OERL10 "VIP Executions" { levelnum = 9110 next = OERL11 par = 0 music = "Music/OERMUS15.wlf" }
+map OERL11 "Out in the snow" { levelnum = 9111 next = OERL12 par = 390 music = "Music/OERMUS18.wlf" }
+map OERL12 "Executive area" { levelnum = 9112 next = OERL13 par = 570 music = "Music/OERMUS08.wlf" }
+map OERL13 "Departed" { levelnum = 9113 next = OERL14 par = 660 music = "Music/OERMUS03.wlf" }
+map OERL14 "Trains of Death" { levelnum = 9114 next = OERL15 par = 810 music = "Music/OERMUS12.wlf" }
+map OERL15 "Cold Feet" { levelnum = 9115 next = OERL16 par = 840 music = "Music/OERMUS15.wlf" }
+map OERL16 "Blood Check" { levelnum = 9116 next = OERL17 par = 0 music = "Music/OERMUS10.wlf" }
+map OERL17 "Brain Freeze" { levelnum = 9117 next = OERL18 secretnext = OERL31 par = 540 music = "Music/OERMUS06.wlf" }
+map OERL18 "Cold Storage" { levelnum = 9118 next = OERL19 par = 510 music = "Music/OERMUS21.wlf" }
+map OERL19 "Intersection" { levelnum = 9119 next = OERL20 par = 540 music = "Music/OERMUS23.wlf" }
+map OERL20 "The Assasination" { levelnum = 9120 next = OERL21 par = 0 music = "Music/OERMUS15.wlf" }
+map OERL21 "Prison Lab Level" { levelnum = 9121 next = OERL22 par = 570 music = "Music/OERMUS22.wlf" }
+map OERL22 "Prison Lab Boss" { levelnum = 9122 next = OERL23 secretnext = OERL32 par = 0 music = "Music/OERMUS19.wlf" }
+map OERL23 "Blow Up" { levelnum = 9123 next = OERL24 par = 870 music = "Music/OERMUS17.wlf" }
+map OERL24 "Freeze Pipes" { levelnum = 9124 next = OERL25 par = 990 music = "Music/OERMUS23.wlf" }
+map OERL25 "Schlotterheim" { levelnum = 9125 next = OERL26 par = 0 music = "Music/OERMUS04.wlf" }
+map OERL26 "Mutant Revolt" { levelnum = 9126 next = OERL27 par = 300 music = "Music/OERMUS13.wlf" }
+map OERL27 "TNT" { levelnum = 9127 next = OERL28 par = 720 music = "Music/OERMUS02.wlf" }
+map OERL28 "Aftermath" { levelnum = 9128 next = OERL29 par = 300 music = "Music/OERMUS01.wlf" }
+map OERL29 "The Arena" { levelnum = 9129 next = OERL33 par = 0 music = "Music/OERMUS00.wlf" }
+map OERL30 "Morals" { levelnum = 9130 next = OERL09 par = 0 music = "Music/OERMUS05.wlf" }
+map OERL31 "Secret Level 1" { levelnum = 9131 next = OERL18 par = 0 music = "Music/OERMUS11.wlf" }
+map OERL32 "Secret Level 2" { levelnum = 9132 next = OERL23 par = 0 music = "Music/OERMUS09.wlf" }
+map OERL33 "Outside1" { levelnum = 9133 next = OERL34 par = 0 music = "Music/OERMUS18.wlf" }
+map OERL34 "Secured Wood" { levelnum = 9134 next = OERL35 par = 0 music = "Music/OERMUS08.wlf" }
+map OERL35 "Entrance" { levelnum = 9135 next = OERL36 par = 0 music = "Music/OERMUS03.wlf" }
+map OERL36 "Stone Cold" { levelnum = 9136 next = OERL37 par = 0 music = "Music/OERMUS12.wlf" }
+map OERL37 "Barrels Go BOOM!" { levelnum = 9137 next = OERL38 par = 0 music = "Music/OERMUS10.wlf" }
+map OERL38 "Don't Shoot!" { levelnum = 9138 next = OERL39 par = 0 music = "Music/OERMUS06.wlf" }
+map OERL39 "Prison of Death" { levelnum = 9139 next = OERL40 par = 0 music = "Music/OERMUS21.wlf" }
+map OERL40 "No (Machine)gun" { levelnum = 9140 next = OERL41 par = 0 music = "Music/OERMUS23.wlf" }
+map OERL41 "Execution" { levelnum = 9141 next = OERL42 par = 0 music = "Music/OERMUS22.wlf" }
+map OERL42 "43 Secrets" { levelnum = 9142 next = OERL43 par = 0 music = "Music/OERMUS19.wlf" }
+map OERL43 "Let It Snow" { levelnum = 9143 next = OERL44 par = 0 music = "Music/OERMUS19.wlf" }
+map OERL44 "Be MINE" { levelnum = 9144 next = OERL45 par = 0 music = "Music/OERMUS19.wlf" }
+map OERL45 "Mobility" { levelnum = 9145 next = OERL46 par = 0 music = "Music/OERMUS19.wlf" }
+map OERL46 "Deep Cooler" { levelnum = 9146 next = OERL47 par = 0 music = "Music/OERMUS19.wlf" }
+map OERL47 "The Village" { levelnum = 9147 next = OERL48 par = 0 music = "Music/OERMUS19.wlf" }
+map OERL48 "Team Rocket" { levelnum = 9148 next = OERL49 par = 0 music = "Music/OERMUS19.wlf" }
+map OERL49 "Mines Chart" { levelnum = 9149 next = OERL50 par = 0 music = "Music/OERMUS19.wlf" }
+map OERL50 "Keyless Entry" { levelnum = 9150 next = OERL51 par = 0 music = "Music/OERMUS19.wlf" }
+map OERL51 "Shooting Pits" { levelnum = 9151 next = OERL52 par = 0 music = "Music/OERMUS19.wlf" }
+map OERL52 "Cold,Cold Heart" { levelnum = 9152 next = OERL53 par = 0 music = "Music/OERMUS19.wlf" }
+map OERL53 "Dos Claves" { levelnum = 9153 next = OERL54 par = 0 music = "Music/OERMUS19.wlf" }
+map OERL54 "Burning Village" { levelnum = 9154 next = EndGame1 par = 0 music = "Music/OERMUS19.wlf" }
+
+
+// --- Operation Eisenfaust: Legacy (OEL, 27 levels, map_base = 2000) ---
+// music: each map's own song (Legacy.exe SetupGameLevel reads it from map tile 0,1: song 0
+// is BLANK, 7+ TRACKnn); BLANK and the missing Track23 are silent in Legacy too.
+map OELL01 "Defensive Wall" { levelnum = 2001 next = OELL02 par = 150 music = "Music/OEL/Silence" }
+map OELL02 "The Village" { levelnum = 2002 next = OELL03 par = 150 music = "Music/OEL/Track07.ogg" }
+map OELL03 "Beyond the Wall" { levelnum = 2003 next = OELL04 par = 150 music = "Music/OEL/Track07.ogg" }
+map OELL04 "Sewer" { levelnum = 2004 next = OELL05 par = 150 music = "Music/OEL/Track08.ogg" }
+map OELL05 "Caving In" { levelnum = 2005 next = OELL06 par = 150 music = "Music/OEL/Track10.ogg" }
+map OELL06 "Hoffenheim" { levelnum = 2006 next = OELL07 par = 150 music = "Music/OEL/Track11.ogg" }
+map OELL07 "Passage" { levelnum = 2007 next = OELL08 par = 150 music = "Music/OEL/Track13.ogg" }
+map OELL08 "Spooked" { levelnum = 2008 next = OELL09 par = 150 music = "Music/OEL/Track14.ogg" }
+map OELL09 "Caged" { levelnum = 2009 next = OELL10 par = 150 music = "Music/OEL/Track15.ogg" }
+map OELL10 "Predator vs Prey" { levelnum = 2010 next = OELL11 par = 150 music = "Music/OEL/Track16.ogg" }
+map OELL11 "Patients" { levelnum = 2011 next = OELL12 par = 150 music = "Music/OEL/Track18.ogg" }
+map OELL12 "Mecha Escape" { levelnum = 2012 next = OELL13 par = 150 music = "Music/OEL/Track20.ogg" }
+map OELL13 "Mutant Mayhem" { levelnum = 2013 next = OELL14 par = 150 music = "Music/OEL/Track21.ogg" }
+map OELL14 "Mutantland" { levelnum = 2014 next = OELL15 par = 150 music = "Music/OEL/Track08.ogg" }
+map OELL15 "Big Plunge" { levelnum = 2015 next = OELL16 par = 150 music = "Music/OEL/Track22.ogg" }
+map OELL16 "Let Loose" { levelnum = 2016 next = OELL17 par = 150 music = "Music/OEL/Silence" }
+map OELL17 "Worship" { levelnum = 2017 next = OELL18 par = 150 music = "Music/OEL/Track24.ogg" }
+map OELL18 "Garden of Evil" { levelnum = 2018 next = OELL19 par = 150 music = "Music/OEL/Track25.ogg" }
+map OELL19 "The Portal" { levelnum = 2019 next = OELL20 par = 150 music = "Music/OEL/Track26.ogg" }
+map OELL20 "Skeleton Trial" { levelnum = 2020 next = OELL21 par = 150 music = "Music/OEL/Track28.ogg" }
+map OELL21 "Executioner" { levelnum = 2021 next = OELL22 par = 150 music = "Music/OEL/Track29.ogg" }
+map OELL22 "Dark Castle" { levelnum = 2022 next = OELL23 par = 150 music = "Music/OEL/Track30.ogg" }
+map OELL23 "Felina" { levelnum = 2023 next = OELL24 par = 150 music = "Music/OEL/Track32.ogg" }
+map OELL24 "No Weapon" { levelnum = 2024 next = OELL25 par = 150 music = "Music/OEL/Silence" }
+map OELL25 "Mech vs Mutant" { levelnum = 2025 next = OELL26 par = 150 music = "Music/OEL/Track15.ogg" }
+map OELL26 "I Know This One" { levelnum = 2026 next = OELL27 par = 150 music = "Music/OEL/Track08.ogg" }
+map OELL27 "Arena Conqueror" { levelnum = 2027 next = EndGame1 par = 150 music = "Music/OEL/Track34.ogg" }

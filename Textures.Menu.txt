@@ -1,0 +1,19 @@
+// The automap's X over solid things (Scripts/WolfModBase/MapBlocks.zs, from areyep-tc)
+Sprite AMBKA0, 32, 32
+{
+	Offset 16, 16
+	Patch "Patches/AMBLOCK.png", 0, 0
+}
+
+// Both Origins editions' title screen (Eisenfaust.exe's title loop draws chunks 79 and 80, the
+// two halves of Spear's split title) and first credits page (chunks 82-84 are 640x400)
+Texture OEOTITLE, 320, 200 { Graphic OEOV0079, 0, 0  Graphic OEOV0080, 0, 80 }
+Texture OERTITLE, 320, 200 { Graphic OERV0079, 0, 0  Graphic OERV0080, 0, 80 }
+Texture OEOCREDS, 640, 400 { XScale 2  YScale 2  Graphic OEOV0082, 0, 0 }
+Texture OERCREDS, 640, 400 { XScale 2  YScale 2  Graphic OERV0082, 0, 0 }
+
+// The game picker's icons (MenuDef GameMenu: GameSelection's icon, 48x24 like the TC's own):
+// the top of each game's title screen
+Texture GAME_OEO, 320, 160 { XScale 6.6667  YScale 6.6667  Graphic OEOV0079, 0, 0  Graphic OEOV0080, 0, 80 }
+Texture GAME_OER, 320, 160 { XScale 6.6667  YScale 6.6667  Graphic OERV0079, 0, 0  Graphic OERV0080, 0, 80 }
+Texture GAME_OEL, 320, 160 { XScale 6.6667  YScale 6.6667  Graphic OELV0068, 0, -40 }

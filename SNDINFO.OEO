@@ -1,0 +1,396 @@
+// Operation Eisenfaust: Origins (2012): the game's own sounds under
+// the TC's names (tools/origsounds.py from Eisenfaust.exe's digimap; Sounds/OEO/ staged by tools/stage.py). OriginsSounds uses them on OEO maps.
+
+oeo/adlib000 "Sounds/OEO/adlib000.wav"
+oeo/adlib001 "Sounds/OEO/adlib001.wav"
+oeo/adlib002 "Sounds/OEO/adlib002.wav"
+oeo/adlib003 "Sounds/OEO/adlib003.wav"
+oeo/adlib004 "Sounds/OEO/adlib004.wav"
+oeo/adlib005 "Sounds/OEO/adlib005.wav"
+oeo/adlib006 "Sounds/OEO/adlib006.wav"
+oeo/adlib007 "Sounds/OEO/adlib007.wav"
+oeo/adlib008 "Sounds/OEO/adlib008.wav"
+oeo/adlib009 "Sounds/OEO/adlib009.wav"
+oeo/adlib012 "Sounds/OEO/adlib012.wav"
+oeo/adlib020 "Sounds/OEO/adlib020.wav"
+oeo/adlib028 "Sounds/OEO/adlib028.wav"
+oeo/adlib030 "Sounds/OEO/adlib030.wav"
+oeo/adlib031 "Sounds/OEO/adlib031.wav"
+oeo/adlib032 "Sounds/OEO/adlib032.wav"
+oeo/adlib033 "Sounds/OEO/adlib033.wav"
+oeo/adlib034 "Sounds/OEO/adlib034.wav"
+oeo/adlib035 "Sounds/OEO/adlib035.wav"
+oeo/adlib036 "Sounds/OEO/adlib036.wav"
+oeo/adlib037 "Sounds/OEO/adlib037.wav"
+oeo/adlib042 "Sounds/OEO/adlib042.wav"
+oeo/adlib043 "Sounds/OEO/adlib043.wav"
+oeo/adlib044 "Sounds/OEO/adlib044.wav"
+oeo/adlib045 "Sounds/OEO/adlib045.wav"
+oeo/adlib047 "Sounds/OEO/adlib047.wav"
+oeo/adlib048 "Sounds/OEO/adlib048.wav"
+oeo/adlib049 "Sounds/OEO/adlib049.wav"
+oeo/adlib062 "Sounds/OEO/adlib062.wav"
+oeo/adlib064 "Sounds/OEO/adlib064.wav"
+oeo/adlib069 "Sounds/OEO/adlib069.wav"
+oeo/adlib078 "Sounds/OEO/adlib078.wav"
+oeo/adlib080 "Sounds/OEO/adlib080.wav"
+oeo/digi000 "Sounds/OEO/digi00.wav"
+oeo/digi001 "Sounds/OEO/digi01.wav"
+oeo/digi002 "Sounds/OEO/digi02.wav"
+oeo/digi003 "Sounds/OEO/digi03.wav"
+oeo/digi004 "Sounds/OEO/digi04.wav"
+oeo/digi005 "Sounds/OEO/digi05.wav"
+oeo/digi006 "Sounds/OEO/digi06.wav"
+oeo/digi007 "Sounds/OEO/digi07.wav"
+oeo/digi008 "Sounds/OEO/digi08.wav"
+oeo/digi009 "Sounds/OEO/digi09.wav"
+oeo/digi010 "Sounds/OEO/digi10.wav"
+oeo/digi011 "Sounds/OEO/digi11.wav"
+oeo/digi012 "Sounds/OEO/digi12.wav"
+oeo/digi013 "Sounds/OEO/digi13.wav"
+oeo/digi014 "Sounds/OEO/digi14.wav"
+oeo/digi015 "Sounds/OEO/digi15.wav"
+oeo/digi016 "Sounds/OEO/digi16.wav"
+oeo/digi017 "Sounds/OEO/digi17.wav"
+oeo/digi018 "Sounds/OEO/digi18.wav"
+oeo/digi019 "Sounds/OEO/digi19.wav"
+oeo/digi020 "Sounds/OEO/digi20.wav"
+oeo/digi021 "Sounds/OEO/digi21.wav"
+oeo/digi022 "Sounds/OEO/digi22.wav"
+oeo/digi023 "Sounds/OEO/digi23.wav"
+oeo/digi024 "Sounds/OEO/digi24.wav"
+oeo/digi025 "Sounds/OEO/digi25.wav"
+oeo/digi026 "Sounds/OEO/digi26.wav"
+oeo/digi027 "Sounds/OEO/digi27.wav"
+oeo/digi028 "Sounds/OEO/digi28.wav"
+oeo/digi029 "Sounds/OEO/digi29.wav"
+oeo/digi030 "Sounds/OEO/digi30.wav"
+oeo/digi031 "Sounds/OEO/digi31.wav"
+oeo/digi032 "Sounds/OEO/digi32.wav"
+oeo/digi033 "Sounds/OEO/digi33.wav"
+oeo/digi034 "Sounds/OEO/digi34.wav"
+oeo/digi035 "Sounds/OEO/digi35.wav"
+oeo/digi036 "Sounds/OEO/digi36.wav"
+oeo/digi037 "Sounds/OEO/digi37.wav"
+oeo/digi038 "Sounds/OEO/digi38.wav"
+oeo/digi039 "Sounds/OEO/digi39.wav"
+oeo/digi040 "Sounds/OEO/digi40.wav"
+oeo/digi041 "Sounds/OEO/digi41.wav"
+oeo/digi042 "Sounds/OEO/digi42.wav"
+oeo/digi043 "Sounds/OEO/digi43.wav"
+oeo/digi044 "Sounds/OEO/digi44.wav"
+oeo/digi045 "Sounds/OEO/digi45.wav"
+oeo/digi046 "Sounds/OEO/digi46.wav"
+oeo/digi047 "Sounds/OEO/digi47.wav"
+oeo/digi048 "Sounds/OEO/digi48.wav"
+oeo/digi049 "Sounds/OEO/digi49.wav"
+oeo/digi050 "Sounds/OEO/digi50.wav"
+oeo/digi051 "Sounds/OEO/digi51.wav"
+oeo/digi052 "Sounds/OEO/digi52.wav"
+oeo/digi053 "Sounds/OEO/digi53.wav"
+oeo/digi054 "Sounds/OEO/digi54.wav"
+oeo/digi055 "Sounds/OEO/digi55.wav"
+oeo/digi056 "Sounds/OEO/digi56.wav"
+oeo/digi057 "Sounds/OEO/digi57.wav"
+oeo/digi058 "Sounds/OEO/digi58.wav"
+oeo/digi059 "Sounds/OEO/digi59.wav"
+oeo/digi060 "Sounds/OEO/digi60.wav"
+oeo/digi061 "Sounds/OEO/digi61.wav"
+oeo/digi062 "Sounds/OEO/digi62.wav"
+oeo/digi063 "Sounds/OEO/digi63.wav"
+oeo/digi064 "Sounds/OEO/digi64.wav"
+oeo/digi065 "Sounds/OEO/digi65.wav"
+oeo/digi066 "Sounds/OEO/digi66.wav"
+oeo/digi067 "Sounds/OEO/digi67.wav"
+oeo/digi068 "Sounds/OEO/digi68.wav"
+oeo/digi069 "Sounds/OEO/digi69.wav"
+oeo/digi070 "Sounds/OEO/digi70.wav"
+oeo/digi071 "Sounds/OEO/digi71.wav"
+oeo/digi072 "Sounds/OEO/digi72.wav"
+oeo/digi073 "Sounds/OEO/digi73.wav"
+oeo/digi074 "Sounds/OEO/digi74.wav"
+oeo/digi075 "Sounds/OEO/digi75.wav"
+oeo/digi076 "Sounds/OEO/digi76.wav"
+oeo/digi077 "Sounds/OEO/digi77.wav"
+oeo/digi078 "Sounds/OEO/digi78.wav"
+oeo/digi079 "Sounds/OEO/digi79.wav"
+oeo/digi080 "Sounds/OEO/digi80.wav"
+oeo/digi081 "Sounds/OEO/digi81.wav"
+oeo/digi082 "Sounds/OEO/digi82.wav"
+oeo/digi083 "Sounds/OEO/digi83.wav"
+oeo/digi084 "Sounds/OEO/digi84.wav"
+oeo/digi085 "Sounds/OEO/digi85.wav"
+oeo/digi086 "Sounds/OEO/digi86.wav"
+oeo/digi087 "Sounds/OEO/digi87.wav"
+oeo/digi088 "Sounds/OEO/digi88.wav"
+oeo/digi089 "Sounds/OEO/digi89.wav"
+oeo/digi090 "Sounds/OEO/digi90.wav"
+oeo/digi091 "Sounds/OEO/digi91.wav"
+oeo/digi092 "Sounds/OEO/digi92.wav"
+oeo/digi093 "Sounds/OEO/digi93.wav"
+oeo/digi094 "Sounds/OEO/digi94.wav"
+oeo/digi095 "Sounds/OEO/digi95.wav"
+oeo/digi096 "Sounds/OEO/digi96.wav"
+oeo/digi097 "Sounds/OEO/digi97.wav"
+oeo/digi098 "Sounds/OEO/digi98.wav"
+oeo/digi099 "Sounds/OEO/digi99.wav"
+oeo/digi100 "Sounds/OEO/digi100.wav"
+oeo/digi101 "Sounds/OEO/digi101.wav"
+oeo/digi102 "Sounds/OEO/digi102.wav"
+oeo/digi103 "Sounds/OEO/digi103.wav"
+oeo/digi104 "Sounds/OEO/digi104.wav"
+oeo/digi105 "Sounds/OEO/digi105.wav"
+oeo/digi106 "Sounds/OEO/digi106.wav"
+oeo/digi107 "Sounds/OEO/digi107.wav"
+oeo/digi108 "Sounds/OEO/digi108.wav"
+oeo/digi109 "Sounds/OEO/digi109.wav"
+oeo/digi110 "Sounds/OEO/digi110.wav"
+oeo/digi111 "Sounds/OEO/digi111.wav"
+oeo/digi112 "Sounds/OEO/digi112.wav"
+oeo/digi113 "Sounds/OEO/digi113.wav"
+oeo/digi114 "Sounds/OEO/digi114.wav"
+oeo/digi115 "Sounds/OEO/digi115.wav"
+oeo/digi116 "Sounds/OEO/digi116.wav"
+oeo/digi117 "Sounds/OEO/digi117.wav"
+oeo/digi118 "Sounds/OEO/digi118.wav"
+oeo/digi119 "Sounds/OEO/digi119.wav"
+oeo/digi120 "Sounds/OEO/digi120.wav"
+oeo/digi121 "Sounds/OEO/digi121.wav"
+oeo/digi122 "Sounds/OEO/digi122.wav"
+oeo/digi123 "Sounds/OEO/digi123.wav"
+oeo/digi124 "Sounds/OEO/digi124.wav"
+oeo/digi125 "Sounds/OEO/digi125.wav"
+
+$alias oeo/pickups/ammo oeo/adlib031  // GETAMMOSND
+$alias oeo/pickups/ammobox oeo/adlib064  // GETAMMOBOXSND
+$alias oeo/pickups/mgun oeo/adlib030  // GETMACHINESND
+$alias oeo/pickups/cgun oeo/digi038  // GETGATLINGSND
+$alias oeo/pickups/cgunsod oeo/digi038  // GETGATLINGSND
+$alias oeo/pickups/food oeo/adlib033  // HEALTH1SND
+$alias oeo/pickups/medkit oeo/adlib034  // HEALTH2SND
+$alias oeo/pickups/life oeo/adlib044  // BONUS1UPSND
+$alias oeo/pickups/key oeo/adlib012  // GETKEYSND
+$alias oeo/pickups/chest oeo/adlib037  // BONUS3SND
+$alias oeo/pickups/cross oeo/adlib035  // BONUS1SND
+$alias oeo/pickups/crown oeo/adlib045  // BONUS4SND
+$alias oeo/pickups/cup oeo/adlib036  // BONUS2SND
+$alias oeo/spear/pickup oeo/digi039  // GETSPEARSND
+$alias oeo/door/classic/open oeo/digi003  // OPENDOORSND
+$alias oeo/door/classic/close oeo/digi002  // CLOSEDOORSND
+$alias oeo/door/classic/secret oeo/digi013  // PUSHWALLSND
+$alias oeo/switches/elevator oeo/digi022  // LEVELDONESND
+$alias oeo/menu/activate oeo/adlib032  // SHOOTSND
+$alias oeo/menu/backup oeo/digi060  // ESCPRESSEDSND
+$alias oeo/menu/change oeo/adlib004  // MOVEGUN2SND
+$alias oeo/menu/select oeo/adlib032  // SHOOTSND
+$alias oeo/menu/clear oeo/digi060  // ESCPRESSEDSND
+$alias oeo/menu/cursor oeo/adlib004  // MOVEGUN2SND
+$alias oeo/menu/dismiss oeo/digi060  // ESCPRESSEDSND
+$alias oeo/menu/prompt oeo/adlib004  // MOVEGUN2SND
+$alias oeo/menu/alert oeo/adlib006  // NOWAYSND
+$alias oeo/stats/bonus100 oeo/adlib048  // PERCENT100SND
+$alias oeo/stats/bonuscount oeo/adlib043  // ENDBONUS2SND
+$alias oeo/stats/total oeo/adlib042  // ENDBONUS1SND
+$alias oeo/stats/nobonus oeo/adlib047  // NOBONUSSND
+$alias oeo/weapons/wknife oeo/digi064  // ATKKNIFESND
+$alias oeo/weapons/wpistol oeo/digi005  // ATKPISTOLSND
+$alias oeo/weapons/wmachinegun oeo/digi004  // ATKMACHINEGUNSND
+$alias oeo/weapons/wchaingun oeo/digi006  // ATKGATLINGSND
+$alias oeo/bj/hitwall oeo/adlib000  // HITWALLSND
+$alias oeo/shots/burst oeo/digi009  // SSFIRESND
+$alias oeo/shots/single oeo/digi017  // NAZIFIRESND
+$alias oeo/boss/attack oeo/digi008  // BOSSFIRESND
+$alias oeo/syringe/throw oeo/adlib078  // KNIGHTMISSILESND
+$alias oeo/missile/fire oeo/adlib008  // MISSILEFIRESND
+$alias oeo/missile/hit oeo/adlib001  // MISSILEHITSND
+$alias oeo/missile/sodfire oeo/adlib008  // MISSILEFIRESND
+$alias oeo/slurpie oeo/digi018  // SLURPIESND
+$alias oeo/nazi/die oeo/digi025  // DEATHSCREAM6SND
+$alias oeo/dog/sight oeo/digi001  // DOGBARKSND
+$alias oeo/dog/attack oeo/digi021  // DOGATTACKSND
+$alias oeo/dog/death oeo/digi014  // DOGDEATHSND
+$alias oeo/brown/die1 oeo/digi010  // DEATHSCREAM1SND
+$alias oeo/brown/die2 oeo/digi011  // DEATHSCREAM2SND
+$alias oeo/brown/die4 oeo/digi023  // DEATHSCREAM4SND
+$alias oeo/brown/die5 oeo/digi024  // DEATHSCREAM5SND
+$alias oeo/brown/die6 oeo/digi026  // DEATHSCREAM7SND
+$alias oeo/brown/die7 oeo/digi027  // DEATHSCREAM8SND
+$alias oeo/brown/die8 oeo/digi028  // DEATHSCREAM9SND
+$alias oeo/brown/sight oeo/digi000  // HALTSND
+$alias oeo/blue/sight oeo/digi007  // SCHUTZADSND
+$alias oeo/blue/death oeo/digi016  // LEBENSND
+$alias oeo/white/sight oeo/digi019  // SPIONSND
+$alias oeo/white/death oeo/digi020  // NEINSOVASSND
+$alias oeo/mutant/death oeo/digi015  // AHHHGSND
+$alias oeo/trans/sight oeo/digi029  // TRANSSIGHTSND
+$alias oeo/trans/death oeo/digi030  // TRANSDEATHSND
+$alias oeo/uber/death oeo/digi033  // UBERDEATHSND
+$alias oeo/dk/sight oeo/digi034  // KNIGHTSIGHTSND
+$alias oeo/dk/death oeo/digi035  // KNIGHTDEATHSND
+$alias oeo/spectre/sight oeo/adlib003  // GHOSTSIGHTSND
+$alias oeo/aod/sight oeo/digi036  // ANGELSIGHTSND
+$alias oeo/aod/death oeo/digi037  // ANGELDEATHSND
+$alias oeo/aod/fire oeo/adlib069  // ANGELFIRESND
+$alias oeo/wilhelm/sight oeo/digi031  // WILHELMSIGHTSND
+$alias oeo/wilhelm/death oeo/digi032  // WILHELMDEATHSND
+$alias oeo/world/landmine oeo/digi040  // sound 13
+$alias oeo/snd/000 oeo/adlib000
+$alias oeo/snd/001 oeo/adlib001
+$alias oeo/snd/002 oeo/adlib002
+$alias oeo/snd/003 oeo/adlib003
+$alias oeo/snd/004 oeo/adlib004
+$alias oeo/snd/005 oeo/adlib005
+$alias oeo/snd/006 oeo/adlib006
+$alias oeo/snd/007 oeo/adlib007
+$alias oeo/snd/008 oeo/adlib008
+$alias oeo/snd/009 oeo/adlib009
+$alias oeo/snd/010 oeo/digi014
+$alias oeo/snd/011 oeo/digi006
+$alias oeo/snd/012 oeo/adlib012
+$alias oeo/snd/013 oeo/digi040
+$alias oeo/snd/014 oeo/digi041
+$alias oeo/snd/015 oeo/digi042
+$alias oeo/snd/016 oeo/digi012
+$alias oeo/snd/017 oeo/digi043
+$alias oeo/snd/018 oeo/digi003
+$alias oeo/snd/019 oeo/digi002
+$alias oeo/snd/020 oeo/adlib020
+$alias oeo/snd/021 oeo/digi000
+$alias oeo/snd/022 oeo/digi011
+$alias oeo/snd/023 oeo/digi064
+$alias oeo/snd/024 oeo/digi005
+$alias oeo/snd/025 oeo/digi023
+$alias oeo/snd/026 oeo/digi004
+$alias oeo/snd/027 oeo/digi044
+$alias oeo/snd/028 oeo/adlib028
+$alias oeo/snd/029 oeo/digi010
+$alias oeo/snd/030 oeo/adlib030
+$alias oeo/snd/031 oeo/adlib031
+$alias oeo/snd/032 oeo/adlib032
+$alias oeo/snd/033 oeo/adlib033
+$alias oeo/snd/034 oeo/adlib034
+$alias oeo/snd/035 oeo/adlib035
+$alias oeo/snd/036 oeo/adlib036
+$alias oeo/snd/037 oeo/adlib037
+$alias oeo/snd/038 oeo/digi038
+$alias oeo/snd/039 oeo/digi060
+$alias oeo/snd/040 oeo/digi022
+$alias oeo/snd/041 oeo/digi001
+$alias oeo/snd/042 oeo/adlib042
+$alias oeo/snd/043 oeo/adlib043
+$alias oeo/snd/044 oeo/adlib044
+$alias oeo/snd/045 oeo/adlib045
+$alias oeo/snd/046 oeo/digi013
+$alias oeo/snd/047 oeo/adlib047
+$alias oeo/snd/048 oeo/adlib048
+$alias oeo/snd/049 oeo/adlib049
+$alias oeo/snd/050 oeo/digi023
+$alias oeo/snd/051 oeo/digi007
+$alias oeo/snd/052 oeo/digi015
+$alias oeo/snd/053 oeo/digi024
+$alias oeo/snd/054 oeo/digi026
+$alias oeo/snd/055 oeo/digi027
+$alias oeo/snd/056 oeo/digi016
+$alias oeo/snd/057 oeo/digi025
+$alias oeo/snd/058 oeo/digi017
+$alias oeo/snd/059 oeo/digi008
+$alias oeo/snd/060 oeo/digi009
+$alias oeo/snd/061 oeo/digi018
+$alias oeo/snd/062 oeo/adlib062
+$alias oeo/snd/063 oeo/digi028
+$alias oeo/snd/064 oeo/adlib064
+$alias oeo/snd/065 oeo/digi036
+$alias oeo/snd/066 oeo/digi019
+$alias oeo/snd/067 oeo/digi020
+$alias oeo/snd/068 oeo/digi021
+$alias oeo/snd/069 oeo/adlib069
+$alias oeo/snd/070 oeo/digi029
+$alias oeo/snd/071 oeo/digi030
+$alias oeo/snd/072 oeo/digi031
+$alias oeo/snd/073 oeo/digi032
+$alias oeo/snd/074 oeo/digi033
+$alias oeo/snd/075 oeo/digi034
+$alias oeo/snd/076 oeo/digi035
+$alias oeo/snd/077 oeo/digi037
+$alias oeo/snd/078 oeo/adlib078
+$alias oeo/snd/079 oeo/digi039
+$alias oeo/snd/080 oeo/adlib080
+$alias oeo/snd/081 oeo/digi045
+$alias oeo/snd/082 oeo/digi046
+$alias oeo/snd/083 oeo/digi047
+$alias oeo/snd/084 oeo/digi048
+$alias oeo/snd/085 oeo/digi049
+$alias oeo/snd/086 oeo/digi050
+$alias oeo/snd/087 oeo/digi051
+$alias oeo/snd/088 oeo/digi052
+$alias oeo/snd/089 oeo/digi053
+$alias oeo/snd/090 oeo/digi054
+$alias oeo/snd/091 oeo/digi055
+$alias oeo/snd/092 oeo/digi056
+$alias oeo/snd/093 oeo/digi057
+$alias oeo/snd/094 oeo/digi058
+$alias oeo/snd/095 oeo/digi059
+$alias oeo/snd/096 oeo/digi061
+$alias oeo/snd/097 oeo/digi062
+$alias oeo/snd/098 oeo/digi063
+$alias oeo/snd/099 oeo/digi065
+$alias oeo/snd/100 oeo/digi067
+$alias oeo/snd/101 oeo/digi068
+$alias oeo/snd/102 oeo/digi066
+$alias oeo/snd/103 oeo/digi069
+$alias oeo/snd/104 oeo/digi070
+$alias oeo/snd/105 oeo/digi071
+$alias oeo/snd/106 oeo/digi072
+$alias oeo/snd/107 oeo/digi074
+$alias oeo/snd/108 oeo/digi073
+$alias oeo/snd/109 oeo/digi075
+$alias oeo/snd/110 oeo/digi076
+$alias oeo/snd/111 oeo/digi077
+$alias oeo/snd/112 oeo/digi078
+$alias oeo/snd/113 oeo/digi079
+$alias oeo/snd/114 oeo/digi080
+$alias oeo/snd/115 oeo/digi081
+$alias oeo/snd/116 oeo/digi082
+$alias oeo/snd/117 oeo/digi083
+$alias oeo/snd/118 oeo/digi084
+$alias oeo/snd/119 oeo/digi085
+$alias oeo/snd/120 oeo/digi086
+$alias oeo/snd/121 oeo/digi087
+$alias oeo/snd/122 oeo/digi088
+$alias oeo/snd/123 oeo/digi089
+$alias oeo/snd/124 oeo/digi090
+$alias oeo/snd/125 oeo/digi091
+$alias oeo/snd/126 oeo/digi092
+$alias oeo/snd/127 oeo/digi093
+$alias oeo/snd/128 oeo/digi094
+$alias oeo/snd/129 oeo/digi095
+$alias oeo/snd/130 oeo/digi096
+$alias oeo/snd/131 oeo/digi097
+$alias oeo/snd/132 oeo/digi098
+$alias oeo/snd/133 oeo/digi099
+$alias oeo/snd/134 oeo/digi100
+$alias oeo/snd/135 oeo/digi101
+$alias oeo/snd/136 oeo/digi102
+$alias oeo/snd/137 oeo/digi103
+$alias oeo/snd/138 oeo/digi104
+$alias oeo/snd/139 oeo/digi105
+$alias oeo/snd/140 oeo/digi106
+$alias oeo/snd/141 oeo/digi107
+$alias oeo/snd/142 oeo/digi108
+$alias oeo/snd/143 oeo/digi109
+$alias oeo/snd/144 oeo/digi110
+$alias oeo/snd/145 oeo/digi111
+$alias oeo/snd/146 oeo/digi112
+$alias oeo/snd/147 oeo/digi113
+$alias oeo/snd/148 oeo/digi114
+$alias oeo/snd/149 oeo/digi115
+$alias oeo/snd/150 oeo/digi116
+$alias oeo/snd/151 oeo/digi117
+$alias oeo/snd/152 oeo/digi118
+$alias oeo/snd/153 oeo/digi119
+$alias oeo/snd/154 oeo/digi120
+$alias oeo/snd/155 oeo/digi121
+$alias oeo/snd/156 oeo/digi122
+$alias oeo/snd/157 oeo/digi123
+$alias oeo/snd/158 oeo/digi124
+$alias oeo/snd/159 oeo/digi125
